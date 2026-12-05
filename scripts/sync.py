@@ -1,17 +1,23 @@
 """Fill this repo from sources.csv: download each design's stencil SVG and preview,
 check the SVG against its SHA-256, and write catalog.json. Standard library only.
 Runs in GitHub Actions (.github/workflows/sync.yml); safe to rerun (only missing files download)."""
-import csv, hashlib, json, os, sys, time, urllib.request
+import csv, hashlib, json, os, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {"User-Agent": "monuclip-art-sync/1.0"}
 
 
+def enc(url):
+    """Encode spaces and & in folder names ("Deer & Elk")."""
+    p = urllib.parse.urlsplit(url)
+    return urllib.parse.urlunsplit(p._replace(path=urllib.parse.quote(urllib.parse.unquote(p.path), safe="/")))
+
+
 def get(url, tries=3):
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+            with urllib.request.urlopen(urllib.request.Request(enc(url), headers=UA), timeout=30) as r:
                 return r.read()
         except Exception as e:  # network hiccup: wait and retry
             if i == tries - 1:
