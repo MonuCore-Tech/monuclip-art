@@ -7,6 +7,10 @@ Beyond the download (standard library only), three things happen to every design
              scripts/measure.py, which needs numpy + opencv + cairosvg) using scripts/rules.py.
              A sources.csv column with the same name overrides the measured value, and a value
              already in the old catalog.json is kept when nothing newer exists.
+  * clean    a repo copy can differ from its source: scripts/despeckle.py removed specks and
+             recorded exactly which pieces in scripts/cleaned.json. If such a file is missing, sync
+             downloads the source and repeats that cleaning, so the cleaning is never undone.
+             catalog.json carries the SHA-256 of the file in the repo.
   * check    cut-ready rules in scripts/rules.py. A design that fails, or is listed in
              scripts/hold.json, is left out of catalog.json (its files stay in the repo) and
              written to held.json + HELD.md with the reason.
@@ -16,6 +20,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rules
+import despeckle  # standard-library part only, unless new specks have to be found
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {"User-Agent": "monuclip-art-sync/1.0"}
@@ -55,17 +60,29 @@ def number(v):
 
 def main():
     rows = list(csv.DictReader(open(os.path.join(ROOT, "sources.csv"), encoding="utf-8")))
+    cleaned = load_json("scripts/cleaned.json", {})
 
     def fetch(r):
         svg_rel, thumb_rel = rules.svg_rel(r), rules.thumb_rel(r)
         svg_abs, thumb_abs = os.path.join(ROOT, svg_rel), os.path.join(ROOT, thumb_rel)
         try:
+            c = cleaned.get(r["id"], {})
             if not os.path.exists(svg_abs):
                 data = get(r["svg_url"])
                 if hashlib.sha256(data).hexdigest() != r["sha256"]:
                     raise ValueError("SVG does not match its SHA-256")
+                if c.get("status") == "cleaned" and c.get("sourceSha256") == r["sha256"]:
+                    # repeat the despeckle that was done to the repo copy (scripts/cleaned.json)
+                    data = despeckle.clean_svg(data.decode("utf-8"), c["remove"]).encode("utf-8")
+                    if hashlib.sha256(data).hexdigest() != c["sha256"]:
+                        raise ValueError("cleaned SVG does not match its recorded SHA-256")
                 os.makedirs(os.path.dirname(svg_abs), exist_ok=True)
                 open(svg_abs, "wb").write(data)
+            if not os.path.exists(thumb_abs) and c.get("status") == "cleaned":
+                try:  # the stored preview shows the specks; draw a fresh one if the packages are here
+                    despeckle.render_thumb(open(svg_abs, encoding="utf-8").read(), thumb_abs)
+                except Exception:
+                    pass
             if not os.path.exists(thumb_abs) and r.get("thumb_url"):
                 try:
                     data = get(r["thumb_url"])
@@ -79,7 +96,8 @@ def main():
             "id": r["id"], "name": r["name"], "category": r["category"], "folder": r["folder"],
             "tags": [t for t in r["tags"].split("|") if t],
             "svg": svg_rel, "thumb": thumb_rel if os.path.exists(thumb_abs) else None,
-            "bytes": os.path.getsize(svg_abs), "sha256": r["sha256"],
+            # the SHA-256 of the file actually here (a cleaned copy differs from the source)
+            "bytes": os.path.getsize(svg_abs), "sha256": hashlib.sha256(open(svg_abs, "rb").read()).hexdigest(),
         }, None
 
     designs, problems = [], []
@@ -95,8 +113,8 @@ def main():
     # ---- size and cut-ready check
     by_id = {r["id"]: r for r in rows}
     metrics = load_json("scripts/metrics.json", {})
-    need = [r for r in rows if r["id"] in {d["id"] for d in designs}
-            and metrics.get(r["id"], {}).get("sha256") != r["sha256"]]
+    file_sha = {d["id"]: d["sha256"] for d in designs}
+    need = [r for r in rows if r["id"] in file_sha and metrics.get(r["id"], {}).get("sha256") != file_sha[r["id"]]]
     if need:
         try:
             import measure  # needs numpy, opencv, cairosvg, pillow, svgpathtools
@@ -125,6 +143,8 @@ def main():
         if len(fields) < len(SIZE_FIELDS):
             unsized.append(d["id"])
         reasons = list(rules.failures(d["category"], m))
+        if cleaned.get(d["id"], {}).get("status") == "stipple-heavy":
+            reasons.insert(0, "stipple-heavy: the shading is made of specks; cleaning would strip it (" + cleaned[d["id"]].get("why", "") + ")")
         if d["id"] in manual:
             reasons.insert(0, manual[d["id"]])
         if reasons:

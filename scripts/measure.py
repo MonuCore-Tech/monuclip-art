@@ -8,7 +8,7 @@ scripts/rules.py turns them into inches.
   python scripts/measure.py            measure designs that are new or changed
   python scripts/measure.py --all      measure everything again
 """
-import csv, json, os, re, sys
+import csv, hashlib, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rules
 from concurrent.futures import ProcessPoolExecutor
@@ -134,9 +134,10 @@ def update(rows, redo=False):
         if not os.path.exists(os.path.join(ROOT, svg_rel)):
             continue
         old = metrics.get(r["id"])
-        if redo or not old or old.get("sha256") != r["sha256"] or "linePxMedian" not in old:
+        file_sha = hashlib.sha256(open(os.path.join(ROOT, svg_rel), "rb").read()).hexdigest()  # cleaned copies differ from the source
+        if redo or not old or old.get("sha256") != file_sha or "linePxMedian" not in old:
             t = os.path.join(ROOT, thumb_rel)
-            jobs.append((r["id"], os.path.join(ROOT, svg_rel), t if os.path.exists(t) else None, r["sha256"]))
+            jobs.append((r["id"], os.path.join(ROOT, svg_rel), t if os.path.exists(t) else None, file_sha))
     print(f"measuring {len(jobs)} design(s)", flush=True)
     if jobs:
         with ProcessPoolExecutor() as pool:

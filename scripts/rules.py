@@ -80,6 +80,8 @@ def failures(category, m):
 def reason_kind(why):
     """Group a reason for the HELD.md count (strip the numbers)."""
     import re
+    if why.startswith("stipple-heavy"):
+        return "stipple-heavy (the detail is made of specks or tiny openings; cleaning would strip it)"
     if "under" in why and "piece" in why:
         return "pieces smaller than %s in at the intended height (specks)" % BLAST_MIN_IN
     return re.sub(r"\d+", "N", why)
