@@ -2,7 +2,7 @@
  "name": "MonuClip stencil art",
  "license": "CC0-1.0",
  "updated": "2026-12-05",
- "count": 321,
+ "count": 733,
  "base": "https://cdn.jsdelivr.net/gh/MonuCore-Tech/monuclip-art@main/",
  "items": [
   {
@@ -209,6 +209,22 @@
    "thumb": "thumb/SB-MN-035.webp",
    "bytes": 71060,
    "sha256": "fc98dc0141baabe0a33a9b0bfec133e6a1605274d0f3bb268b6d6bc678b45e3a"
+  },
+  {
+   "id": "SB-MN-038",
+   "name": "Hands holding a Bible",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "hands",
+    "holding",
+    "bible",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-038.svg",
+   "thumb": "thumb/SB-MN-038.webp",
+   "bytes": 124524,
+   "sha256": "a6b39b280f4d3adcc862255d057293b329177632b6f186d71bcda51a9b2fb3a5"
   },
   {
    "id": "SB-MN-040",
@@ -428,6 +444,41 @@
    "sha256": "84fd532bb7df18af432a16485988901d9d40b6235767a09c5c00a815af4d4d36"
   },
   {
+   "id": "SB-MN-081",
+   "name": "Single rose",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "rose",
+    "single",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-081.svg",
+   "thumb": "thumb/SB-MN-081.webp",
+   "bytes": 69714,
+   "sha256": "ceb8e5e1b7e5cd91dd8178808705edc00fa602d56898fa4ea00a772e78404dac"
+  },
+  {
+   "id": "SB-MN-083",
+   "name": "Rose with thorns and bud",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "rose",
+    "thorns",
+    "bud",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-083.svg",
+   "thumb": "thumb/SB-MN-083.webp",
+   "bytes": 104098,
+   "sha256": "8a0f4bf53566ba119c8760c5b088b747d27eef7122e039bd68328a1bdf6da03c"
+  },
+  {
    "id": "SB-MN-085",
    "name": "Rose and cross",
    "category": "floral",
@@ -443,6 +494,290 @@
    "thumb": "thumb/SB-MN-085.webp",
    "bytes": 77969,
    "sha256": "fc344b9b9075f3039966f187591ab756cc329df6d1545acdac2b8391928ace39"
+  },
+  {
+   "id": "SB-MN-087",
+   "name": "Single lily",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lily",
+    "single",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-087.svg",
+   "thumb": "thumb/SB-MN-087.webp",
+   "bytes": 81367,
+   "sha256": "6e397e259f1caef21117c2b1262f74f702b9ed925dccdeb4e54bb972c6f1adb8"
+  },
+  {
+   "id": "SB-MN-089",
+   "name": "Calla lily",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "calla",
+    "lily",
+    "flower",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-089.svg",
+   "thumb": "thumb/SB-MN-089.webp",
+   "bytes": 64968,
+   "sha256": "fb865eaf85ec25a74de9e0e99d00166326c46fa33496ae5376699ca8ca5eec7d"
+  },
+  {
+   "id": "SB-MN-091",
+   "name": "Tulips",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "tulips",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-091.svg",
+   "thumb": "thumb/SB-MN-091.webp",
+   "bytes": 65330,
+   "sha256": "f3a64bbe8fe5833158052edae054cf38cbff471c0493ddbd4f15814f510dccd6"
+  },
+  {
+   "id": "SB-MN-092",
+   "name": "Sunflower",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "sunflower",
+    "flower",
+    "summer",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-092.svg",
+   "thumb": "thumb/SB-MN-092.webp",
+   "bytes": 140641,
+   "sha256": "6913b7c5c8238d04df88c28bc961f0b7c98a0fd6f8fa72888175e7dd6f579b6d"
+  },
+  {
+   "id": "SB-MN-094",
+   "name": "Forget-me-nots",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "forget",
+    "me",
+    "nots",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-094.svg",
+   "thumb": "thumb/SB-MN-094.webp",
+   "bytes": 110692,
+   "sha256": "0fa3483b252187bf5e11610be980eafadbe3838d78afd8518a4b93732d8a7bc5"
+  },
+  {
+   "id": "SB-MN-096",
+   "name": "Magnolia",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "magnolia",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-096.svg",
+   "thumb": "thumb/SB-MN-096.webp",
+   "bytes": 107240,
+   "sha256": "ce0f2464fe2221f222fde5cd58cfb7670216c721ce57ce932fcd91950ee1119f"
+  },
+  {
+   "id": "SB-MN-098",
+   "name": "Poppies",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "poppies",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-098.svg",
+   "thumb": "thumb/SB-MN-098.webp",
+   "bytes": 172219,
+   "sha256": "51f2e4b707ff002c191077ff90dda4afe78eee746943768616fcadd9fe85003d"
+  },
+  {
+   "id": "SB-MN-100",
+   "name": "Iris",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "iris",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-100.svg",
+   "thumb": "thumb/SB-MN-100.webp",
+   "bytes": 102889,
+   "sha256": "9ec1048a64604865bf3e778b5ca70febeefd6ba987c980492bb4d37b9319adfa"
+  },
+  {
+   "id": "SB-MN-102",
+   "name": "Cherry blossoms",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "cherry",
+    "blossoms",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-102.svg",
+   "thumb": "thumb/SB-MN-102.webp",
+   "bytes": 159052,
+   "sha256": "f5cbbd00776480fb8d395c987858b8d15dec5c3e59484f791d2145199c571588"
+  },
+  {
+   "id": "SB-MN-104",
+   "name": "Wildflowers",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "wildflowers",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-104.svg",
+   "thumb": "thumb/SB-MN-104.webp",
+   "bytes": 219321,
+   "sha256": "427ec31847f66294453a4bc6b35996ebac21fa4708e287e50d0f4103888347b8"
+  },
+  {
+   "id": "SB-MN-106",
+   "name": "Peonies",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "peonies",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-106.svg",
+   "thumb": "thumb/SB-MN-106.webp",
+   "bytes": 165442,
+   "sha256": "d954e38ec5f0c1b836e5485632420e1b83b0789741b4589a45b45016bc39a90c"
+  },
+  {
+   "id": "SB-MN-108",
+   "name": "Lavender",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lavender",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-108.svg",
+   "thumb": "thumb/SB-MN-108.webp",
+   "bytes": 191465,
+   "sha256": "a8101d8c6d9ce3ac21b2f13c7804b4256559641d1be9b2e32ac1f0e81998b27e"
+  },
+  {
+   "id": "SB-MN-110",
+   "name": "Oak leaves and acorns",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "oak",
+    "leaves",
+    "acorns",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-110.svg",
+   "thumb": "thumb/SB-MN-110.webp",
+   "bytes": 110778,
+   "sha256": "cb5cbc67f9604fb6adf594ec5b78bd86cf4ccc454e605bf4b5847c942f86f19d"
+  },
+  {
+   "id": "SB-MN-112",
+   "name": "Maple leaf",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "maple",
+    "leaf",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-112.svg",
+   "thumb": "thumb/SB-MN-112.webp",
+   "bytes": 56052,
+   "sha256": "fd3d9f96a3f2efc593130597faf9fac4f7fcd1cbb9f7a8aa1c2375791f623610"
+  },
+  {
+   "id": "SB-MN-114",
+   "name": "Ivy vine",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "ivy",
+    "vine",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-114.svg",
+   "thumb": "thumb/SB-MN-114.webp",
+   "bytes": 85460,
+   "sha256": "fd71b80ca10a2e6288b325686f9084bee549dc61bf2c1da4b754f1eda1306120"
+  },
+  {
+   "id": "SB-MN-116",
+   "name": "Floral cross",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "cross",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-116.svg",
+   "thumb": "thumb/SB-MN-116.webp",
+   "bytes": 120778,
+   "sha256": "9490112c4d8486a1365070d1e49456be1ecb9ea331b22a2dbfc4e6b93039134c"
+  },
+  {
+   "id": "SB-MN-1164",
+   "name": "Cowboy hat and boots at a fence post",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "cowboy",
+    "hat",
+    "boots",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1164.svg",
+   "thumb": "thumb/SB-MN-1164.webp",
+   "bytes": 83869,
+   "sha256": "6b23d78f74cdbdbad3daa009e6ba97eead816be2ff92a657246f78300c980105"
   },
   {
    "id": "SB-MN-1165",
@@ -495,6 +830,38 @@
    "sha256": "f69fb622e1526273ab318f0c59ff33b0f6c021fd4eb1a02a3b3af4951c3ae438"
   },
   {
+   "id": "SB-MN-1168",
+   "name": "Sheriff star badge with lasso",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "sheriff",
+    "badge",
+    "lasso",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1168.svg",
+   "thumb": "thumb/SB-MN-1168.webp",
+   "bytes": 59944,
+   "sha256": "8e37dc2135e9f0b3e7211dc4024e8ec87bb9421ce984b7e2692a155b3d25438c"
+  },
+  {
+   "id": "SB-MN-1169",
+   "name": "Saddle on a fence rail with lasso",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "saddle",
+    "lasso",
+    "ranch",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1169.svg",
+   "thumb": "thumb/SB-MN-1169.webp",
+   "bytes": 191346,
+   "sha256": "79b0e06cfc1cfa229233045c79b09d21266bbd0b408b17883a883ea5c6ab0d5a"
+  },
+  {
    "id": "SB-MN-1170",
    "name": "Rodeo calf roper",
    "category": "western",
@@ -510,6 +877,40 @@
    "thumb": "thumb/SB-MN-1170.webp",
    "bytes": 115848,
    "sha256": "f41336a89d21c818ddd879b76be18e606955a59ab9a69d04b0613a0251b35e26"
+  },
+  {
+   "id": "SB-MN-1171",
+   "name": "Windmill and barn at the ranch",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "windmill",
+    "barn",
+    "ranch",
+    "farm",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1171.svg",
+   "thumb": "thumb/SB-MN-1171.webp",
+   "bytes": 84240,
+   "sha256": "bad879ee8d8472356f0ac74f2da3863435cfe39b06a4b7318e5f34ac1030cb79"
+  },
+  {
+   "id": "SB-MN-1172",
+   "name": "Hat, spurs and horseshoe",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "horseshoe",
+    "spurs",
+    "hat",
+    "luck",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1172.svg",
+   "thumb": "thumb/SB-MN-1172.webp",
+   "bytes": 43287,
+   "sha256": "6c8a06b057d56cd836e8e125aefefec0d002a04647d8875344da028bae0a68cc"
   },
   {
    "id": "SB-MN-1173",
@@ -529,6 +930,113 @@
    "sha256": "22490a5556ded1a5e7611df9724bf0b84fddcd12d3d16471ada1da871ecdb59b"
   },
   {
+   "id": "SB-MN-1174",
+   "name": "Hard hat on a steel I-beam",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "hard",
+    "hat",
+    "steel",
+    "beam",
+    "construction",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1174.svg",
+   "thumb": "thumb/SB-MN-1174.webp",
+   "bytes": 50467,
+   "sha256": "f0423a58b055c7ddd20e8ce10d8ecb0ef6325477fd94f92834f6e2890039d4d5"
+  },
+  {
+   "id": "SB-MN-1175",
+   "name": "Ironworker on a steel beam",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "ironworker",
+    "beam",
+    "skyline",
+    "construction",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1175.svg",
+   "thumb": "thumb/SB-MN-1175.webp",
+   "bytes": 106660,
+   "sha256": "6390967f36630f7a741ad086ee837e23567c88f7fcb54145d76711151a45c9ca"
+  },
+  {
+   "id": "SB-MN-1176",
+   "name": "Excavator digging",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "excavator",
+    "digger",
+    "construction",
+    "heavy",
+    "equipment",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1176.svg",
+   "thumb": "thumb/SB-MN-1176.webp",
+   "bytes": 80764,
+   "sha256": "dd1fc4ffc3ef2aa6c61845ea1b583af067ee063222b980bdfd546ba8099ce213"
+  },
+  {
+   "id": "SB-MN-1177",
+   "name": "Bulldozer",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bulldozer",
+    "dozer",
+    "construction",
+    "earth",
+    "mover",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1177.svg",
+   "thumb": "thumb/SB-MN-1177.webp",
+   "bytes": 88895,
+   "sha256": "d3e70425ebd8473fbbd54cb18d27949b594142d06c6594b9830e321060cefeb5"
+  },
+  {
+   "id": "SB-MN-1178",
+   "name": "Tower crane lifting a beam",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "crane",
+    "tower",
+    "skyscraper",
+    "construction",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1178.svg",
+   "thumb": "thumb/SB-MN-1178.webp",
+   "bytes": 67485,
+   "sha256": "5c570f31066b659c3cac5827cdfe1947fcee97e66017b8e3d17ac8f13bd60bfd"
+  },
+  {
+   "id": "SB-MN-1179",
+   "name": "Crossed hammer, wrench and hard hat",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "tools",
+    "hammer",
+    "wrench",
+    "hard",
+    "hat",
+    "construction",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1179.svg",
+   "thumb": "thumb/SB-MN-1179.webp",
+   "bytes": 34874,
+   "sha256": "b6d500ed83c5fa8f0ad0e9cfddc397a6d971fa609620133c8c2d58ff559fa93b"
+  },
+  {
    "id": "SB-MN-118",
    "name": "Weeping willow",
    "category": "floral",
@@ -544,6 +1052,435 @@
    "thumb": "thumb/SB-MN-118.webp",
    "bytes": 246594,
    "sha256": "559e7139c532de0b6ceae6590f82965c9ff2f50186ba6c23353e713306cf2224"
+  },
+  {
+   "id": "SB-MN-1180",
+   "name": "Dump truck",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "dump",
+    "truck",
+    "gravel",
+    "construction",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1180.svg",
+   "thumb": "thumb/SB-MN-1180.webp",
+   "bytes": 111970,
+   "sha256": "903e827a8d8e14abb483862d67c60f75e10e00792aa5dd5c4a8a3a048ce8ed7b"
+  },
+  {
+   "id": "SB-MN-1181",
+   "name": "Carpenter's tools",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "carpenter",
+    "tools",
+    "level",
+    "hammer",
+    "construction",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1181.svg",
+   "thumb": "thumb/SB-MN-1181.webp",
+   "bytes": 65383,
+   "sha256": "fc9b88d1dc0c2e28b34cadfa08a5a91a7f5733e4d0d2de1ea378538e767afcfc"
+  },
+  {
+   "id": "SB-MN-1182",
+   "name": "Construction worker portrait",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "worker",
+    "hard",
+    "hat",
+    "portrait",
+    "builder",
+    "construction",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1182.svg",
+   "thumb": "thumb/SB-MN-1182.webp",
+   "bytes": 63784,
+   "sha256": "5514228e64d7070cc66e918b95eaf7f6d563678dfc798da86ee1651a1994996c"
+  },
+  {
+   "id": "SB-MN-1183",
+   "name": "Cement mixer truck",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "cement",
+    "mixer",
+    "concrete",
+    "truck",
+    "construction",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1183.svg",
+   "thumb": "thumb/SB-MN-1183.webp",
+   "bytes": 89529,
+   "sha256": "cd89e6c5c0242c1cf997d437db9bd096e17b9de0564cdff526bc665626140eae"
+  },
+  {
+   "id": "SB-MN-1184",
+   "name": "Electric guitar",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "electric",
+    "guitar",
+    "rock",
+    "music",
+    "band",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1184.svg",
+   "thumb": "thumb/SB-MN-1184.webp",
+   "bytes": 61870,
+   "sha256": "40ee1f9bb9be5842afec30ba52b6493c01c08d48beb139644626a767a6210d2a"
+  },
+  {
+   "id": "SB-MN-1185",
+   "name": "Acoustic guitar with notes",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "acoustic",
+    "guitar",
+    "notes",
+    "music",
+    "folk",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1185.svg",
+   "thumb": "thumb/SB-MN-1185.webp",
+   "bytes": 81348,
+   "sha256": "f41041d146db43938a33ea56b47f10860ac61cef1c85357724ba72271b0c10a2"
+  },
+  {
+   "id": "SB-MN-1186",
+   "name": "Drum kit",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "drums",
+    "drummer",
+    "rock",
+    "music",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1186.svg",
+   "thumb": "thumb/SB-MN-1186.webp",
+   "bytes": 107494,
+   "sha256": "f9a473a27be3522c5206a6678e8c5fa960cdbcdc7a946cb8e4b99090dc4560ae"
+  },
+  {
+   "id": "SB-MN-1187",
+   "name": "Vintage microphone",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "microphone",
+    "singer",
+    "vocals",
+    "music",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1187.svg",
+   "thumb": "thumb/SB-MN-1187.webp",
+   "bytes": 40080,
+   "sha256": "a2217e58572413b28744b37c09ad09f8f5a8f8587a3776e4c4876e723a6912e7"
+  },
+  {
+   "id": "SB-MN-1188",
+   "name": "Guitarist on stage",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "guitarist",
+    "stage",
+    "rock",
+    "concert",
+    "music",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1188.svg",
+   "thumb": "thumb/SB-MN-1188.webp",
+   "bytes": 117189,
+   "sha256": "403ade30793c90a2499f7d6274e72754addb6d1d516585bd6178166677933140"
+  },
+  {
+   "id": "SB-MN-1189",
+   "name": "Vinyl record and turntable",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "vinyl",
+    "record",
+    "turntable",
+    "music",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1189.svg",
+   "thumb": "thumb/SB-MN-1189.webp",
+   "bytes": 41134,
+   "sha256": "69ad85d9e410680443450cbf483207ef312f202ca02f564c8359907c983b5eb2"
+  },
+  {
+   "id": "SB-MN-1190",
+   "name": "Flying V guitar with flames",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "flying",
+    "guitar",
+    "flames",
+    "rock",
+    "music",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1190.svg",
+   "thumb": "thumb/SB-MN-1190.webp",
+   "bytes": 62579,
+   "sha256": "2411698c6b318aac26cf94ebbd4ab439f5b937e34dc83a7ab8f5fccc49c2d604"
+  },
+  {
+   "id": "SB-MN-1191",
+   "name": "Piano keys and notes",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "piano",
+    "keys",
+    "notes",
+    "music",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1191.svg",
+   "thumb": "thumb/SB-MN-1191.webp",
+   "bytes": 32165,
+   "sha256": "e77001c1f4935131bdea853692db6ef7d2bb57bb2848bbad988fef9143344cc9"
+  },
+  {
+   "id": "SB-MN-1192",
+   "name": "Vintage jukebox",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "jukebox",
+    "retro",
+    "50s",
+    "music",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1192.svg",
+   "thumb": "thumb/SB-MN-1192.webp",
+   "bytes": 52267,
+   "sha256": "6906efb5df0c63e501fe246095021504908015624c8ea0195ddf711a1ab7f6e6"
+  },
+  {
+   "id": "SB-MN-1193",
+   "name": "Guitar with angel wings",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "guitar",
+    "wings",
+    "memorial",
+    "rock",
+    "music",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1193.svg",
+   "thumb": "thumb/SB-MN-1193.webp",
+   "bytes": 87545,
+   "sha256": "696af17b341fb644c32c3c71c3b48fc6b4c5f4121e659f3e877c5cd55e314264"
+  },
+  {
+   "id": "SB-MN-1194",
+   "name": "Classic cruiser motorcycle",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "motorcycle",
+    "cruiser",
+    "chrome",
+    "biker",
+    "motorcycles",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1194.svg",
+   "thumb": "thumb/SB-MN-1194.webp",
+   "bytes": 91572,
+   "sha256": "a42d625f936dfe8336cc71920501f14ad27be2db6adb576c09376a1a5e0d5b26"
+  },
+  {
+   "id": "SB-MN-1195",
+   "name": "Biker riding a cruiser",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "biker",
+    "ride",
+    "highway",
+    "motorcycle",
+    "motorcycles",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1195.svg",
+   "thumb": "thumb/SB-MN-1195.webp",
+   "bytes": 121019,
+   "sha256": "0e3e27876878294f448edde01b7d2e31156a96fd2cb00d670cd4077d51238139"
+  },
+  {
+   "id": "SB-MN-1196",
+   "name": "V-twin engine",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "twin",
+    "engine",
+    "motorcycle",
+    "chrome",
+    "engines",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1196.svg",
+   "thumb": "thumb/SB-MN-1196.webp",
+   "bytes": 121710,
+   "sha256": "ee9d342dced1ede3d2e5a23e86a8153fc5d43046bc9938e80cc4301208dcb264"
+  },
+  {
+   "id": "SB-MN-1197",
+   "name": "1932 hot rod with flames",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "hot",
+    "rod",
+    "ford",
+    "flames",
+    "custom",
+    "rods",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1197.svg",
+   "thumb": "thumb/SB-MN-1197.webp",
+   "bytes": 89732,
+   "sha256": "eb429d727b2405238d1277246afe8db9f6d21c3ab7ae2883fd47571739a88a97"
+  },
+  {
+   "id": "SB-MN-1198",
+   "name": "Classic muscle car",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "muscle",
+    "car",
+    "v8",
+    "classic",
+    "american",
+    "cars",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1198.svg",
+   "thumb": "thumb/SB-MN-1198.webp",
+   "bytes": 72314,
+   "sha256": "fa3183b4f27053b72353fca63b229c97bfdb2b2104ba1ed3befe19eae67ba12a"
+  },
+  {
+   "id": "SB-MN-1199",
+   "name": "Pistons, wrench and checkered flag",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "pistons",
+    "wrench",
+    "racing",
+    "checkered",
+    "flag",
+    "engines",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1199.svg",
+   "thumb": "thumb/SB-MN-1199.webp",
+   "bytes": 55416,
+   "sha256": "fb452a7eb4ad4a3be6e2781cacff1ff3c4b6d650bc150ef58df791ee7cd76dc7"
+  },
+  {
+   "id": "SB-MN-120",
+   "name": "Fern",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "fern",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-120.svg",
+   "thumb": "thumb/SB-MN-120.webp",
+   "bytes": 159967,
+   "sha256": "394f049f880bd720d6a43129ad14aa4a8f01781a0b3b89b059908445c3162bc5"
+  },
+  {
+   "id": "SB-MN-1200",
+   "name": "Vintage pickup truck",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "pickup",
+    "vintage",
+    "truck",
+    "classic",
+    "trucks",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1200.svg",
+   "thumb": "thumb/SB-MN-1200.webp",
+   "bytes": 57213,
+   "sha256": "311f8b41005c3d74f1e9e9d334cee3ec41fab852841a12b943d0d9a29f59a727"
+  },
+  {
+   "id": "SB-MN-1201",
+   "name": "Chopper motorcycle",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "chopper",
+    "motorcycle",
+    "custom",
+    "biker",
+    "motorcycles",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1201.svg",
+   "thumb": "thumb/SB-MN-1201.webp",
+   "bytes": 104965,
+   "sha256": "5f03616f3114bee2d112f99a17f14871e160dbb629e208cda5ec7697174ed167"
+  },
+  {
+   "id": "SB-MN-1202",
+   "name": "V8 engine with supercharger",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "v8",
+    "engine",
+    "supercharger",
+    "hot",
+    "rod",
+    "engines",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1202.svg",
+   "thumb": "thumb/SB-MN-1202.webp",
+   "bytes": 104630,
+   "sha256": "9f4821f69e53218780006aa33f61319143b999ba554f5e814c5002d042408acd"
   },
   {
    "id": "SB-MN-1203",
@@ -582,6 +1519,42 @@
    "sha256": "da337d6aa3aa68acaf6b52e8ab99e85fc210ab4318fef429ed8f0ef6eefd85b9"
   },
   {
+   "id": "SB-MN-1205",
+   "name": "Fly fisherman casting",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "fly",
+    "fishing",
+    "river",
+    "angler",
+    "casting",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1205.svg",
+   "thumb": "thumb/SB-MN-1205.webp",
+   "bytes": 87174,
+   "sha256": "76c2996caa91406fb2d80578fd6c517a4911c3bfb9b05039ae900c9f14ec980f"
+  },
+  {
+   "id": "SB-MN-1206",
+   "name": "Fishing boat on a calm lake",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "boat",
+    "lake",
+    "angler",
+    "sunrise",
+    "boats",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1206.svg",
+   "thumb": "thumb/SB-MN-1206.webp",
+   "bytes": 105551,
+   "sha256": "a275cae22ed7bdcfbc59c7a0c3dfa2b50616a2aba55bce8f5758819928b41bfe"
+  },
+  {
    "id": "SB-MN-1207",
    "name": "Trout leaping with a fly",
    "category": "sports",
@@ -600,6 +1573,60 @@
    "sha256": "8628fa198e9e7798d4838eae812cb6a5707a22a288f18f6abb2b01726895ba72"
   },
   {
+   "id": "SB-MN-1208",
+   "name": "Rod, reel and tackle box",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "tackle",
+    "box",
+    "rod",
+    "reel",
+    "lures",
+    "fishing",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1208.svg",
+   "thumb": "thumb/SB-MN-1208.webp",
+   "bytes": 92355,
+   "sha256": "7117f454a175ca6be813eb041ac878762bc92e98903a8afddae323aabf7ffbd1"
+  },
+  {
+   "id": "SB-MN-1209",
+   "name": "Father and son fishing from a dock",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "father",
+    "son",
+    "dock",
+    "fishing",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1209.svg",
+   "thumb": "thumb/SB-MN-1209.webp",
+   "bytes": 120311,
+   "sha256": "6310dcefa2d580040c747997c3150ad691cf762c060c2cf171aadd9a1275c2f2"
+  },
+  {
+   "id": "SB-MN-1210",
+   "name": "Fishing flies and fly reel",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "fly",
+    "fishing",
+    "flies",
+    "reel",
+    "trout",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1210.svg",
+   "thumb": "thumb/SB-MN-1210.webp",
+   "bytes": 123136,
+   "sha256": "f504054a4d60b73f652fde1dbe83941d34409ea5c2920d5aba1df9c936ff6070"
+  },
+  {
    "id": "SB-MN-1211",
    "name": "Northern pike",
    "category": "sports",
@@ -615,6 +1642,478 @@
    "thumb": "thumb/SB-MN-1211.webp",
    "bytes": 53611,
    "sha256": "8bd1ed04dab018ff494fde0d8e192b3a2bd0226d1d4828eacfa054acded8b0cc"
+  },
+  {
+   "id": "SB-MN-1212",
+   "name": "Fishing trawler at sea",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "trawler",
+    "boat",
+    "sea",
+    "gulls",
+    "boats",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1212.svg",
+   "thumb": "thumb/SB-MN-1212.webp",
+   "bytes": 88293,
+   "sha256": "e2f08bc5fa68593fde480c7ad8ecbef724b1b0e6c0d85bc827bc2a9058f5f1d6"
+  },
+  {
+   "id": "SB-MN-1213",
+   "name": "Fishing hat with lures and net",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "fishing",
+    "hat",
+    "lures",
+    "net",
+    "angler",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1213.svg",
+   "thumb": "thumb/SB-MN-1213.webp",
+   "bytes": 109473,
+   "sha256": "35b515d67171c314b53f6db3dcec8df77f81af30e6cd21ea85e14ac3c3e638be"
+  },
+  {
+   "id": "SB-MN-1214",
+   "name": "Semi truck on the open highway at sunset",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "semi",
+    "truck",
+    "highway",
+    "trucker",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1214.svg",
+   "thumb": "thumb/SB-MN-1214.webp",
+   "bytes": 79756,
+   "sha256": "fd013e0439132086fef2c0a53bca6ff5971821bbf20f034885099f038fa4acd2"
+  },
+  {
+   "id": "SB-MN-1215",
+   "name": "Big rig front view with chrome grille",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "big",
+    "rig",
+    "grille",
+    "chrome",
+    "trucker",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1215.svg",
+   "thumb": "thumb/SB-MN-1215.webp",
+   "bytes": 63236,
+   "sha256": "cbd63302cb6fd2579fdc2401f4cad7abae71ba821a07cadca72fbc5fbd7b7ebb"
+  },
+  {
+   "id": "SB-MN-1216",
+   "name": "CB radio with coiled microphone",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "cb",
+    "radio",
+    "microphone",
+    "trucker",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1216.svg",
+   "thumb": "thumb/SB-MN-1216.webp",
+   "bytes": 58253,
+   "sha256": "503e9b67940e68f31c3d7e95f0a1d31436fe69f5b2694730943918bde1a93b49"
+  },
+  {
+   "id": "SB-MN-1217",
+   "name": "Road map with route and thermos",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "road",
+    "map",
+    "route",
+    "thermos",
+    "trucker",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1217.svg",
+   "thumb": "thumb/SB-MN-1217.webp",
+   "bytes": 53731,
+   "sha256": "5097de162828fd725b8f566f8266092b0c962377fe22b1e576fb44e6c749efae"
+  },
+  {
+   "id": "SB-MN-1218",
+   "name": "Trucker at the wheel",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "trucker",
+    "driver",
+    "cab",
+    "wheel",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1218.svg",
+   "thumb": "thumb/SB-MN-1218.webp",
+   "bytes": 120986,
+   "sha256": "529c139ffdc7d677a4d9336b22332aad36ab28d69d72c84628eac99d54b62eef"
+  },
+  {
+   "id": "SB-MN-1219",
+   "name": "Semi truck in the mountains",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "semi",
+    "mountain",
+    "road",
+    "pines",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1219.svg",
+   "thumb": "thumb/SB-MN-1219.webp",
+   "bytes": 126729,
+   "sha256": "35a51c10cb5ae28266eea8cdd09c96e3b539fd5503ed5958869617ed1bf6b395"
+  },
+  {
+   "id": "SB-MN-1220",
+   "name": "Chrome stacks and air horns",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "chrome",
+    "stacks",
+    "air",
+    "horn",
+    "big",
+    "rig",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1220.svg",
+   "thumb": "thumb/SB-MN-1220.webp",
+   "bytes": 75068,
+   "sha256": "6f90c737d365a1944a7ec14e518a18381ba4b05d724f511e00813f7d6e47b128"
+  },
+  {
+   "id": "SB-MN-1221",
+   "name": "Trucker cap, gloves and thermos",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "trucker",
+    "cap",
+    "gloves",
+    "thermos",
+    "dashboard",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1221.svg",
+   "thumb": "thumb/SB-MN-1221.webp",
+   "bytes": 68466,
+   "sha256": "dff92954f649f01a80a890a67d84609cd9f305669abccae8998308fbe66c491d"
+  },
+  {
+   "id": "SB-MN-1222",
+   "name": "Lone semi on a long road at sunset",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "highway",
+    "road",
+    "semi",
+    "sunset",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1222.svg",
+   "thumb": "thumb/SB-MN-1222.webp",
+   "bytes": 79469,
+   "sha256": "d9f2fa2980757a99123ed656d3488016baece2cb3b8c2c1a9451285c7749ce7b"
+  },
+  {
+   "id": "SB-MN-1223",
+   "name": "Steering wheel with angel wings",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "steering",
+    "wheel",
+    "wings",
+    "memorial",
+    "trucker",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1223.svg",
+   "thumb": "thumb/SB-MN-1223.webp",
+   "bytes": 69386,
+   "sha256": "0505bbd09506b7c3e625cce4df0a062766f8f80ac31a73c6b1b64ebb11814821"
+  },
+  {
+   "id": "SB-MN-1224",
+   "name": "Red barn beside a tall silo with a windmill and a split-rail fence",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "farmer",
+    "red",
+    "barn",
+    "tall",
+    "silo",
+    "windmill",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1224.svg",
+   "thumb": "thumb/SB-MN-1224.webp",
+   "bytes": 93371,
+   "sha256": "48573602992901edf35c965680e96bf3fbd3469d8b008b1e095260e2c785a153"
+  },
+  {
+   "id": "SB-MN-1225",
+   "name": "Farm tractor with large rear wheels plowing a field, side view",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "farmer",
+    "farm",
+    "tractor",
+    "large",
+    "rear",
+    "wheels",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1225.svg",
+   "thumb": "thumb/SB-MN-1225.webp",
+   "bytes": 65406,
+   "sha256": "1b9565894689fdb34742b22ce515e908a4f28353cc6dcfd1ca9e32e6e7416557"
+  },
+  {
+   "id": "SB-MN-1226",
+   "name": "Combine harvester cutting a wheat field",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "farmer",
+    "combine",
+    "harvester",
+    "cutting",
+    "wheat",
+    "field",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1226.svg",
+   "thumb": "thumb/SB-MN-1226.webp",
+   "bytes": 144458,
+   "sha256": "6a897cb548cd813e0909843bce7bcd9733c8323b0e3759cbacd998a2cfb014bf"
+  },
+  {
+   "id": "SB-MN-1227",
+   "name": "Bundle of wheat stalks tied with a ribbon",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "farmer",
+    "bundle",
+    "wheat",
+    "stalks",
+    "tied",
+    "ribbon",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1227.svg",
+   "thumb": "thumb/SB-MN-1227.webp",
+   "bytes": 65198,
+   "sha256": "a941eb10aafe6c558ae8435e2e920155b4b605105281735c1e948f1a808aaa64"
+  },
+  {
+   "id": "SB-MN-1228",
+   "name": "Farmer in a straw hat leaning on a pitchfork at sunrise, field rows behind",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "farmer",
+    "straw",
+    "hat",
+    "leaning",
+    "pitchfork",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1228.svg",
+   "thumb": "thumb/SB-MN-1228.webp",
+   "bytes": 94306,
+   "sha256": "da0263b5b7fa6fc3b5849e1730c9eccef27c506606cc7570a06374b345203932"
+  },
+  {
+   "id": "SB-MN-1229",
+   "name": "Pair of work boots and a straw hat beside a hay bale",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "farmer",
+    "pair",
+    "work",
+    "boots",
+    "straw",
+    "hat",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1229.svg",
+   "thumb": "thumb/SB-MN-1229.webp",
+   "bytes": 145521,
+   "sha256": "8b63be36f2272e5289c92f11ae939bb2622ec40156c567954bac74f031c146bd"
+  },
+  {
+   "id": "SB-MN-123",
+   "name": "Helping hands",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "helping",
+    "hands",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-123.svg",
+   "thumb": "thumb/SB-MN-123.webp",
+   "bytes": 168365,
+   "sha256": "bc0e0df2c4dba799f00ecf382c9493301b9339d12fd9a54b3e2b71ac9088efdd"
+  },
+  {
+   "id": "SB-MN-1230",
+   "name": "Farmhouse with a porch and a big oak tree",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "farmer",
+    "farmhouse",
+    "porch",
+    "big",
+    "oak",
+    "tree",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1230.svg",
+   "thumb": "thumb/SB-MN-1230.webp",
+   "bytes": 241116,
+   "sha256": "f8a5ca326417e15f1b360af1b0f199c1681ba8836f7a6b71b19dff86c9322533"
+  },
+  {
+   "id": "SB-MN-1231",
+   "name": "Farm tractor pulling a hay wagon down a country lane",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "farmer",
+    "farm",
+    "tractor",
+    "pulling",
+    "hay",
+    "wagon",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1231.svg",
+   "thumb": "thumb/SB-MN-1231.webp",
+   "bytes": 157223,
+   "sha256": "d896f91877804b2d8f171d250cac22b44b953353b392f557a3205234dccad72a"
+  },
+  {
+   "id": "SB-MN-1232",
+   "name": "Old pickup truck parked by a barn with corn rows",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "farmer",
+    "old",
+    "pickup",
+    "truck",
+    "parked",
+    "barn",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1232.svg",
+   "thumb": "thumb/SB-MN-1232.webp",
+   "bytes": 110938,
+   "sha256": "7f2e59f12e5732cc447ddd82f0463201794b3600b4723b2fb7b057fbacb94fbd"
+  },
+  {
+   "id": "SB-MN-1233",
+   "name": "Rooster standing on a fence post at dawn with sun rays",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "farmer",
+    "rooster",
+    "standing",
+    "fence",
+    "post",
+    "dawn",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1233.svg",
+   "thumb": "thumb/SB-MN-1233.webp",
+   "bytes": 78212,
+   "sha256": "76cb9b58e62a28ee396700224c8079fa1d1870aad9bdc74d3c10cc10fc639677"
+  },
+  {
+   "id": "SB-MN-1234",
+   "name": "Lineman in a hard hat climbing a wooden utility pole with a safety belt",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "lineman",
+    "hard",
+    "hat",
+    "climbing",
+    "wooden",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1234.svg",
+   "thumb": "thumb/SB-MN-1234.webp",
+   "bytes": 108204,
+   "sha256": "4d1036b1cf6a980bff6b88742eae3740fee99fc768046a1115656697c299155a"
+  },
+  {
+   "id": "SB-MN-1235",
+   "name": "Bucket truck with a raised boom and a worker at the top near power lines",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "lineman",
+    "bucket",
+    "truck",
+    "raised",
+    "boom",
+    "worker",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1235.svg",
+   "thumb": "thumb/SB-MN-1235.webp",
+   "bytes": 71128,
+   "sha256": "140eae58c912f7f4469564f38317ede5c5fa61ffc000f8e0bb635b15e4b38f20"
+  },
+  {
+   "id": "SB-MN-1236",
+   "name": "Tall steel transmission tower with power lines",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "lineman",
+    "tall",
+    "steel",
+    "transmission",
+    "tower",
+    "power",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1236.svg",
+   "thumb": "thumb/SB-MN-1236.webp",
+   "bytes": 93667,
+   "sha256": "043463b92bb4288568a68075dc74a4ef8170098ef524a3ed7e83a20c0b4a3586"
   },
   {
    "id": "SB-MN-1237",
@@ -636,6 +2135,100 @@
    "sha256": "7f1b78ccaf1c3b27b5f2ac6453e0bf91fe1353a9a101a970f24dca2fb0666694"
   },
   {
+   "id": "SB-MN-1238",
+   "name": "Pair of climbing spikes, a leather tool belt with pliers and a hard hat",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "lineman",
+    "pair",
+    "climbing",
+    "spikes",
+    "leather",
+    "tool",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1238.svg",
+   "thumb": "thumb/SB-MN-1238.webp",
+   "bytes": 137649,
+   "sha256": "32ddb5d489b890fd63ca0b2827e27bf87836147f245231d911ef9b5f6911c2d2"
+  },
+  {
+   "id": "SB-MN-1239",
+   "name": "Lineman working on a pole against a big sun",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "lineman",
+    "working",
+    "pole",
+    "against",
+    "big",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1239.svg",
+   "thumb": "thumb/SB-MN-1239.webp",
+   "bytes": 94322,
+   "sha256": "ff4b5c3e70647558a190f1221400ed3de3bd451d64dec75122917aeb1f97271c"
+  },
+  {
+   "id": "SB-MN-1240",
+   "name": "Glass insulators on a wooden crossarm with wires",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "lineman",
+    "glass",
+    "insulators",
+    "wooden",
+    "crossarm",
+    "wires",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1240.svg",
+   "thumb": "thumb/SB-MN-1240.webp",
+   "bytes": 81102,
+   "sha256": "a7635790c2128254858bc8f152bf27d30a3f3919739f069f2400536bfd609ded"
+  },
+  {
+   "id": "SB-MN-1241",
+   "name": "Lightning bolt crossing power lines with a hard hat",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "lineman",
+    "lightning",
+    "bolt",
+    "crossing",
+    "power",
+    "lines",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1241.svg",
+   "thumb": "thumb/SB-MN-1241.webp",
+   "bytes": 28880,
+   "sha256": "ce074be8533505ca50cc50cf31d75de73f12d4bb9a9001c7460379d4894b2c70"
+  },
+  {
+   "id": "SB-MN-1242",
+   "name": "Electrician's tools: wire cutters, screwdriver, voltage tester and coiled wire",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "lineman",
+    "electrician",
+    "tools",
+    "wire",
+    "cutters",
+    "screwdriver",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1242.svg",
+   "thumb": "thumb/SB-MN-1242.webp",
+   "bytes": 51434,
+   "sha256": "c6f887f5bc29b08f5c3bf6fb6bd0ec78c04aa20fd90f0eb687be3f20b458c12c"
+  },
+  {
    "id": "SB-MN-1243",
    "name": "Utility pole with angel wings and a halo",
    "category": "occupation",
@@ -653,6 +2246,226 @@
    "thumb": "thumb/SB-MN-1243.webp",
    "bytes": 81233,
    "sha256": "3c671f8c4ed99419feac010c4fc2385d07fa8cf9a84f2d0f25d628e111faf4d3"
+  },
+  {
+   "id": "SB-MN-1244",
+   "name": "Firefighter helmet with a front shield resting on crossed axes",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "firefighter",
+    "helmet",
+    "front",
+    "shield",
+    "resting",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1244.svg",
+   "thumb": "thumb/SB-MN-1244.webp",
+   "bytes": 35158,
+   "sha256": "0b4bf7d91d8d458e23b1d207c2a2cd14a6a630e5dead7a8f67b96b2086020c87"
+  },
+  {
+   "id": "SB-MN-1245",
+   "name": "Fire engine truck in side view with a ladder on top",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "firefighter",
+    "fire",
+    "engine",
+    "truck",
+    "side",
+    "view",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1245.svg",
+   "thumb": "thumb/SB-MN-1245.webp",
+   "bytes": 74469,
+   "sha256": "43e712e4563c67942b35c19ce393b4f69b077bbcc4b7ce1e8b5812e2536bb7f0"
+  },
+  {
+   "id": "SB-MN-1246",
+   "name": "Firefighter carrying a child out of a smoky building",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "firefighter",
+    "carrying",
+    "child",
+    "smoky",
+    "building",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1246.svg",
+   "thumb": "thumb/SB-MN-1246.webp",
+   "bytes": 96746,
+   "sha256": "bc59ee5867032397be7f9809a01637e44947dea02eac3839772da28f693ed5ab"
+  },
+  {
+   "id": "SB-MN-1247",
+   "name": "Fire hydrant with a coiled hose and nozzle",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "firefighter",
+    "fire",
+    "hydrant",
+    "coiled",
+    "hose",
+    "nozzle",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1247.svg",
+   "thumb": "thumb/SB-MN-1247.webp",
+   "bytes": 52021,
+   "sha256": "d85917d398afda03384aceb14b084a72dc09403bde3eff2a03d9a9b17ee14070"
+  },
+  {
+   "id": "SB-MN-1248",
+   "name": "Maltese cross shield with a ladder and axe",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "firefighter",
+    "maltese",
+    "cross",
+    "shield",
+    "ladder",
+    "axe",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1248.svg",
+   "thumb": "thumb/SB-MN-1248.webp",
+   "bytes": 31816,
+   "sha256": "a3668731e9547c19e43f48dc637366114df22decf58c14f4fc7abdb61f770d6f"
+  },
+  {
+   "id": "SB-MN-1249",
+   "name": "Firefighter in full gear climbing a ladder with flames behind",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "firefighter",
+    "full",
+    "gear",
+    "climbing",
+    "ladder",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1249.svg",
+   "thumb": "thumb/SB-MN-1249.webp",
+   "bytes": 93010,
+   "sha256": "d983704db368a36fb2c7c0090e5a763ca1ae6188155e0f949fdee55da82b6b8a"
+  },
+  {
+   "id": "SB-MN-1250",
+   "name": "Flames rising behind a firefighter helmet and boots",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "firefighter",
+    "flames",
+    "rising",
+    "helmet",
+    "boots",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1250.svg",
+   "thumb": "thumb/SB-MN-1250.webp",
+   "bytes": 52597,
+   "sha256": "920727d3222b9d1014090aae7d6e3059defbdd74bd0316406dfdd8ea6c56c54c"
+  },
+  {
+   "id": "SB-MN-1251",
+   "name": "Ladder truck raising its aerial ladder against a building",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "firefighter",
+    "ladder",
+    "truck",
+    "raising",
+    "aerial",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1251.svg",
+   "thumb": "thumb/SB-MN-1251.webp",
+   "bytes": 119865,
+   "sha256": "a61980b0823907eaa286732eefc5d833cbcfa8bfbe31d9a1cb042207393dbd06"
+  },
+  {
+   "id": "SB-MN-1252",
+   "name": "Firefighter's axe, hose nozzle and breathing mask arranged together",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "firefighter",
+    "axe",
+    "hose",
+    "nozzle",
+    "breathing",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1252.svg",
+   "thumb": "thumb/SB-MN-1252.webp",
+   "bytes": 57968,
+   "sha256": "c029d57232a06bfaa3b250c2da18d238649c5a1f546d5a0866d1bd6921cf8121"
+  },
+  {
+   "id": "SB-MN-1253",
+   "name": "Firefighter helmet and boots with large angel wings behind them",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "firefighter",
+    "helmet",
+    "boots",
+    "large",
+    "angel",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1253.svg",
+   "thumb": "thumb/SB-MN-1253.webp",
+   "bytes": 83182,
+   "sha256": "eeadd3fd7cb6e31f08c87e54608afbcd0d9a545e28448694cf6661fc9d04ef77"
+  },
+  {
+   "id": "SB-MN-1254",
+   "name": "Police badge shield with a star center",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "police",
+    "badge",
+    "shield",
+    "star",
+    "center",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1254.svg",
+   "thumb": "thumb/SB-MN-1254.webp",
+   "bytes": 52064,
+   "sha256": "9986ff0c40cdcf50687c26af4df917ec2017a91f78aaf923d01181193f440224"
+  },
+  {
+   "id": "SB-MN-1255",
+   "name": "Patrol car in front three-quarter view with a light bar",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "police",
+    "patrol",
+    "car",
+    "front",
+    "quarter",
+    "view",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1255.svg",
+   "thumb": "thumb/SB-MN-1255.webp",
+   "bytes": 73123,
+   "sha256": "23ed637fc4101d2fb9933bd82857b2143aa7d47d8da48025b0b46403728d7635"
   },
   {
    "id": "SB-MN-1256",
@@ -673,6 +2486,24 @@
    "sha256": "51c209c05f115d3e742c8666e55859ed1eb621dc7ab6964dd46e4f65611c0bc5"
   },
   {
+   "id": "SB-MN-1257",
+   "name": "Police officer saluting in uniform and cap, head and shoulders",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "police",
+    "officer",
+    "saluting",
+    "uniform",
+    "cap",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1257.svg",
+   "thumb": "thumb/SB-MN-1257.webp",
+   "bytes": 66559,
+   "sha256": "7eee58644c30b03514675afdf8164315ce79eb880cbc05e359c3fe862324f94e"
+  },
+  {
    "id": "SB-MN-1258",
    "name": "Thin blue line flag rippling on a pole with an eagle on top",
    "category": "occupation",
@@ -690,6 +2521,112 @@
    "thumb": "thumb/SB-MN-1258.webp",
    "bytes": 60742,
    "sha256": "09ee808c4d4cef73d8f93435be33dedafcc0321bdaa5a050872399cd81491f6e"
+  },
+  {
+   "id": "SB-MN-1259",
+   "name": "Police motorcycle officer riding a motorcycle, side view",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "police",
+    "motorcycle",
+    "officer",
+    "riding",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1259.svg",
+   "thumb": "thumb/SB-MN-1259.webp",
+   "bytes": 90560,
+   "sha256": "426947dd1d909b01a7b238df1b0e10da957a194813461b49cc121fcd840f629d"
+  },
+  {
+   "id": "SB-MN-126",
+   "name": "Hands releasing a dove",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "hands",
+    "releasing",
+    "dove",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-126.svg",
+   "thumb": "thumb/SB-MN-126.webp",
+   "bytes": 107684,
+   "sha256": "baef4cd847ecf5bc1f5cf32c5544b922d36214a077c34399b76966a9f08ea3b7"
+  },
+  {
+   "id": "SB-MN-1260",
+   "name": "Pair of handcuffs with a badge and a police cap",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "police",
+    "pair",
+    "handcuffs",
+    "badge",
+    "cap",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1260.svg",
+   "thumb": "thumb/SB-MN-1260.webp",
+   "bytes": 47331,
+   "sha256": "9c88e74d93bbd7e7c266eb926381eb7ba0418dde6a6f41901f99049dd619da7a"
+  },
+  {
+   "id": "SB-MN-1261",
+   "name": "Police duty belt with flashlight, radio and badge",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "police",
+    "duty",
+    "belt",
+    "flashlight",
+    "radio",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1261.svg",
+   "thumb": "thumb/SB-MN-1261.webp",
+   "bytes": 58088,
+   "sha256": "6ee554f5ce0ff6a40b6016c4ee1864764b3372561b4f78f406f01c7e0f765feb"
+  },
+  {
+   "id": "SB-MN-1262",
+   "name": "Lighthouse beam shining over a shield, symbol of protect and serve",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "police",
+    "lighthouse",
+    "beam",
+    "shining",
+    "shield",
+    "symbol",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1262.svg",
+   "thumb": "thumb/SB-MN-1262.webp",
+   "bytes": 33624,
+   "sha256": "72a4aef3d4af6c06ae1333bcd61a5c2623c6975fd849232a60265779e33a11dd"
+  },
+  {
+   "id": "SB-MN-1263",
+   "name": "Angel with large wings watching over a police cap",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "police",
+    "angel",
+    "large",
+    "wings",
+    "watching",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1263.svg",
+   "thumb": "thumb/SB-MN-1263.webp",
+   "bytes": 86096,
+   "sha256": "19e4b575aebf065e1a5371554fdb4ef4996d9c8e17d6565b6f024e5de18fbc04"
   },
   {
    "id": "SB-MN-1264",
@@ -786,6 +2723,23 @@
    "sha256": "3798658b308246411205c3ae6abe1d47e7dbc2953c066230775814f9ba3b8f69"
   },
   {
+   "id": "SB-MN-1269",
+   "name": "Military utility truck, off-road vehicle, side view",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "army",
+    "utility",
+    "truck",
+    "road",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1269.svg",
+   "thumb": "thumb/SB-MN-1269.webp",
+   "bytes": 99526,
+   "sha256": "35e5e04965192f9ab27a2261900d0820ba075b3c64eb1389e02c62a24ba2245d"
+  },
+  {
    "id": "SB-MN-1270",
    "name": "Soldier with a backpack walking on a road at sunset",
    "category": "military",
@@ -880,6 +2834,24 @@
    "sha256": "fe1eda34ae7c3e5bb5fdc0979ba144f32eb3328004c201671c12fbc25575dbda"
   },
   {
+   "id": "SB-MN-1275",
+   "name": "Warship at sea with rolling waves",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "navy",
+    "warship",
+    "sea",
+    "rolling",
+    "waves",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1275.svg",
+   "thumb": "thumb/SB-MN-1275.webp",
+   "bytes": 84369,
+   "sha256": "63b58b9b8adacd16bf0cd5c3929079794a1b211aed79286b58a636c312d33eac"
+  },
+  {
    "id": "SB-MN-1276",
    "name": "Sailor saluting in a white sailor cap, head and shoulders",
    "category": "military",
@@ -896,6 +2868,81 @@
    "thumb": "thumb/SB-MN-1276.webp",
    "bytes": 41634,
    "sha256": "1235d87519ea85a7b34e307a1403dbc5caf85c2a548eb35dd91b03cda03c4a3a"
+  },
+  {
+   "id": "SB-MN-1277",
+   "name": "Submarine surfacing in the sea with waves",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "navy",
+    "submarine",
+    "surfacing",
+    "sea",
+    "waves",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1277.svg",
+   "thumb": "thumb/SB-MN-1277.webp",
+   "bytes": 43113,
+   "sha256": "b4ec1d60562f3e883fe00c4d2baa61f0eed3995a14657e585df862d7ff8f21df"
+  },
+  {
+   "id": "SB-MN-1278",
+   "name": "Ship's wheel with a compass rose and a rope border",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "navy",
+    "ship",
+    "wheel",
+    "compass",
+    "rose",
+    "rope",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1278.svg",
+   "thumb": "thumb/SB-MN-1278.webp",
+   "bytes": 86575,
+   "sha256": "15c241591f7c18e1c491cb2c326e51631b785e58b16d0686de6fb90f9d3fcafd"
+  },
+  {
+   "id": "SB-MN-1279",
+   "name": "Aircraft carrier with jets on deck seen from the side",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "navy",
+    "aircraft",
+    "carrier",
+    "jets",
+    "deck",
+    "seen",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1279.svg",
+   "thumb": "thumb/SB-MN-1279.webp",
+   "bytes": 50288,
+   "sha256": "0be8a738ade6ad8cad5e32c5c382951326a092762e488da019facffad4b34dd2"
+  },
+  {
+   "id": "SB-MN-1280",
+   "name": "Lighthouse on a rocky shore with crashing waves and gulls",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "navy",
+    "lighthouse",
+    "rocky",
+    "shore",
+    "crashing",
+    "waves",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1280.svg",
+   "thumb": "thumb/SB-MN-1280.webp",
+   "bytes": 75282,
+   "sha256": "e6bdd572f80aebea2e75d91e7e43b790aab8354b30bbb014ce8d54b9383e3f73"
   },
   {
    "id": "SB-MN-1281",
@@ -917,6 +2964,25 @@
    "sha256": "4f06d57fafbdf9beb81fd55b471f374c2633165a8a53d8f45c8568f4b97ff315"
   },
   {
+   "id": "SB-MN-1282",
+   "name": "Sailing ship with full sails on rolling waves",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "navy",
+    "sailing",
+    "ship",
+    "full",
+    "sails",
+    "rolling",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1282.svg",
+   "thumb": "thumb/SB-MN-1282.webp",
+   "bytes": 95521,
+   "sha256": "5057a7188b21b2446d8171cdbbe6c5744bb78181fbb9e44f0b271d756410580c"
+  },
+  {
    "id": "SB-MN-1283",
    "name": "Sailor at the ship's bow at sunset with a seagull",
    "category": "military",
@@ -934,6 +3000,25 @@
    "thumb": "thumb/SB-MN-1283.webp",
    "bytes": 60168,
    "sha256": "c1ad9951da719b880a8cfb350d5681d66bddc5e4668fe0e704de207b4184f290"
+  },
+  {
+   "id": "SB-MN-1284",
+   "name": "Fighter jet climbing steeply into clouds, side view",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "air",
+    "force",
+    "fighter",
+    "jet",
+    "climbing",
+    "steeply",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1284.svg",
+   "thumb": "thumb/SB-MN-1284.webp",
+   "bytes": 62402,
+   "sha256": "70992435a92baa0f6baac759f2057797e901e0002a8f76ac77e610497c86daef"
   },
   {
    "id": "SB-MN-1285",
@@ -955,6 +3040,63 @@
    "sha256": "06a6da56833be1d3eeff22f8706de54f8e5ea1f6a3fdd1fea8973a63e17ca60f"
   },
   {
+   "id": "SB-MN-1286",
+   "name": "Pair of jet fighters flying in formation",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "air",
+    "force",
+    "pair",
+    "jet",
+    "fighters",
+    "flying",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1286.svg",
+   "thumb": "thumb/SB-MN-1286.webp",
+   "bytes": 61678,
+   "sha256": "cf55561298ae47b4fef94e3d2fb593724d048e50c501e96e68fd1dd89cd74faa"
+  },
+  {
+   "id": "SB-MN-1287",
+   "name": "Large transport cargo plane in flight",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "air",
+    "force",
+    "large",
+    "transport",
+    "cargo",
+    "plane",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1287.svg",
+   "thumb": "thumb/SB-MN-1287.webp",
+   "bytes": 68327,
+   "sha256": "516c606824f7914e6de5375efaed65ac7b1d379cfed46e2ce5e3b7fc0eb40395"
+  },
+  {
+   "id": "SB-MN-1288",
+   "name": "Military helicopter flying low over a hill",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "air",
+    "force",
+    "helicopter",
+    "flying",
+    "low",
+    "hill",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1288.svg",
+   "thumb": "thumb/SB-MN-1288.webp",
+   "bytes": 72624,
+   "sha256": "2acb1b615af029e78f77783a67e661c78db2e93333c03065e266cc8d228acec4"
+  },
+  {
    "id": "SB-MN-1289",
    "name": "Star in a circle with large spread eagle wings",
    "category": "military",
@@ -974,6 +3116,23 @@
    "sha256": "90a23797dc13e76fd62bae8948d2206914d48085cef5d7d9df74b71fa4334b8d"
   },
   {
+   "id": "SB-MN-129",
+   "name": "Hand holding a candle",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "hand",
+    "holding",
+    "candle",
+    "hands",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-129.svg",
+   "thumb": "thumb/SB-MN-129.webp",
+   "bytes": 43321,
+   "sha256": "2eaa2d498482f6dd30a31a66c1d2d6ecbcedbf53426ace7b26171656c9100021"
+  },
+  {
    "id": "SB-MN-1290",
    "name": "Aviator wings pin badge with a star in the center",
    "category": "military",
@@ -991,6 +3150,44 @@
    "thumb": "thumb/SB-MN-1290.webp",
    "bytes": 31023,
    "sha256": "c5c99341a12bb81be8856e987e3d252f6611ec79322d65c1829d70ef89d88445"
+  },
+  {
+   "id": "SB-MN-1291",
+   "name": "Airplane propeller beside a pilot's helmet with goggles",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "air",
+    "force",
+    "airplane",
+    "propeller",
+    "pilot",
+    "helmet",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1291.svg",
+   "thumb": "thumb/SB-MN-1291.webp",
+   "bytes": 52307,
+   "sha256": "cc099af4362bad7cc71d9880fd7966102bb697dc7c800c698fa27dc0cf9edc5d"
+  },
+  {
+   "id": "SB-MN-1292",
+   "name": "Jet fighter in a steep climb with a flag trailing behind it",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "air",
+    "force",
+    "jet",
+    "fighter",
+    "steep",
+    "climb",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1292.svg",
+   "thumb": "thumb/SB-MN-1292.webp",
+   "bytes": 63470,
+   "sha256": "f5eaec22b35b51b659b8a309a444ada64b3eab6b6aebd5299c82910a7803e326"
   },
   {
    "id": "SB-MN-1293",
@@ -1105,6 +3302,25 @@
    "thumb": "thumb/SB-MN-1298.webp",
    "bytes": 55433,
    "sha256": "501c6aac8641cd874a9156c6d76315d9b29a5a5543f7de41d1bb350ad7e1ad24"
+  },
+  {
+   "id": "SB-MN-1299",
+   "name": "Landing craft boat approaching a beach with waves",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "marines",
+    "landing",
+    "craft",
+    "boat",
+    "approaching",
+    "beach",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1299.svg",
+   "thumb": "thumb/SB-MN-1299.webp",
+   "bytes": 81067,
+   "sha256": "dcda19b0fac208fa4cdf21f3e3d53d9ccf9982ce1facea4449a7494361ff51d4"
   },
   {
    "id": "SB-MN-1301",
@@ -1363,6 +3579,24 @@
    "sha256": "d78c38664f849d458687f79f8ef985bccd5c04251da17ccac68e51a563549c9c"
   },
   {
+   "id": "SB-MN-1315",
+   "name": "Classroom chalkboard with a teacher's desk, an apple and a row of drawn shapes",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "teacher",
+    "classroom",
+    "chalkboard",
+    "desk",
+    "apple",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1315.svg",
+   "thumb": "thumb/SB-MN-1315.webp",
+   "bytes": 28036,
+   "sha256": "c074e02914524d7a6ed4c93d4d6900edd20f328b39733e188b95471915c471ca"
+  },
+  {
    "id": "SB-MN-1316",
    "name": "Open book with a quill pen and an owl",
    "category": "occupation",
@@ -1437,6 +3671,21 @@
    "sha256": "bfa41f1e4f2a50c83e59f93fc7471c49b60ac570b20eaace5a49c2bfd1613a6f"
   },
   {
+   "id": "SB-MN-132",
+   "name": "Hands over heart",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "hands",
+    "heart",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-132.svg",
+   "thumb": "thumb/SB-MN-132.webp",
+   "bytes": 91245,
+   "sha256": "fbd939adf9ca17d48830d8fb2113226435705d9a3762d1bcf282f8aac6c6e297"
+  },
+  {
    "id": "SB-MN-1320",
    "name": "Globe on a stand with books",
    "category": "occupation",
@@ -1473,6 +3722,80 @@
    "sha256": "0c7d7ded77ab53d2f04866d44ccf406abe85c905d8d024f8d9258369f5355ff4"
   },
   {
+   "id": "SB-MN-1322",
+   "name": "School bus on a country road",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "teacher",
+    "school",
+    "bus",
+    "country",
+    "road",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1322.svg",
+   "thumb": "thumb/SB-MN-1322.webp",
+   "bytes": 82165,
+   "sha256": "edba4d4f2b548fc59b58d2aadb0bed3f225d5869fae824d1880b3587b9161486"
+  },
+  {
+   "id": "SB-MN-1323",
+   "name": "Teacher's desk with a lamp, an apple and a flower vase",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "teacher",
+    "desk",
+    "lamp",
+    "apple",
+    "flower",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1323.svg",
+   "thumb": "thumb/SB-MN-1323.webp",
+   "bytes": 67944,
+   "sha256": "2bd81955fe1950eb05c817a3749bd3a06d87aac53737b7f2990f56cb350a14ba"
+  },
+  {
+   "id": "SB-MN-1324",
+   "name": "Whitetail buck with a large rack standing in a forest clearing",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "deer",
+    "hunter",
+    "whitetail",
+    "buck",
+    "large",
+    "rack",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1324.svg",
+   "thumb": "thumb/SB-MN-1324.webp",
+   "bytes": 191790,
+   "sha256": "f96100c734db64efa60f85990ba62e608db909c5c2cc4ccc6dc01861c6b286ee"
+  },
+  {
+   "id": "SB-MN-1325",
+   "name": "Trophy whitetail buck head with antlers in profile",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "deer",
+    "hunter",
+    "trophy",
+    "whitetail",
+    "buck",
+    "head",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1325.svg",
+   "thumb": "thumb/SB-MN-1325.webp",
+   "bytes": 50275,
+   "sha256": "d0392332e69007af378de61d95f494708060f2e959131ff9159f28d12b552575"
+  },
+  {
    "id": "SB-MN-1326",
    "name": "Deer stand in a tree overlooking a field at dawn",
    "category": "sports",
@@ -1490,6 +3813,25 @@
    "thumb": "thumb/SB-MN-1326.webp",
    "bytes": 171301,
    "sha256": "3ddcf20b5b10622ab1df6ba60d8b079bb213290b5540e166d557f91fb7351104"
+  },
+  {
+   "id": "SB-MN-1327",
+   "name": "Doe and a fawn at the edge of a forest",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "deer",
+    "hunter",
+    "doe",
+    "fawn",
+    "edge",
+    "forest",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1327.svg",
+   "thumb": "thumb/SB-MN-1327.webp",
+   "bytes": 143472,
+   "sha256": "fc9b183fb7e9305212784ae0267b459edf6bd576f7b399370842320f836868ee"
   },
   {
    "id": "SB-MN-1328",
@@ -1511,6 +3853,158 @@
    "sha256": "11b082f209f07cd897bf59c9b73f274fe5064de9482de0e73ad301b206f47088"
   },
   {
+   "id": "SB-MN-1329",
+   "name": "Whitetail buck leaping across a stream",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "deer",
+    "hunter",
+    "whitetail",
+    "buck",
+    "leaping",
+    "stream",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1329.svg",
+   "thumb": "thumb/SB-MN-1329.webp",
+   "bytes": 114404,
+   "sha256": "b2560093535111503b63e26f7ed65bc47b453249928303ca38d32f5f3e7e3f62"
+  },
+  {
+   "id": "SB-MN-1330",
+   "name": "Pair of antlers mounted on a wooden plaque",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "deer",
+    "hunter",
+    "pair",
+    "antlers",
+    "mounted",
+    "wooden",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1330.svg",
+   "thumb": "thumb/SB-MN-1330.webp",
+   "bytes": 65404,
+   "sha256": "6306ebc63d154accc8aba786346a0af6b76492f394934cff1329804af0862c45"
+  },
+  {
+   "id": "SB-MN-1331",
+   "name": "Bow with arrows and a quiver beside a camouflage cap",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "deer",
+    "hunter",
+    "bow",
+    "arrows",
+    "quiver",
+    "camouflage",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1331.svg",
+   "thumb": "thumb/SB-MN-1331.webp",
+   "bytes": 64197,
+   "sha256": "937dbbe7b3e0d9b136de0bf5c149465ec6e64dde1efa12f8f2be74db25393c61"
+  },
+  {
+   "id": "SB-MN-1332",
+   "name": "Buck standing in snow with falling snowflakes",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "deer",
+    "hunter",
+    "buck",
+    "standing",
+    "snow",
+    "falling",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1332.svg",
+   "thumb": "thumb/SB-MN-1332.webp",
+   "bytes": 91878,
+   "sha256": "9c3bf2b33b08feb8953e6a0b62a799c46f6c268c8b4804a19f5743cc84ae3713"
+  },
+  {
+   "id": "SB-MN-1333",
+   "name": "Whitetail buck silhouette against a large moon with pine trees",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "deer",
+    "hunter",
+    "whitetail",
+    "buck",
+    "silhouette",
+    "against",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1333.svg",
+   "thumb": "thumb/SB-MN-1333.webp",
+   "bytes": 114361,
+   "sha256": "1afb1a9ce2ecd5cf0c68ca478a7fe78153208497762d3cb84203f1dced6df86f"
+  },
+  {
+   "id": "SB-MN-1334",
+   "name": "Mallard drake flying with wings spread over marsh reeds",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "duck",
+    "hunter",
+    "mallard",
+    "drake",
+    "flying",
+    "wings",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1334.svg",
+   "thumb": "thumb/SB-MN-1334.webp",
+   "bytes": 70090,
+   "sha256": "f724eea3b5c6167925d99eb03943540d45ca2865b8d9d8a6d5d7f114df70ab05"
+  },
+  {
+   "id": "SB-MN-1335",
+   "name": "Pair of mallards landing on water with ripples",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "duck",
+    "hunter",
+    "pair",
+    "mallards",
+    "landing",
+    "water",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1335.svg",
+   "thumb": "thumb/SB-MN-1335.webp",
+   "bytes": 121373,
+   "sha256": "b85c59039cda51468d7cdafee58f20c4d0b5b4f495b67da06c6bc08ca157c9c1"
+  },
+  {
+   "id": "SB-MN-1336",
+   "name": "Duck decoy floating on water with cattails",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "duck",
+    "hunter",
+    "decoy",
+    "floating",
+    "water",
+    "cattails",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1336.svg",
+   "thumb": "thumb/SB-MN-1336.webp",
+   "bytes": 32953,
+   "sha256": "ce936defbc6bb01887491cfcce12a6137c6fb6f20b4173a94b0f104e8d3cd263"
+  },
+  {
    "id": "SB-MN-1337",
    "name": "Hunting dog retrieving a duck from the water",
    "category": "sports",
@@ -1530,6 +4024,82 @@
    "sha256": "f59fb45cef5f97f4329389642518218a45bedd9384dc4293fb8f69760d220c97"
   },
   {
+   "id": "SB-MN-1338",
+   "name": "Duck blind in the marsh with a boat and decoys",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "duck",
+    "hunter",
+    "blind",
+    "marsh",
+    "boat",
+    "decoys",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1338.svg",
+   "thumb": "thumb/SB-MN-1338.webp",
+   "bytes": 163310,
+   "sha256": "090d8d7b3aa978048c205687341cbb6867f011953efe19e5cce833cefdac6d36"
+  },
+  {
+   "id": "SB-MN-1339",
+   "name": "Wood duck drake standing on a log",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "duck",
+    "hunter",
+    "wood",
+    "drake",
+    "standing",
+    "log",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1339.svg",
+   "thumb": "thumb/SB-MN-1339.webp",
+   "bytes": 59758,
+   "sha256": "7f6b429d96dd1c6a9e5c2da66cb212ef9d8af4837ffe483fabf23e86afc8d749"
+  },
+  {
+   "id": "SB-MN-1340",
+   "name": "Flock of geese flying in a V formation at sunrise",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "duck",
+    "hunter",
+    "flock",
+    "geese",
+    "flying",
+    "formation",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1340.svg",
+   "thumb": "thumb/SB-MN-1340.webp",
+   "bytes": 88291,
+   "sha256": "60cc1cb1444413f0fa66a62115ee5abd1a385fad2469dfea6e1f6113add73771"
+  },
+  {
+   "id": "SB-MN-1341",
+   "name": "Canada goose standing in tall grass",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "duck",
+    "hunter",
+    "canada",
+    "goose",
+    "standing",
+    "tall",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1341.svg",
+   "thumb": "thumb/SB-MN-1341.webp",
+   "bytes": 54077,
+   "sha256": "5c3aa055c72585e649d4cf1db2b83b14552bf56505abb873c07a0c7195188cf1"
+  },
+  {
    "id": "SB-MN-1342",
    "name": "Hunter in waders with a duck call and a Labrador at his side",
    "category": "sports",
@@ -1546,6 +4116,25 @@
    "thumb": "thumb/SB-MN-1342.webp",
    "bytes": 108809,
    "sha256": "35e90940d7511471df56c7d3958676390ccc5aa3bf36752402014fe83ed974e8"
+  },
+  {
+   "id": "SB-MN-1343",
+   "name": "Mallard drake swimming with ripples and cattails",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "duck",
+    "hunter",
+    "mallard",
+    "drake",
+    "swimming",
+    "ripples",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1343.svg",
+   "thumb": "thumb/SB-MN-1343.webp",
+   "bytes": 47451,
+   "sha256": "d982ba44352ce8bd60b4c8a4aab83365503c2f90daabde4dacaaaf73069ecf20"
   },
   {
    "id": "SB-MN-1344",
@@ -1583,6 +4172,44 @@
    "thumb": "thumb/SB-MN-1345.webp",
    "bytes": 61709,
    "sha256": "68e3a7271c1a84e059c568b0f62c77420357213b2a6a1a57e92be534ff47d2e1"
+  },
+  {
+   "id": "SB-MN-1346",
+   "name": "Canoe resting on a lake shore beside a tent",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "camping",
+    "canoe",
+    "resting",
+    "lake",
+    "shore",
+    "tent",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1346.svg",
+   "thumb": "thumb/SB-MN-1346.webp",
+   "bytes": 79558,
+   "sha256": "00c2e74ba6ed2cbaf6d3ec08aed1f8f6debde6f9be0cd07d76d4018670e10e9b"
+  },
+  {
+   "id": "SB-MN-1347",
+   "name": "Camper trailer parked among tall pines",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "camping",
+    "camper",
+    "trailer",
+    "parked",
+    "among",
+    "tall",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1347.svg",
+   "thumb": "thumb/SB-MN-1347.webp",
+   "bytes": 87776,
+   "sha256": "888ed32279b7c84c708d3ae1eefb072b347433183295921f0f53445dd68e29ba"
   },
   {
    "id": "SB-MN-1348",
@@ -1638,6 +4265,25 @@
    "thumb": "thumb/SB-MN-1350.webp",
    "bytes": 91220,
    "sha256": "810dfcf4bc1c19600b9a7b9b158e757e6ccb24f672d62cacc53cb7f8a7d83171"
+  },
+  {
+   "id": "SB-MN-1351",
+   "name": "Hiking boots, a backpack and a walking stick by a tent",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "camping",
+    "hiking",
+    "boots",
+    "backpack",
+    "walking",
+    "stick",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1351.svg",
+   "thumb": "thumb/SB-MN-1351.webp",
+   "bytes": 75360,
+   "sha256": "d15903130f605b8eb0b21f5a444eb05d4a2ba7477bf3a550b2906f07847ec782"
   },
   {
    "id": "SB-MN-1352",
@@ -1754,6 +4400,61 @@
    "sha256": "970a9d9fd99adfd7edf0669f8fe7594e24148c7df9d9241e0884bf59656970ab"
   },
   {
+   "id": "SB-MN-1358",
+   "name": "Log cabin beside a mountain stream",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "mountains",
+    "log",
+    "cabin",
+    "mountain",
+    "stream",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1358.svg",
+   "thumb": "thumb/SB-MN-1358.webp",
+   "bytes": 135242,
+   "sha256": "cf8af77fb4b5283cdb3ae28814804daa65eebd97c2ff5549eedfdb1e30e61354"
+  },
+  {
+   "id": "SB-MN-1359",
+   "name": "Eagle soaring above mountain peaks",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "mountains",
+    "eagle",
+    "soaring",
+    "mountain",
+    "peaks",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1359.svg",
+   "thumb": "thumb/SB-MN-1359.webp",
+   "bytes": 96027,
+   "sha256": "f4f9f7641fbc6ae83257d5cc662bd893d9e30f56197b9044e0abacc68ba75e88"
+  },
+  {
+   "id": "SB-MN-1360",
+   "name": "Mountain goat standing on a rocky cliff",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "mountains",
+    "mountain",
+    "goat",
+    "standing",
+    "rocky",
+    "cliff",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1360.svg",
+   "thumb": "thumb/SB-MN-1360.webp",
+   "bytes": 72381,
+   "sha256": "175422c0ec652d0c256232b56bc6df8e8595e5e12cb1bb787321d019b4813017"
+  },
+  {
    "id": "SB-MN-1361",
    "name": "Mountain road winding through pine trees to the peaks",
    "category": "scenic",
@@ -1790,6 +4491,174 @@
    "sha256": "5d1da9b0e1b6bd80bc10c9d1e6f841b6667bc4f868c40a9d298a53a747934e3e"
   },
   {
+   "id": "SB-MN-1363",
+   "name": "Elk standing in a meadow with mountains behind",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "mountains",
+    "elk",
+    "standing",
+    "meadow",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1363.svg",
+   "thumb": "thumb/SB-MN-1363.webp",
+   "bytes": 122520,
+   "sha256": "db9d024c6804e5feb9ccc0ad6993793a9477b3525ee07a118a2ad79d8634fb4e"
+  },
+  {
+   "id": "SB-MN-1364",
+   "name": "Rowboat on a calm lake with reeds at sunrise",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "lake",
+    "life",
+    "rowboat",
+    "calm",
+    "reeds",
+    "sunrise",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1364.svg",
+   "thumb": "thumb/SB-MN-1364.webp",
+   "bytes": 82576,
+   "sha256": "a437642f7c0a4fb74269c7ae82f6b44dd6a3f81fe5c57a7680a25349196963d1"
+  },
+  {
+   "id": "SB-MN-1365",
+   "name": "Fishing boat with two fishermen at dawn on a lake",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "lake",
+    "life",
+    "fishing",
+    "boat",
+    "fishermen",
+    "dawn",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1365.svg",
+   "thumb": "thumb/SB-MN-1365.webp",
+   "bytes": 103338,
+   "sha256": "fba85f6090862f918b7bb6420a5c4b6d9258c1971f8cc01bc28f2ed926acbf47"
+  },
+  {
+   "id": "SB-MN-1366",
+   "name": "Lakeside dock with a canoe and lanterns",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "lake",
+    "life",
+    "lakeside",
+    "dock",
+    "canoe",
+    "lanterns",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1366.svg",
+   "thumb": "thumb/SB-MN-1366.webp",
+   "bytes": 145779,
+   "sha256": "7a7875154b5353e871cb17985baedd04af53cff71e403c877e38b3bbedfbf54a"
+  },
+  {
+   "id": "SB-MN-1367",
+   "name": "Loon swimming on a lake with its chick",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "lake",
+    "life",
+    "loon",
+    "swimming",
+    "chick",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1367.svg",
+   "thumb": "thumb/SB-MN-1367.webp",
+   "bytes": 65560,
+   "sha256": "25a58c2eebfc00f79b0ac2901955e7d0d1e12609544cc3c011fbcaa5c769fc13"
+  },
+  {
+   "id": "SB-MN-1368",
+   "name": "Lake cabin with a dock and tall pines",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "lake",
+    "life",
+    "cabin",
+    "dock",
+    "tall",
+    "pines",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1368.svg",
+   "thumb": "thumb/SB-MN-1368.webp",
+   "bytes": 132516,
+   "sha256": "f6a1e51673238c6c8215948c89aff8fa80715e20a7bdc9ca229846a1a63d9107"
+  },
+  {
+   "id": "SB-MN-1369",
+   "name": "Pontoon boat floating on a lake at sunset",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "lake",
+    "life",
+    "pontoon",
+    "boat",
+    "floating",
+    "sunset",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1369.svg",
+   "thumb": "thumb/SB-MN-1369.webp",
+   "bytes": 85427,
+   "sha256": "60464f68800f74fedf187341cb5546dae863494086e125d81c85ca6be94efdd2"
+  },
+  {
+   "id": "SB-MN-1370",
+   "name": "Pair of adirondack chairs on a dock facing the lake",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "lake",
+    "life",
+    "pair",
+    "adirondack",
+    "chairs",
+    "dock",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1370.svg",
+   "thumb": "thumb/SB-MN-1370.webp",
+   "bytes": 75733,
+   "sha256": "7a2ba55cf4be6c06b1be9963a11face4a0b026836e5ced6c2bc6437ea2c4a653"
+  },
+  {
+   "id": "SB-MN-1371",
+   "name": "Sailboat on a lake with sails full of wind",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "lake",
+    "life",
+    "sailboat",
+    "sails",
+    "full",
+    "wind",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1371.svg",
+   "thumb": "thumb/SB-MN-1371.webp",
+   "bytes": 46490,
+   "sha256": "8800b6f7fc360645f6a51622ab8aaf00204ec51dbfccaf3c08eb1eecc0ddabca"
+  },
+  {
    "id": "SB-MN-1372",
    "name": "Heron wading in shallow water among cattails",
    "category": "scenic",
@@ -1809,6 +4678,95 @@
    "sha256": "dd8052a8a899b72fa8921db88521b7b1298e7691a04870fcdaad69f235b80239"
   },
   {
+   "id": "SB-MN-1373",
+   "name": "Lighthouse beside a lake with waves",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "lake",
+    "life",
+    "lighthouse",
+    "waves",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1373.svg",
+   "thumb": "thumb/SB-MN-1373.webp",
+   "bytes": 84433,
+   "sha256": "428a4001503baf25965b97116b0737891f5712b2e485cff2941825fe42889073"
+  },
+  {
+   "id": "SB-MN-1374",
+   "name": "Palm tree leaning over a sandy beach with waves",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "beach",
+    "palm",
+    "tree",
+    "leaning",
+    "sandy",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1374.svg",
+   "thumb": "thumb/SB-MN-1374.webp",
+   "bytes": 51281,
+   "sha256": "300e0aa35f4b518b3fe78c6ea28b35f7601f499c08beaaeefa3174b8a915b0a8"
+  },
+  {
+   "id": "SB-MN-1375",
+   "name": "Sailboat on the ocean with a setting sun",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "beach",
+    "sailboat",
+    "ocean",
+    "setting",
+    "sun",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1375.svg",
+   "thumb": "thumb/SB-MN-1375.webp",
+   "bytes": 38333,
+   "sha256": "def688e7a2f252717e9224b2813ee2c81e04ef7a4aadbe15bfdf8de09aed7888"
+  },
+  {
+   "id": "SB-MN-1376",
+   "name": "Lighthouse on a rocky shore with crashing waves",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "beach",
+    "lighthouse",
+    "rocky",
+    "shore",
+    "crashing",
+    "waves",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1376.svg",
+   "thumb": "thumb/SB-MN-1376.webp",
+   "bytes": 65571,
+   "sha256": "132a6cc14f5a30ae93a345707bb3e5759a3ffc15deb83c5aacb7391c651c7398"
+  },
+  {
+   "id": "SB-MN-1377",
+   "name": "Seashells and a starfish on the sand",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "beach",
+    "seashells",
+    "starfish",
+    "sand",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1377.svg",
+   "thumb": "thumb/SB-MN-1377.webp",
+   "bytes": 55930,
+   "sha256": "dd1cd4570e102b2c41d498bc4279a98e8b327e91609a7e4e95b47c4f6961bb1a"
+  },
+  {
    "id": "SB-MN-1378",
    "name": "Pair of seagulls flying over ocean waves",
    "category": "scenic",
@@ -1826,6 +4784,23 @@
    "thumb": "thumb/SB-MN-1378.webp",
    "bytes": 72868,
    "sha256": "b9f054faff517cd56b3aed5e331faf5902b24d77d6528a278bbbd5dfe07c3135"
+  },
+  {
+   "id": "SB-MN-1379",
+   "name": "Beach chair with an umbrella at the shoreline",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "beach",
+    "chair",
+    "umbrella",
+    "shoreline",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1379.svg",
+   "thumb": "thumb/SB-MN-1379.webp",
+   "bytes": 46051,
+   "sha256": "ea95625927b50e309e131d9368e901e8fd5c6088a2b2fa859d301adf7f98a2d4"
   },
   {
    "id": "SB-MN-1380",
@@ -1864,6 +4839,274 @@
    "sha256": "a8f9e8d510f6062663b02a201b952d9eb186f186c75f950d1c6abc375f653c5d"
   },
   {
+   "id": "SB-MN-1382",
+   "name": "Sandcastle on the beach with waves rolling in",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "beach",
+    "sandcastle",
+    "waves",
+    "rolling",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1382.svg",
+   "thumb": "thumb/SB-MN-1382.webp",
+   "bytes": 44945,
+   "sha256": "86b1c4dbf9ecaa0863f350d087e708ea377ddb4b60f30f7983ef9abc255e616e"
+  },
+  {
+   "id": "SB-MN-1383",
+   "name": "Bare footprints in the sand leading to the ocean at sunset",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "beach",
+    "bare",
+    "footprints",
+    "sand",
+    "leading",
+    "ocean",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1383.svg",
+   "thumb": "thumb/SB-MN-1383.webp",
+   "bytes": 43585,
+   "sha256": "85b7e1d4e2ee8f44bdb4d06b8e05a2e8366e8fcac2cff0704bdc070a966d66b9"
+  },
+  {
+   "id": "SB-MN-1384",
+   "name": "Golfer swinging a club at the top of the backswing",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "golf",
+    "golfer",
+    "swinging",
+    "club",
+    "top",
+    "backswing",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1384.svg",
+   "thumb": "thumb/SB-MN-1384.webp",
+   "bytes": 44879,
+   "sha256": "b6d3aa4e67a2d9f8677c7922ac677420b351525af665caadc87cae85ebee1eab"
+  },
+  {
+   "id": "SB-MN-1385",
+   "name": "Golf bag with clubs beside a golf ball on a tee",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "golf",
+    "bag",
+    "clubs",
+    "ball",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1385.svg",
+   "thumb": "thumb/SB-MN-1385.webp",
+   "bytes": 53984,
+   "sha256": "1a4e011d5434b22b8c10196e0cb09a89c132698eabdfea709b852a20341c357d"
+  },
+  {
+   "id": "SB-MN-1386",
+   "name": "Golf ball on a tee with crossed golf clubs",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "golf",
+    "ball",
+    "tee",
+    "crossed",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1386.svg",
+   "thumb": "thumb/SB-MN-1386.webp",
+   "bytes": 38622,
+   "sha256": "23f055941f7d12597dbfa08bd4ed8d9061db5bd042948e6051d2938a26bf97c1"
+  },
+  {
+   "id": "SB-MN-1387",
+   "name": "Golf green with a flag and a ball near the hole",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "golf",
+    "green",
+    "flag",
+    "ball",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1387.svg",
+   "thumb": "thumb/SB-MN-1387.webp",
+   "bytes": 34995,
+   "sha256": "81e4a295f31f665f98ade638c174ffba991f0ba34f077f12f8e8a6b8f6de86eb"
+  },
+  {
+   "id": "SB-MN-1388",
+   "name": "Golf cart on a fairway with trees",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "golf",
+    "cart",
+    "fairway",
+    "trees",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1388.svg",
+   "thumb": "thumb/SB-MN-1388.webp",
+   "bytes": 114626,
+   "sha256": "ee88e4d6293be369aca82ce4d0879d9db4a458e6aa0ada112da993737970b9e5"
+  },
+  {
+   "id": "SB-MN-1389",
+   "name": "Golfer putting on the green beside the flag",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "golf",
+    "golfer",
+    "putting",
+    "green",
+    "flag",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1389.svg",
+   "thumb": "thumb/SB-MN-1389.webp",
+   "bytes": 47934,
+   "sha256": "a062f131c989c0c6d95c5996785c06bb2fcd7c3f7d76ab1a4cface4c6bbcaac3"
+  },
+  {
+   "id": "SB-MN-1390",
+   "name": "Golf club hitting a ball with a trail of motion",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "golf",
+    "club",
+    "hitting",
+    "ball",
+    "trail",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1390.svg",
+   "thumb": "thumb/SB-MN-1390.webp",
+   "bytes": 32898,
+   "sha256": "1f617348daf6bab8c956e12b67940ae0b3a3369025fbcf629452c98d563b489a"
+  },
+  {
+   "id": "SB-MN-1391",
+   "name": "Golf course scene with a pond and a bridge",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "golf",
+    "course",
+    "scene",
+    "pond",
+    "bridge",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1391.svg",
+   "thumb": "thumb/SB-MN-1391.webp",
+   "bytes": 131285,
+   "sha256": "499ebcd37ce7c604ec657a312348e665392ad2cc0e1882b1e57c18b9601a2845"
+  },
+  {
+   "id": "SB-MN-1392",
+   "name": "Golf hat, glove and ball on a tee",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "golf",
+    "hat",
+    "glove",
+    "ball",
+    "tee",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1392.svg",
+   "thumb": "thumb/SB-MN-1392.webp",
+   "bytes": 44245,
+   "sha256": "5510c4f3d1bec8b29bd845745a8ca11297e1f47cd4bd83af89654a6405c9a030"
+  },
+  {
+   "id": "SB-MN-1393",
+   "name": "Golfer walking the fairway with a bag at sunset",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "golf",
+    "golfer",
+    "walking",
+    "fairway",
+    "bag",
+    "sunset",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1393.svg",
+   "thumb": "thumb/SB-MN-1393.webp",
+   "bytes": 123634,
+   "sha256": "349ed7059860d5763ade9e316e4ebe8ff5d083d704de5b1dfc44bc70debfefe4"
+  },
+  {
+   "id": "SB-MN-1394",
+   "name": "Watering can with flowers growing beside it",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "gardening",
+    "watering",
+    "can",
+    "flowers",
+    "growing",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1394.svg",
+   "thumb": "thumb/SB-MN-1394.webp",
+   "bytes": 41325,
+   "sha256": "0523e7e4b4be31d505258ac8c002fd05e00307b769274eabdd8a3f029f161987"
+  },
+  {
+   "id": "SB-MN-1395",
+   "name": "Wheelbarrow filled with flowers",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "gardening",
+    "wheelbarrow",
+    "filled",
+    "flowers",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1395.svg",
+   "thumb": "thumb/SB-MN-1395.webp",
+   "bytes": 105680,
+   "sha256": "fbc86101b8652c6dca0ab8255b21f5dc447aae32b6310467c89ab2b4338b2bd1"
+  },
+  {
+   "id": "SB-MN-1396",
+   "name": "Gardener's hat, gloves and a trowel on a pot of flowers",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "gardening",
+    "gardener",
+    "hat",
+    "gloves",
+    "trowel",
+    "pot",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1396.svg",
+   "thumb": "thumb/SB-MN-1396.webp",
+   "bytes": 107958,
+   "sha256": "f0bef63f50b2a33cd278e4ba1a9ec607c9cbf00e2f6ea050f97b026b35998273"
+  },
+  {
    "id": "SB-MN-1397",
    "name": "Vegetable garden with tomatoes and carrots in rows",
    "category": "floral",
@@ -1883,6 +5126,62 @@
    "sha256": "1ee44f9f74813e700f09573f2cb02fb0747491d5fcf7ce22436829ab6ef82817"
   },
   {
+   "id": "SB-MN-1398",
+   "name": "Rose garden arch with climbing roses",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "gardening",
+    "rose",
+    "garden",
+    "arch",
+    "climbing",
+    "roses",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1398.svg",
+   "thumb": "thumb/SB-MN-1398.webp",
+   "bytes": 156970,
+   "sha256": "3baad73100cb53ea3d5a53bc8ac4b5f20ed05c8f7c11ab9901c09f946fd50093"
+  },
+  {
+   "id": "SB-MN-1399",
+   "name": "Birdhouse on a post in a flower garden",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "gardening",
+    "birdhouse",
+    "post",
+    "flower",
+    "garden",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1399.svg",
+   "thumb": "thumb/SB-MN-1399.webp",
+   "bytes": 86992,
+   "sha256": "9b456e914aff6d201ea7b8d57b5bca96af8df026b5b4662a4979685b062b30ff"
+  },
+  {
+   "id": "SB-MN-1400",
+   "name": "Garden gate with sunflowers and a picket fence",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "gardening",
+    "garden",
+    "gate",
+    "sunflowers",
+    "picket",
+    "fence",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1400.svg",
+   "thumb": "thumb/SB-MN-1400.webp",
+   "bytes": 104756,
+   "sha256": "09b56afbee3dcc6fb8014a62d9c003e7dd7e3bed9ffc2536b3467801fab5aee0"
+  },
+  {
    "id": "SB-MN-1401",
    "name": "Gardener kneeling and planting flowers",
    "category": "floral",
@@ -1899,6 +5198,158 @@
    "thumb": "thumb/SB-MN-1401.webp",
    "bytes": 81188,
    "sha256": "9db6d8937402098b2fd04dff690aa319bed934f6005b7138ce4e24c1f3a75f62"
+  },
+  {
+   "id": "SB-MN-1402",
+   "name": "Butterfly on a garden flower with a watering can",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "gardening",
+    "butterfly",
+    "garden",
+    "flower",
+    "watering",
+    "can",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1402.svg",
+   "thumb": "thumb/SB-MN-1402.webp",
+   "bytes": 64778,
+   "sha256": "596b0fbd9cc06af4a150214ce2a9f9dd719595937954a6ddc2e7b0d59b4c1fff"
+  },
+  {
+   "id": "SB-MN-1403",
+   "name": "Bench in a garden surrounded by flowers and a trellis",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "gardening",
+    "bench",
+    "garden",
+    "surrounded",
+    "flowers",
+    "trellis",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1403.svg",
+   "thumb": "thumb/SB-MN-1403.webp",
+   "bytes": 149213,
+   "sha256": "778f64b0f513ca8f0c3e2d3a37920c0021738b7310f05c00944556350ff981c5"
+  },
+  {
+   "id": "SB-MN-1404",
+   "name": "Wooden spoon, whisk and rolling pin on a kitchen counter",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "cooking",
+    "wooden",
+    "spoon",
+    "whisk",
+    "rolling",
+    "pin",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1404.svg",
+   "thumb": "thumb/SB-MN-1404.webp",
+   "bytes": 28338,
+   "sha256": "64b58a8a90d48c1cbbeafd4f63a488c21c58fea0853204dbe9612b09b09fe414"
+  },
+  {
+   "id": "SB-MN-1405",
+   "name": "Cast iron skillet with fried eggs and a spatula",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "cooking",
+    "cast",
+    "iron",
+    "skillet",
+    "fried",
+    "eggs",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1405.svg",
+   "thumb": "thumb/SB-MN-1405.webp",
+   "bytes": 27961,
+   "sha256": "e5a9e2e2e263e2ea062611d2089399233a19cc192fe37a48f771d836824fc5b5"
+  },
+  {
+   "id": "SB-MN-1406",
+   "name": "Loaf of bread, a rolling pin and a bag of flour",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "cooking",
+    "loaf",
+    "bread",
+    "rolling",
+    "pin",
+    "bag",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1406.svg",
+   "thumb": "thumb/SB-MN-1406.webp",
+   "bytes": 33960,
+   "sha256": "3b6c221d4d1432ea485adc5524c4ee47780ef6b226d933e6911fdbe3b33b0ca3"
+  },
+  {
+   "id": "SB-MN-1407",
+   "name": "Kitchen pot steaming on a stove with a ladle",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "cooking",
+    "kitchen",
+    "pot",
+    "steaming",
+    "stove",
+    "ladle",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1407.svg",
+   "thumb": "thumb/SB-MN-1407.webp",
+   "bytes": 36339,
+   "sha256": "c3de5a47f13298b07fe75103a7286c424690bdd5474c6659ad65865902ce06de"
+  },
+  {
+   "id": "SB-MN-1408",
+   "name": "Chef's hat and an apron hanging on a hook",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "cooking",
+    "chef",
+    "hat",
+    "apron",
+    "hanging",
+    "hook",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1408.svg",
+   "thumb": "thumb/SB-MN-1408.webp",
+   "bytes": 33331,
+   "sha256": "1528c255d2df2e1b13208bcf0ae95ff0cac4d956b519bb7facae48efdf917d43"
+  },
+  {
+   "id": "SB-MN-1409",
+   "name": "Tray of baked cookies beside a glass of milk",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "cooking",
+    "tray",
+    "baked",
+    "cookies",
+    "glass",
+    "milk",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1409.svg",
+   "thumb": "thumb/SB-MN-1409.webp",
+   "bytes": 46439,
+   "sha256": "2891f946a6c935a9a0e34fee0e1aec487b0a9bc6bb4b99ea04f4a030c11dee40"
   },
   {
    "id": "SB-MN-1410",
@@ -1920,6 +5371,137 @@
    "sha256": "2bdb8d9f953fa3d9f08f5852869d53302b8b7f59dba41bd4a1826591d91e3b13"
   },
   {
+   "id": "SB-MN-1411",
+   "name": "Country pie with a lattice crust cooling on a windowsill",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "cooking",
+    "country",
+    "pie",
+    "lattice",
+    "crust",
+    "cooling",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1411.svg",
+   "thumb": "thumb/SB-MN-1411.webp",
+   "bytes": 56453,
+   "sha256": "ab8a7f3f7e392cbfafc8aa0c61fc6b79aa35b610d72336391065825baee81574"
+  },
+  {
+   "id": "SB-MN-1412",
+   "name": "Cake with candles on a cake stand",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "cooking",
+    "cake",
+    "candles",
+    "stand",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1412.svg",
+   "thumb": "thumb/SB-MN-1412.webp",
+   "bytes": 51381,
+   "sha256": "1629d520e013b96b47991276dbf8ac651953bf47c83e84e01f9d68cea53e4f8e"
+  },
+  {
+   "id": "SB-MN-1413",
+   "name": "Coffee pot, a cup and a plate of biscuits on a checkered cloth",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "cooking",
+    "coffee",
+    "pot",
+    "cup",
+    "plate",
+    "biscuits",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1413.svg",
+   "thumb": "thumb/SB-MN-1413.webp",
+   "bytes": 49875,
+   "sha256": "041c6864a40c6383ec919168494202cad30ddf6f35b6c3c294e407cab7c94cb5"
+  },
+  {
+   "id": "SB-MN-1414",
+   "name": "Patchwork quilt draped over a wooden chair",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "quilting",
+    "sewing",
+    "patchwork",
+    "quilt",
+    "draped",
+    "wooden",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1414.svg",
+   "thumb": "thumb/SB-MN-1414.webp",
+   "bytes": 71488,
+   "sha256": "f111162cc2f509557f1c1e3cc42d5838057d199bf9f7a00feb7f7ff719a5c190"
+  },
+  {
+   "id": "SB-MN-1415",
+   "name": "Vintage sewing machine with a spool of thread",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "quilting",
+    "sewing",
+    "vintage",
+    "machine",
+    "spool",
+    "thread",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1415.svg",
+   "thumb": "thumb/SB-MN-1415.webp",
+   "bytes": 51694,
+   "sha256": "e87e59ee3ab054b622a9180fab7ab847a5e749d38b9a03c7b6274cfed1df6811"
+  },
+  {
+   "id": "SB-MN-1416",
+   "name": "Sewing basket with thread spools, scissors and a thimble",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "quilting",
+    "sewing",
+    "basket",
+    "thread",
+    "spools",
+    "scissors",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1416.svg",
+   "thumb": "thumb/SB-MN-1416.webp",
+   "bytes": 71086,
+   "sha256": "cb795c054e0fd0054dac3f5b6c716b3a307c5ec6f003d415f53abc7c55cd7975"
+  },
+  {
+   "id": "SB-MN-1417",
+   "name": "Quilt block with a star pattern",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "quilting",
+    "sewing",
+    "quilt",
+    "block",
+    "star",
+    "pattern",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1417.svg",
+   "thumb": "thumb/SB-MN-1417.webp",
+   "bytes": 86038,
+   "sha256": "5512ef1952846be10c4f7c2d950d90079274450dede25db4be77177e2d861fd9"
+  },
+  {
    "id": "SB-MN-1418",
    "name": "Grandmother sewing in a rocking chair",
    "category": "family",
@@ -1936,6 +5518,304 @@
    "thumb": "thumb/SB-MN-1418.webp",
    "bytes": 87436,
    "sha256": "c20cf8c12c93360ca3db97a48ca8fed24954ca0934dce3deabe4eaaaffc56cd5"
+  },
+  {
+   "id": "SB-MN-1419",
+   "name": "Pair of sewing scissors, a tape measure and a pincushion",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "quilting",
+    "sewing",
+    "pair",
+    "scissors",
+    "tape",
+    "measure",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1419.svg",
+   "thumb": "thumb/SB-MN-1419.webp",
+   "bytes": 45361,
+   "sha256": "3d5d9312c69ee99f37e8f2c4898446077b6f4473b2a9d963340256879fc8d742"
+  },
+  {
+   "id": "SB-MN-1420",
+   "name": "Knitting needles and a ball of yarn with a half-finished scarf",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "quilting",
+    "sewing",
+    "knitting",
+    "needles",
+    "ball",
+    "yarn",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1420.svg",
+   "thumb": "thumb/SB-MN-1420.webp",
+   "bytes": 74790,
+   "sha256": "6bd9277f5e982d186d108df6f8d5f486e2f4efe6b8233adb7b986037ed70ce96"
+  },
+  {
+   "id": "SB-MN-1421",
+   "name": "Patchwork heart quilt with stitched flowers",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "quilting",
+    "sewing",
+    "patchwork",
+    "heart",
+    "quilt",
+    "stitched",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1421.svg",
+   "thumb": "thumb/SB-MN-1421.webp",
+   "bytes": 91277,
+   "sha256": "dfba3509d8040c73f350180689c42bd0107e1ed135fd2164a7deb61bd5696dba"
+  },
+  {
+   "id": "SB-MN-1422",
+   "name": "Spinning wheel beside a basket of wool",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "quilting",
+    "sewing",
+    "spinning",
+    "wheel",
+    "basket",
+    "wool",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1422.svg",
+   "thumb": "thumb/SB-MN-1422.webp",
+   "bytes": 73356,
+   "sha256": "a25152c5d7c12ada23ba776e723b430f4e57cd5cc68e58f97ae5ebf508f6fad1"
+  },
+  {
+   "id": "SB-MN-1423",
+   "name": "Quilt hanging on a clothesline with a country barn behind it",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "quilting",
+    "sewing",
+    "quilt",
+    "hanging",
+    "clothesline",
+    "country",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1423.svg",
+   "thumb": "thumb/SB-MN-1423.webp",
+   "bytes": 92409,
+   "sha256": "5db2d14fe7e48c513cc2c1e8cdd981af42d4d9c41d19b369a51ab19ce08a30cf"
+  },
+  {
+   "id": "SB-MN-1424",
+   "name": "Hand plane, chisel and hammer on a workbench",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "woodworking",
+    "hand",
+    "plane",
+    "chisel",
+    "hammer",
+    "workbench",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1424.svg",
+   "thumb": "thumb/SB-MN-1424.webp",
+   "bytes": 71768,
+   "sha256": "a4499eddbd000436f7f06560827b0411586dc66e3ca76c33307ded502bea7166"
+  },
+  {
+   "id": "SB-MN-1425",
+   "name": "Carpenter's hand saw crossed with a hammer",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "woodworking",
+    "carpenter",
+    "hand",
+    "saw",
+    "crossed",
+    "hammer",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1425.svg",
+   "thumb": "thumb/SB-MN-1425.webp",
+   "bytes": 27450,
+   "sha256": "f7f05ddc8e75b37b9ae92f7bf55dcd25649874ae6b762608a2582c42e96c77af"
+  },
+  {
+   "id": "SB-MN-1426",
+   "name": "Wood lathe turning a bowl with curling shavings",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "woodworking",
+    "wood",
+    "lathe",
+    "turning",
+    "bowl",
+    "curling",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1426.svg",
+   "thumb": "thumb/SB-MN-1426.webp",
+   "bytes": 58045,
+   "sha256": "0b3ee5a62ce75cd35ab543243ffb4168132ea041565706063aade0599b9b7bfc"
+  },
+  {
+   "id": "SB-MN-1427",
+   "name": "Rustic workshop with tools on the wall",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "woodworking",
+    "rustic",
+    "workshop",
+    "tools",
+    "wall",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1427.svg",
+   "thumb": "thumb/SB-MN-1427.webp",
+   "bytes": 128966,
+   "sha256": "66b385e55b395158ff5f9ecb8c7a1e0fba43c7b04bc777b0c0461fea5d257810"
+  },
+  {
+   "id": "SB-MN-1428",
+   "name": "Handmade rocking chair",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "woodworking",
+    "handmade",
+    "rocking",
+    "chair",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1428.svg",
+   "thumb": "thumb/SB-MN-1428.webp",
+   "bytes": 56112,
+   "sha256": "15ca0e856a185069817c3f1f1c44a0f2f0d0ac378486636744e10bc9a8cc058a"
+  },
+  {
+   "id": "SB-MN-1429",
+   "name": "Carpenter's square, tape measure and pencil on a plank",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "woodworking",
+    "carpenter",
+    "square",
+    "tape",
+    "measure",
+    "pencil",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1429.svg",
+   "thumb": "thumb/SB-MN-1429.webp",
+   "bytes": 66080,
+   "sha256": "577771b788cd046002a8a9db64becaf5a92f7d490898e5438145ba67b7e61f96"
+  },
+  {
+   "id": "SB-MN-1430",
+   "name": "Woodworker carving a duck decoy",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "woodworking",
+    "woodworker",
+    "carving",
+    "duck",
+    "decoy",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1430.svg",
+   "thumb": "thumb/SB-MN-1430.webp",
+   "bytes": 100445,
+   "sha256": "62f447d2ee2716c3b0bbbf0bc1467c850d5088a63d427bda0d7d35724d66b321"
+  },
+  {
+   "id": "SB-MN-1431",
+   "name": "Stack of cut lumber with a saw and sawdust",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "woodworking",
+    "stack",
+    "cut",
+    "lumber",
+    "saw",
+    "sawdust",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1431.svg",
+   "thumb": "thumb/SB-MN-1431.webp",
+   "bytes": 86762,
+   "sha256": "bd98408f516341bc1f2d10343214074c6253953a29a1115d890c64127dc8b907"
+  },
+  {
+   "id": "SB-MN-1432",
+   "name": "Wooden toolbox with a claw hammer and nails",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "woodworking",
+    "wooden",
+    "toolbox",
+    "claw",
+    "hammer",
+    "nails",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1432.svg",
+   "thumb": "thumb/SB-MN-1432.webp",
+   "bytes": 52239,
+   "sha256": "ef848f3179231f1ad859b531ffbc1c1ca6f58030c9a487df906a18e4d7395c13"
+  },
+  {
+   "id": "SB-MN-1433",
+   "name": "Cabin being built with logs, an axe and a chopping block",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "woodworking",
+    "cabin",
+    "built",
+    "logs",
+    "axe",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1433.svg",
+   "thumb": "thumb/SB-MN-1433.webp",
+   "bytes": 108673,
+   "sha256": "bdac12191b1ac1d90ec6dcbdad4c0d56383e4826d973f91274ac4e8db9892d46"
+  },
+  {
+   "id": "SB-MN-1434",
+   "name": "Stock car racing on a track, front three-quarter view",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "racing",
+    "stock",
+    "car",
+    "track",
+    "front",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1434.svg",
+   "thumb": "thumb/SB-MN-1434.webp",
+   "bytes": 54450,
+   "sha256": "89bde7a00ab3b14b169ac8984d9b531153d5870550a6be30b30d09cb82c5ecae"
   },
   {
    "id": "SB-MN-1435",
@@ -1973,6 +5853,137 @@
    "thumb": "thumb/SB-MN-1436.webp",
    "bytes": 87968,
    "sha256": "5981b8b49f01349fa6618e1aa779d74d11138c5368a739d1d53fb610e3767d9a"
+  },
+  {
+   "id": "SB-MN-1437",
+   "name": "Stock car with a wide wing and big tires on a banked oval track",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "racing",
+    "stock",
+    "car",
+    "wide",
+    "wing",
+    "big",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1437.svg",
+   "thumb": "thumb/SB-MN-1437.webp",
+   "bytes": 75953,
+   "sha256": "5f383d32beb5eb8462e5de74e683141d2e37cf08b1f9501b108a65d9e5bf9329"
+  },
+  {
+   "id": "SB-MN-1438",
+   "name": "Pair of stock cars racing side by side",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "racing",
+    "pair",
+    "stock",
+    "cars",
+    "side",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1438.svg",
+   "thumb": "thumb/SB-MN-1438.webp",
+   "bytes": 62007,
+   "sha256": "ed2a505c3a0d90a18807828f424ccf4a2a3fa65b725afe21797fbf012a7829df"
+  },
+  {
+   "id": "SB-MN-1439",
+   "name": "Racing tire with a checkered flag and a trophy",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "racing",
+    "tire",
+    "checkered",
+    "flag",
+    "trophy",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1439.svg",
+   "thumb": "thumb/SB-MN-1439.webp",
+   "bytes": 44626,
+   "sha256": "4c5b05e3bd720ea76e03c4b81425747f80b287a27d29bf799964267d0bdf7239"
+  },
+  {
+   "id": "SB-MN-1440",
+   "name": "Pit crew changing a tire on a race car",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "racing",
+    "pit",
+    "crew",
+    "changing",
+    "tire",
+    "race",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1440.svg",
+   "thumb": "thumb/SB-MN-1440.webp",
+   "bytes": 138806,
+   "sha256": "294b25f191e3ae6ceb5c77a99028786b0b68ec2aa55817f74f8f3308406a1b0d"
+  },
+  {
+   "id": "SB-MN-1441",
+   "name": "Vintage open-wheel race car",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "racing",
+    "vintage",
+    "open",
+    "wheel",
+    "race",
+    "car",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1441.svg",
+   "thumb": "thumb/SB-MN-1441.webp",
+   "bytes": 69297,
+   "sha256": "f58b249a09ad59228fcda162abc8b0016f358e7cde73ca5ce243a3fd0ac250f3"
+  },
+  {
+   "id": "SB-MN-1442",
+   "name": "Race car engine with pistons and headers",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "racing",
+    "race",
+    "car",
+    "engine",
+    "pistons",
+    "headers",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1442.svg",
+   "thumb": "thumb/SB-MN-1442.webp",
+   "bytes": 120931,
+   "sha256": "d0226b66a568e235a65380c963b790276a0388af2a2a9a9177588a22ed604ddd"
+  },
+  {
+   "id": "SB-MN-1443",
+   "name": "Winner's trophy cup with a checkered flag and a laurel wreath",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "racing",
+    "winner",
+    "trophy",
+    "cup",
+    "checkered",
+    "flag",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1443.svg",
+   "thumb": "thumb/SB-MN-1443.webp",
+   "bytes": 54974,
+   "sha256": "82a350e1b68f4cc0c5c705296b13d59ecb13435f499d00b1705f54051b397df2"
   },
   {
    "id": "SB-MN-1444",
@@ -2159,6 +6170,183 @@
    "sha256": "d94c5c16b33f0d9d321951f5b92fa6665a71e071e7587be300a1edc3c157f9c7"
   },
   {
+   "id": "SB-MN-1454",
+   "name": "Praying hands with a rosary and a cross",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "praying",
+    "hands",
+    "rosary",
+    "cross",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1454.svg",
+   "thumb": "thumb/SB-MN-1454.webp",
+   "bytes": 47943,
+   "sha256": "d1fcdb1c519204bd4d8cc97743737f6b94c5a538f40c7a224a69125223f814c8"
+  },
+  {
+   "id": "SB-MN-1455",
+   "name": "Clasped praying hands with a halo of light rays",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "praying",
+    "hands",
+    "clasped",
+    "halo",
+    "light",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1455.svg",
+   "thumb": "thumb/SB-MN-1455.webp",
+   "bytes": 35208,
+   "sha256": "dfc37f648959e7ea550a7b567b5c15adf4a8156ee5e9280331d652ab2803360e"
+  },
+  {
+   "id": "SB-MN-1456",
+   "name": "Praying hands holding a Bible with a ribbon bookmark",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "praying",
+    "hands",
+    "holding",
+    "bible",
+    "ribbon",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1456.svg",
+   "thumb": "thumb/SB-MN-1456.webp",
+   "bytes": 52681,
+   "sha256": "7f66ddbc4f08ffc2dec1ba1e072e7062f67069f7666fd1e7bcab7c0f09abde97"
+  },
+  {
+   "id": "SB-MN-1457",
+   "name": "Praying hands with roses and a dove above them",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "praying",
+    "hands",
+    "roses",
+    "dove",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1457.svg",
+   "thumb": "thumb/SB-MN-1457.webp",
+   "bytes": 81628,
+   "sha256": "f8102f3026b4da1a7aabf095d258b43ec2a58c2011d8d2e5bdb7777f5f0e822c"
+  },
+  {
+   "id": "SB-MN-1458",
+   "name": "Praying hands in front of a cross with a sunrise",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "praying",
+    "hands",
+    "front",
+    "cross",
+    "sunrise",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1458.svg",
+   "thumb": "thumb/SB-MN-1458.webp",
+   "bytes": 30822,
+   "sha256": "c238ebb7446ddae2d43d6d90f5e280ed5d54654998e1c8cb4f005b0052499b5d"
+  },
+  {
+   "id": "SB-MN-1459",
+   "name": "Praying hands with angel wings behind them",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "praying",
+    "hands",
+    "angel",
+    "wings",
+    "them",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1459.svg",
+   "thumb": "thumb/SB-MN-1459.webp",
+   "bytes": 62107,
+   "sha256": "1c770602948ea15440a33dc02434d3dd39425674c25246039315f061b9708188"
+  },
+  {
+   "id": "SB-MN-1460",
+   "name": "Praying hands with a lily and sparkling stars",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "praying",
+    "hands",
+    "lily",
+    "sparkling",
+    "stars",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1460.svg",
+   "thumb": "thumb/SB-MN-1460.webp",
+   "bytes": 49184,
+   "sha256": "bf408c9f868233d94f40375b7c2f4c4c853441b6cf52e4a107ec60c44f27efea"
+  },
+  {
+   "id": "SB-MN-1461",
+   "name": "Child's praying hands beside a small bed",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "praying",
+    "hands",
+    "child",
+    "small",
+    "bed",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1461.svg",
+   "thumb": "thumb/SB-MN-1461.webp",
+   "bytes": 47671,
+   "sha256": "1c7948a58ff7fab46149ddcffb9dbe847f5b249759c89507cdd5cbe3c3500ad9"
+  },
+  {
+   "id": "SB-MN-1462",
+   "name": "Praying hands cradling a heart",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "praying",
+    "hands",
+    "cradling",
+    "heart",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1462.svg",
+   "thumb": "thumb/SB-MN-1462.webp",
+   "bytes": 36808,
+   "sha256": "73fcbd14fa4aa27f357d236757f68f6c87413ae77bc4ccf73d83bab657715143"
+  },
+  {
+   "id": "SB-MN-1463",
+   "name": "Praying hands surrounded by a wreath of flowers",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "praying",
+    "hands",
+    "surrounded",
+    "wreath",
+    "flowers",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1463.svg",
+   "thumb": "thumb/SB-MN-1463.webp",
+   "bytes": 69713,
+   "sha256": "5e823d670b9346b1be1c1520661da47d99af2291482e34e31fb4908e10b539ce"
+  },
+  {
    "id": "SB-MN-1464",
    "name": "Guardian angel with large wings watching over two children on a bridge",
    "category": "religious",
@@ -2232,6 +6420,25 @@
    "thumb": "thumb/SB-MN-1467.webp",
    "bytes": 113749,
    "sha256": "7d446cbd60556ff32c80d5bc7f05f541d1b97f6cc254d5aa9bd3e4b35250edea"
+  },
+  {
+   "id": "SB-MN-1468",
+   "name": "Cherub angel child sitting on a cloud with small wings",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angels",
+    "cherub",
+    "angel",
+    "child",
+    "sitting",
+    "cloud",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1468.svg",
+   "thumb": "thumb/SB-MN-1468.webp",
+   "bytes": 55069,
+   "sha256": "2cc38869f98f0efcee4075bc352ea54c086ca28dc6a2aaf1fd8afa9260658a7b"
   },
   {
    "id": "SB-MN-1469",
@@ -2323,6 +6530,542 @@
    "thumb": "thumb/SB-MN-1473.webp",
    "bytes": 65309,
    "sha256": "af11dcb1f9a80ec383bf341f86d1709dfb514a99c1f1df19da30a3c313175d1b"
+  },
+  {
+   "id": "SB-MN-1474",
+   "name": "White dove flying with an olive branch",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "doves",
+    "white",
+    "dove",
+    "flying",
+    "olive",
+    "branch",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1474.svg",
+   "thumb": "thumb/SB-MN-1474.webp",
+   "bytes": 26194,
+   "sha256": "f05dc5c3be74f7dedbe1affddd8f07288d7a440fbd99e6829bee36cfde4bdbd9"
+  },
+  {
+   "id": "SB-MN-1475",
+   "name": "Pair of doves perched together on a branch",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "doves",
+    "pair",
+    "perched",
+    "together",
+    "branch",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1475.svg",
+   "thumb": "thumb/SB-MN-1475.webp",
+   "bytes": 85335,
+   "sha256": "c58574c6aad36e3907d86325be4b2dabcdfba6e1acabe34098e40bf6d2bed0e7"
+  },
+  {
+   "id": "SB-MN-1476",
+   "name": "Dove with spread wings and a halo of light rays",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "doves",
+    "dove",
+    "spread",
+    "wings",
+    "halo",
+    "light",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1476.svg",
+   "thumb": "thumb/SB-MN-1476.webp",
+   "bytes": 33702,
+   "sha256": "7b769311007aa777b39c7dcce206a5c8ec853b6e14989d6932f2d8512498194d"
+  },
+  {
+   "id": "SB-MN-1477",
+   "name": "Two doves carrying a ribbon in a heart shape",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "doves",
+    "carrying",
+    "ribbon",
+    "heart",
+    "shape",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1477.svg",
+   "thumb": "thumb/SB-MN-1477.webp",
+   "bytes": 45296,
+   "sha256": "7f81d1ae8ea548642befe4b442915066f5855057388530e82f17e56397942319"
+  },
+  {
+   "id": "SB-MN-1478",
+   "name": "Dove perched on a cross",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "doves",
+    "dove",
+    "perched",
+    "cross",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1478.svg",
+   "thumb": "thumb/SB-MN-1478.webp",
+   "bytes": 46186,
+   "sha256": "8a958479e601c8cb7c94f4ee993b3b569e78f500f1303ac2ba3daabac83e7bc5"
+  },
+  {
+   "id": "SB-MN-1479",
+   "name": "Dove descending with rays of light from above",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "doves",
+    "dove",
+    "descending",
+    "rays",
+    "light",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1479.svg",
+   "thumb": "thumb/SB-MN-1479.webp",
+   "bytes": 44793,
+   "sha256": "902911b396cc1474e235f7d62f1d138b164e64cd921596b9205d6db2beeaf390"
+  },
+  {
+   "id": "SB-MN-1480",
+   "name": "Dove flying over a rose",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "doves",
+    "dove",
+    "flying",
+    "rose",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1480.svg",
+   "thumb": "thumb/SB-MN-1480.webp",
+   "bytes": 47234,
+   "sha256": "ad93c1f23ea903c060f4d9e5bfa1b5701c5cc30a7cc7ca7e6d4cf1998bcf21b4"
+  },
+  {
+   "id": "SB-MN-1481",
+   "name": "Dove nesting in an olive tree",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "doves",
+    "dove",
+    "nesting",
+    "olive",
+    "tree",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1481.svg",
+   "thumb": "thumb/SB-MN-1481.webp",
+   "bytes": 68926,
+   "sha256": "2ee15ea2a97567be4a93eb9d37c17f36ab742bd81ff754a6b689ffc3a74bbaf5"
+  },
+  {
+   "id": "SB-MN-1482",
+   "name": "Flock of doves flying toward the sun",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "doves",
+    "flock",
+    "flying",
+    "toward",
+    "sun",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1482.svg",
+   "thumb": "thumb/SB-MN-1482.webp",
+   "bytes": 58514,
+   "sha256": "397306f390265b7fcf99aa46391b1aaf7e04a10cd0190de802e52f88c8ae4fe9"
+  },
+  {
+   "id": "SB-MN-1483",
+   "name": "Dove perched on an open Bible",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "doves",
+    "dove",
+    "perched",
+    "open",
+    "bible",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1483.svg",
+   "thumb": "thumb/SB-MN-1483.webp",
+   "bytes": 39132,
+   "sha256": "d617319349d2a83796553cb1677f831738bb3af4c3b78278699c6e8881e0ad8d"
+  },
+  {
+   "id": "SB-MN-1484",
+   "name": "Football on a field with goal posts and stadium lights",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "football",
+    "field",
+    "goal",
+    "posts",
+    "stadium",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1484.svg",
+   "thumb": "thumb/SB-MN-1484.webp",
+   "bytes": 39274,
+   "sha256": "96850939ad968a4208758c5341a507c8dc72fd688ed4c75b2c6bb6316253e66a"
+  },
+  {
+   "id": "SB-MN-1485",
+   "name": "Football player in a helmet running with the ball",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "football",
+    "player",
+    "helmet",
+    "running",
+    "ball",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1485.svg",
+   "thumb": "thumb/SB-MN-1485.webp",
+   "bytes": 53159,
+   "sha256": "ed5ce0c6167d6752c7fe28de7cc6ca6dc4879c606856cc68db188fb72c87397b"
+  },
+  {
+   "id": "SB-MN-1486",
+   "name": "Football helmet and a football on grass",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "football",
+    "helmet",
+    "grass",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1486.svg",
+   "thumb": "thumb/SB-MN-1486.webp",
+   "bytes": 36879,
+   "sha256": "50782919ac233a2fcc6bb4c572d774b99dd4b0a065aeebc44a97298abaebe777"
+  },
+  {
+   "id": "SB-MN-1487",
+   "name": "Quarterback throwing a pass",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "football",
+    "quarterback",
+    "throwing",
+    "pass",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1487.svg",
+   "thumb": "thumb/SB-MN-1487.webp",
+   "bytes": 69378,
+   "sha256": "955178c42a503bd5afba9ac0ee5519c0c09410d3b7571368700ac63069671439"
+  },
+  {
+   "id": "SB-MN-1488",
+   "name": "Football stadium with lit goal posts at night",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "football",
+    "stadium",
+    "lit",
+    "goal",
+    "posts",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1488.svg",
+   "thumb": "thumb/SB-MN-1488.webp",
+   "bytes": 72235,
+   "sha256": "5fdd9b26a1d18b677653751d03e0b90f6e41f453dbf192bc14514b1de562b809"
+  },
+  {
+   "id": "SB-MN-1489",
+   "name": "Two football players tackling",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "football",
+    "players",
+    "tackling",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1489.svg",
+   "thumb": "thumb/SB-MN-1489.webp",
+   "bytes": 74220,
+   "sha256": "c59bba0b7b9289de98656216d617dca06fa1875330a46478650739aa77dfb72d"
+  },
+  {
+   "id": "SB-MN-1490",
+   "name": "Football with laces beside a pair of cleats and a helmet",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "football",
+    "laces",
+    "pair",
+    "cleats",
+    "helmet",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1490.svg",
+   "thumb": "thumb/SB-MN-1490.webp",
+   "bytes": 55874,
+   "sha256": "2278c48da30ded5e8afe606454d215a2eb8cd3c84318418f0a2aef2279ee562f"
+  },
+  {
+   "id": "SB-MN-1491",
+   "name": "Football flying through goal posts",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "football",
+    "flying",
+    "goal",
+    "posts",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1491.svg",
+   "thumb": "thumb/SB-MN-1491.webp",
+   "bytes": 17216,
+   "sha256": "1fd3abf3b235a6613c4d90fbd455e7a5a8b9c6909da290cc71dc20d693c0271f"
+  },
+  {
+   "id": "SB-MN-1492",
+   "name": "Football coach with a whistle and a clipboard",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "football",
+    "coach",
+    "whistle",
+    "clipboard",
+    "text",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1492.svg",
+   "thumb": "thumb/SB-MN-1492.webp",
+   "bytes": 75601,
+   "sha256": "0a9d537c822f2910a9e4b69d58c62c491bc71a3125188e0899f135d20fcf07ee"
+  },
+  {
+   "id": "SB-MN-1493",
+   "name": "Football resting on a tee at kickoff with stadium lights",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "football",
+    "resting",
+    "tee",
+    "kickoff",
+    "stadium",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1493.svg",
+   "thumb": "thumb/SB-MN-1493.webp",
+   "bytes": 52515,
+   "sha256": "44f116bdf29b57c276a76dd4e6073be412770a666553a9b6f6863ef2cbb907d4"
+  },
+  {
+   "id": "SB-MN-1494",
+   "name": "Baseball, bat and glove on grass",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "baseball",
+    "bat",
+    "glove",
+    "grass",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1494.svg",
+   "thumb": "thumb/SB-MN-1494.webp",
+   "bytes": 74484,
+   "sha256": "a633b77f189df00ebe979845ef22d923843b47bd9dc3df528bebc3d2728684e0"
+  },
+  {
+   "id": "SB-MN-1495",
+   "name": "Batter swinging at a pitch",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "baseball",
+    "batter",
+    "swinging",
+    "pitch",
+    "logos",
+    "numbers",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1495.svg",
+   "thumb": "thumb/SB-MN-1495.webp",
+   "bytes": 54940,
+   "sha256": "751f9914c8bcdb9c3088c4774ace2a4384e90b3908880966e9462cd376fec601"
+  },
+  {
+   "id": "SB-MN-1496",
+   "name": "Pitcher winding up on a mound",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "baseball",
+    "pitcher",
+    "winding",
+    "mound",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1496.svg",
+   "thumb": "thumb/SB-MN-1496.webp",
+   "bytes": 55514,
+   "sha256": "f928a8697355b0a92985e035bcc9a44a704c7403f691c349b999346e5d4a3667"
+  },
+  {
+   "id": "SB-MN-1497",
+   "name": "Baseball diamond seen from behind home plate with stadium lights",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "baseball",
+    "diamond",
+    "seen",
+    "home",
+    "plate",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1497.svg",
+   "thumb": "thumb/SB-MN-1497.webp",
+   "bytes": 61791,
+   "sha256": "bd69f0176d49e9727f9f2bdba3a74e864d90bc09033210aee572cef82b5f027b"
+  },
+  {
+   "id": "SB-MN-1498",
+   "name": "Catcher in a mask and gear catching a ball",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "baseball",
+    "catcher",
+    "mask",
+    "gear",
+    "catching",
+    "ball",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1498.svg",
+   "thumb": "thumb/SB-MN-1498.webp",
+   "bytes": 112999,
+   "sha256": "74a9f2806139bcdd4d25f074712741df1896414c55afe59652085e15b439d67c"
+  },
+  {
+   "id": "SB-MN-1499",
+   "name": "Baseball glove holding a ball with a bat leaning beside it",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "baseball",
+    "glove",
+    "holding",
+    "ball",
+    "bat",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1499.svg",
+   "thumb": "thumb/SB-MN-1499.webp",
+   "bytes": 78410,
+   "sha256": "b2d7d177158bd37ec849109a1921bf68b748b39cb7fd370327f7c197c561982e"
+  },
+  {
+   "id": "SB-MN-1500",
+   "name": "Baseball flying toward the stands with a sunset",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "baseball",
+    "flying",
+    "toward",
+    "stands",
+    "sunset",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1500.svg",
+   "thumb": "thumb/SB-MN-1500.webp",
+   "bytes": 66449,
+   "sha256": "850b211034d22970a54a5c04490c53d296c712fa25f078315bc4da5091248faf"
+  },
+  {
+   "id": "SB-MN-1501",
+   "name": "Boy in a ball cap holding a bat over his shoulder",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "baseball",
+    "boy",
+    "ball",
+    "cap",
+    "holding",
+    "bat",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1501.svg",
+   "thumb": "thumb/SB-MN-1501.webp",
+   "bytes": 64188,
+   "sha256": "527435ad5aa66415e51d7f6b9291b6357a9bf4bc0a287f6967315cbd80e5775f"
+  },
+  {
+   "id": "SB-MN-1502",
+   "name": "Baseball cap, bat and ball on home plate",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "baseball",
+    "cap",
+    "bat",
+    "ball",
+    "home",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1502.svg",
+   "thumb": "thumb/SB-MN-1502.webp",
+   "bytes": 49993,
+   "sha256": "b106a04dbb3c2e1c7f06399e8739622126925b648d4e55b2c55ffa23b3e1a62e"
+  },
+  {
+   "id": "SB-MN-1503",
+   "name": "Ballpark with a blank scoreboard, a flag and bleachers",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "baseball",
+    "ballpark",
+    "scoreboard",
+    "blank",
+    "flag",
+    "bleachers",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1503.svg",
+   "thumb": "thumb/SB-MN-1503.webp",
+   "bytes": 65815,
+   "sha256": "380f83d370651a78eb6d7005bc53ba654db4135c02eec3fbe0ffda809caf893d"
   },
   {
    "id": "SB-MN-1504",
@@ -2469,6 +7212,25 @@
    "sha256": "728aa146f800cde7aae559b60823ddc572e4db9e000bb8c50208bea9cc21fb58"
   },
   {
+   "id": "SB-MN-1512",
+   "name": "Belt buckle shape with a bucking bronco",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "rodeo",
+    "belt",
+    "buckle",
+    "shape",
+    "bucking",
+    "bronco",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1512.svg",
+   "thumb": "thumb/SB-MN-1512.webp",
+   "bytes": 109408,
+   "sha256": "bd313f0c995fe4497a369772be0778baed35390e39ae666a4920f2be2782b16e"
+  },
+  {
    "id": "SB-MN-1513",
    "name": "Cowboy tipping his hat at sunset with a bucking horse silhouette",
    "category": "western",
@@ -2486,6 +7248,188 @@
    "thumb": "thumb/SB-MN-1513.webp",
    "bytes": 91302,
    "sha256": "e0485976825767d600abfdc325ecec2585c48b7ee7b0c0089c5c6f5f0200687d"
+  },
+  {
+   "id": "SB-MN-1514",
+   "name": "Bowling ball striking ten pins",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bowling",
+    "ball",
+    "striking",
+    "ten",
+    "pins",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1514.svg",
+   "thumb": "thumb/SB-MN-1514.webp",
+   "bytes": 29065,
+   "sha256": "c91cd798fab98369acd37f735de51900e409aefbc9882b5c20d92e5ccecec1f7"
+  },
+  {
+   "id": "SB-MN-1515",
+   "name": "Bowling ball rolling down a lane toward the pins",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bowling",
+    "ball",
+    "rolling",
+    "down",
+    "lane",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1515.svg",
+   "thumb": "thumb/SB-MN-1515.webp",
+   "bytes": 45609,
+   "sha256": "5445b408579fd7db994c0293cc834d23b221e6bfed7adeecbc9796ed8a3d83b5"
+  },
+  {
+   "id": "SB-MN-1516",
+   "name": "Bowler releasing a ball down the lane",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bowling",
+    "bowler",
+    "releasing",
+    "ball",
+    "down",
+    "lane",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1516.svg",
+   "thumb": "thumb/SB-MN-1516.webp",
+   "bytes": 69466,
+   "sha256": "8cd65dc78aa6e44f756a7c0a1e380512a4d7044f1f803d282a8131fa94f03de2"
+  },
+  {
+   "id": "SB-MN-1517",
+   "name": "Set of ten bowling pins in a triangle",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bowling",
+    "set",
+    "ten",
+    "pins",
+    "triangle",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1517.svg",
+   "thumb": "thumb/SB-MN-1517.webp",
+   "bytes": 29177,
+   "sha256": "d274ba5a7e11fedbf37903f8935a7fc010a6b505222bc1f052b9084379f2a9d2"
+  },
+  {
+   "id": "SB-MN-1518",
+   "name": "Bowling ball, shoes and a pin",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bowling",
+    "ball",
+    "shoes",
+    "pin",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1518.svg",
+   "thumb": "thumb/SB-MN-1518.webp",
+   "bytes": 42971,
+   "sha256": "aace907616ee2d86c5caecebcf371b5feee5e6f786fae562d43ac1d453068a03"
+  },
+  {
+   "id": "SB-MN-1519",
+   "name": "Strike with flying pins and a spinning ball",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bowling",
+    "strike",
+    "flying",
+    "pins",
+    "spinning",
+    "ball",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1519.svg",
+   "thumb": "thumb/SB-MN-1519.webp",
+   "bytes": 29613,
+   "sha256": "87ad5601c20df6d8725b9226113838db151e6d112d2709ed12582a7d6bb00673"
+  },
+  {
+   "id": "SB-MN-1520",
+   "name": "Bowling ball with a crossed pair of pins",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bowling",
+    "ball",
+    "crossed",
+    "pair",
+    "pins",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1520.svg",
+   "thumb": "thumb/SB-MN-1520.webp",
+   "bytes": 13251,
+   "sha256": "be6bc52471aef2d9d31a83427ffe1b12d8a3efa91ff99923170196834044693a"
+  },
+  {
+   "id": "SB-MN-1521",
+   "name": "Bowler's trophy cup with a bowling ball and pins",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bowling",
+    "bowler",
+    "trophy",
+    "cup",
+    "ball",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1521.svg",
+   "thumb": "thumb/SB-MN-1521.webp",
+   "bytes": 27469,
+   "sha256": "b8eb80ea0d8e4318933507769c95fd33d1db2191666ed0b0b168f9cfd642d80e"
+  },
+  {
+   "id": "SB-MN-1522",
+   "name": "Bowling alley lane with pins and a ball return",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bowling",
+    "alley",
+    "lane",
+    "pins",
+    "ball",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1522.svg",
+   "thumb": "thumb/SB-MN-1522.webp",
+   "bytes": 52388,
+   "sha256": "7af9ac81c5473df6d80e5cfb1a0317d811450549d5ea66ea9e3bd8c133de030c"
+  },
+  {
+   "id": "SB-MN-1523",
+   "name": "Retired bowler sitting on a bench with a ball bag",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bowling",
+    "retired",
+    "bowler",
+    "sitting",
+    "bench",
+    "ball",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1523.svg",
+   "thumb": "thumb/SB-MN-1523.webp",
+   "bytes": 92947,
+   "sha256": "819c541d5c1ad997b77e5895158bffdce7eaab74d727afa7478eab2ad9cf340b"
   },
   {
    "id": "SB-MN-1524",
@@ -3078,6 +8022,41 @@
    "sha256": "6dedee4e038dbd75c7a3618d6458615f9ff282ad0d1c7a0f039dac6bd27bae83"
   },
   {
+   "id": "SB-MN-1556",
+   "name": "Elk bugling in a meadow",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wildlife",
+    "elk",
+    "bugling",
+    "meadow",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1556.svg",
+   "thumb": "thumb/SB-MN-1556.webp",
+   "bytes": 86558,
+   "sha256": "720be7fc3f63054c7c1f85170b2380b508c62f2b911dbed1f076b2cbf8b32388"
+  },
+  {
+   "id": "SB-MN-1557",
+   "name": "Bald eagle perched on a branch",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wildlife",
+    "bald",
+    "eagle",
+    "perched",
+    "branch",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1557.svg",
+   "thumb": "thumb/SB-MN-1557.webp",
+   "bytes": 72948,
+   "sha256": "29c7e38ca8444754b78eb041e9310e8bc6110abf786a3b62a352780dc29fe930"
+  },
+  {
    "id": "SB-MN-1558",
    "name": "Moose standing in shallow lake water",
    "category": "animals",
@@ -3132,6 +8111,25 @@
    "thumb": "thumb/SB-MN-1560.webp",
    "bytes": 82392,
    "sha256": "9e3f42a7b93c37b2a74bd7dff9ba268c29dd47872863ef8d388232f4c611d1e1"
+  },
+  {
+   "id": "SB-MN-1561",
+   "name": "Bighorn sheep standing on a rocky ledge",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wildlife",
+    "bighorn",
+    "sheep",
+    "standing",
+    "rocky",
+    "ledge",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1561.svg",
+   "thumb": "thumb/SB-MN-1561.webp",
+   "bytes": 82303,
+   "sha256": "9cb926b4cbcb509003658f0587794f5e81af94456bfbd69c3d4155c4cee7e2c2"
   },
   {
    "id": "SB-MN-1562",
@@ -3189,6 +8187,23 @@
    "sha256": "9ab60d5159695981c83cdc7aec95a582eb277d7da9595e1cfea94bcc96b79223"
   },
   {
+   "id": "SB-MN-1565",
+   "name": "Pair of bluebirds on a birdhouse",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "birds",
+    "pair",
+    "bluebirds",
+    "birdhouse",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1565.svg",
+   "thumb": "thumb/SB-MN-1565.webp",
+   "bytes": 77454,
+   "sha256": "f003bab584dae8d36e64f599901cd33b6f76d9cf562b38dd66fe6512c710c3d9"
+  },
+  {
    "id": "SB-MN-1566",
    "name": "Hummingbird feeding at a trumpet flower",
    "category": "animals",
@@ -3243,6 +8258,25 @@
    "sha256": "0edc0e82fa20f4b649ef4b1b273f92f9deea8f010772fb43bde78d6a259895ed"
   },
   {
+   "id": "SB-MN-1569",
+   "name": "Bald eagle in flight with wings spread over mountains",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "birds",
+    "bald",
+    "eagle",
+    "flight",
+    "wings",
+    "spread",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1569.svg",
+   "thumb": "thumb/SB-MN-1569.webp",
+   "bytes": 84471,
+   "sha256": "debe46d03f5dfddf6772925e113a57a44b303148f10e9c43ae1b9cb1f967a3ce"
+  },
+  {
    "id": "SB-MN-1570",
    "name": "Mockingbird perched on a branch of flowers",
    "category": "animals",
@@ -3279,6 +8313,24 @@
    "sha256": "541a245fc72688ed057d4fbe3614b82416908478c70007054f7a22e71bd9e7ba"
   },
   {
+   "id": "SB-MN-1572",
+   "name": "Wild turkey standing in a field",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "birds",
+    "wild",
+    "turkey",
+    "standing",
+    "field",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1572.svg",
+   "thumb": "thumb/SB-MN-1572.webp",
+   "bytes": 113480,
+   "sha256": "faa087483a6af12c374b324a34976937c7f4ed29fb3ef492ef8d4bc0b5f470a9"
+  },
+  {
    "id": "SB-MN-1573",
    "name": "Pelican perched on a dock post at the ocean",
    "category": "animals",
@@ -3296,6 +8348,529 @@
    "thumb": "thumb/SB-MN-1573.webp",
    "bytes": 77392,
    "sha256": "691ee9ac34886bc98180bb4338924a6401cf82a244949382f32d9fc6c618b272"
+  },
+  {
+   "id": "SB-MN-1574",
+   "name": "Single rose in full bloom with leaves and thorns",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "roses",
+    "single",
+    "rose",
+    "full",
+    "bloom",
+    "leaves",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1574.svg",
+   "thumb": "thumb/SB-MN-1574.webp",
+   "bytes": 57440,
+   "sha256": "ff1808814fe4ef2b56b337250020884966c375b9b51379e4fb3de2d4367bd889"
+  },
+  {
+   "id": "SB-MN-1575",
+   "name": "Bouquet of roses tied with a ribbon",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "roses",
+    "bouquet",
+    "tied",
+    "ribbon",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1575.svg",
+   "thumb": "thumb/SB-MN-1575.webp",
+   "bytes": 99948,
+   "sha256": "732aa187cbad57f21afc7846e1aaae0d032141ae6fd466896acc5365bdce267e"
+  },
+  {
+   "id": "SB-MN-1576",
+   "name": "Rose bush climbing a trellis",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "roses",
+    "rose",
+    "bush",
+    "climbing",
+    "trellis",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1576.svg",
+   "thumb": "thumb/SB-MN-1576.webp",
+   "bytes": 130262,
+   "sha256": "d0fea5a3bca2cbef5f95eb4e142032f949f666dc3dabb32cf1ed482bb0e3fe1d"
+  },
+  {
+   "id": "SB-MN-1577",
+   "name": "Rose with dewdrops on its petals",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "roses",
+    "rose",
+    "dewdrops",
+    "petals",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1577.svg",
+   "thumb": "thumb/SB-MN-1577.webp",
+   "bytes": 57596,
+   "sha256": "74f0dd2e00c5a7687d50063df54ffcfa38d7638d85b511352cddbddc0ab8cb23"
+  },
+  {
+   "id": "SB-MN-1578",
+   "name": "Pair of roses crossed with a ribbon",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "roses",
+    "pair",
+    "crossed",
+    "ribbon",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1578.svg",
+   "thumb": "thumb/SB-MN-1578.webp",
+   "bytes": 61415,
+   "sha256": "87481b5d8ee7edfedf8153e6f8434b8c55669e1833a2b0eb55c7a9fbe9bd4896"
+  },
+  {
+   "id": "SB-MN-1579",
+   "name": "Rosebud opening on a stem",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "roses",
+    "rosebud",
+    "opening",
+    "stem",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1579.svg",
+   "thumb": "thumb/SB-MN-1579.webp",
+   "bytes": 36994,
+   "sha256": "e8bc524f9f0f393f4068dcda4ea33b0373228c6b3676b323cbf9fbac056f4fb5"
+  },
+  {
+   "id": "SB-MN-1580",
+   "name": "Wreath of roses",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "roses",
+    "wreath",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1580.svg",
+   "thumb": "thumb/SB-MN-1580.webp",
+   "bytes": 123768,
+   "sha256": "b6fdb38c3ce15743c91691f0c30833fbe86ca89e70340ef116adf074f1d40dda"
+  },
+  {
+   "id": "SB-MN-1581",
+   "name": "Heart made of roses",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "roses",
+    "heart",
+    "made",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1581.svg",
+   "thumb": "thumb/SB-MN-1581.webp",
+   "bytes": 82993,
+   "sha256": "c8ccd6e541cf392beb468102bcba4986a9e0267ae9f7bc2ff2998bf254d55047"
+  },
+  {
+   "id": "SB-MN-1582",
+   "name": "Rose beside a cross",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "roses",
+    "rose",
+    "cross",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1582.svg",
+   "thumb": "thumb/SB-MN-1582.webp",
+   "bytes": 34348,
+   "sha256": "89cf579dcd7d089133a4fe2f4d8e9a4d518baa19feed1ffbfb1f8241ee16c532"
+  },
+  {
+   "id": "SB-MN-1583",
+   "name": "Vase of roses on a table",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "roses",
+    "vase",
+    "table",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1583.svg",
+   "thumb": "thumb/SB-MN-1583.webp",
+   "bytes": 86285,
+   "sha256": "2ac141b21e7ae3d0ef04c144260dbf15d75c055533e5635e346eb7391f1235b9"
+  },
+  {
+   "id": "SB-MN-1584",
+   "name": "Single Easter lily in full bloom with leaves",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lilies",
+    "single",
+    "easter",
+    "lily",
+    "full",
+    "bloom",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1584.svg",
+   "thumb": "thumb/SB-MN-1584.webp",
+   "bytes": 53680,
+   "sha256": "6c6fd48a9ef7e5209a9c3fa3200c1eba32778a8877675e100c1754eb76401a79"
+  },
+  {
+   "id": "SB-MN-1585",
+   "name": "Bouquet of lilies tied with a ribbon",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lilies",
+    "bouquet",
+    "tied",
+    "ribbon",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1585.svg",
+   "thumb": "thumb/SB-MN-1585.webp",
+   "bytes": 65290,
+   "sha256": "b8df157bae919ad72b346ecf2f3ddd34c2b972d9ca1715aa9f1519491e531bb4"
+  },
+  {
+   "id": "SB-MN-1586",
+   "name": "Stone cross surrounded by white lilies",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lilies",
+    "stone",
+    "cross",
+    "surrounded",
+    "white",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1586.svg",
+   "thumb": "thumb/SB-MN-1586.webp",
+   "bytes": 88228,
+   "sha256": "b3821cf73160d10a56d815352494caaf6af4b113feedb67233650f80163a447a"
+  },
+  {
+   "id": "SB-MN-1587",
+   "name": "Calla lily pair with long green leaves",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lilies",
+    "calla",
+    "lily",
+    "pair",
+    "long",
+    "green",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1587.svg",
+   "thumb": "thumb/SB-MN-1587.webp",
+   "bytes": 40064,
+   "sha256": "8080fa1876b333eb6495a51a6e4cacd3cc809aa97eb6fee7f72939226eed0939"
+  },
+  {
+   "id": "SB-MN-1588",
+   "name": "Tiger lily with curled petals and buds",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lilies",
+    "tiger",
+    "lily",
+    "curled",
+    "petals",
+    "buds",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1588.svg",
+   "thumb": "thumb/SB-MN-1588.webp",
+   "bytes": 60574,
+   "sha256": "6ec4fc9e51cb534987b8f191a6c9d849cf870f072e9314ea5a3242da59514d02"
+  },
+  {
+   "id": "SB-MN-1589",
+   "name": "Lily blooming beside a praying angel statue",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lilies",
+    "lily",
+    "blooming",
+    "praying",
+    "angel",
+    "statue",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1589.svg",
+   "thumb": "thumb/SB-MN-1589.webp",
+   "bytes": 86513,
+   "sha256": "02e74b0c160c6f17ff2f38abac452848c4abf78e2f73b509d84476c4826eb9b5"
+  },
+  {
+   "id": "SB-MN-1590",
+   "name": "Lily wreath in a circle",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lilies",
+    "lily",
+    "wreath",
+    "circle",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1590.svg",
+   "thumb": "thumb/SB-MN-1590.webp",
+   "bytes": 84584,
+   "sha256": "1b360c1fe5420a5bb7fadc158190e52e2ef39f7f57733ecd7511496226a53906"
+  },
+  {
+   "id": "SB-MN-1591",
+   "name": "Lily blooming on a pond with lily pads",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lilies",
+    "lily",
+    "blooming",
+    "pond",
+    "pads",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1591.svg",
+   "thumb": "thumb/SB-MN-1591.webp",
+   "bytes": 47939,
+   "sha256": "46fab124bd44309c4ebbe6baedc7a9a4c567dacfca5640cde88ced6b85cdfe7c"
+  },
+  {
+   "id": "SB-MN-1592",
+   "name": "Lily bud opening on a tall stem",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lilies",
+    "lily",
+    "bud",
+    "opening",
+    "tall",
+    "stem",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1592.svg",
+   "thumb": "thumb/SB-MN-1592.webp",
+   "bytes": 40215,
+   "sha256": "005be6039c5918d9f42dbf44696c65132657cb14125d6f6d8c84dd29043afa9a"
+  },
+  {
+   "id": "SB-MN-1593",
+   "name": "Cluster of lilies with a butterfly",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lilies",
+    "cluster",
+    "butterfly",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1593.svg",
+   "thumb": "thumb/SB-MN-1593.webp",
+   "bytes": 76942,
+   "sha256": "f123b98fa934cec9518e4fd50d3d366e696a392634e6352a5eb46c806ae8c92d"
+  },
+  {
+   "id": "SB-MN-1594",
+   "name": "Single large sunflower with leaves on a tall stem",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "sunflowers",
+    "single",
+    "large",
+    "sunflower",
+    "leaves",
+    "tall",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1594.svg",
+   "thumb": "thumb/SB-MN-1594.webp",
+   "bytes": 111374,
+   "sha256": "e3f64e74d6083a0f8b956873023bd52ac054076060861d7d1db186f11b492fba"
+  },
+  {
+   "id": "SB-MN-1595",
+   "name": "Bouquet of sunflowers in a mason jar",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "sunflowers",
+    "bouquet",
+    "mason",
+    "jar",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1595.svg",
+   "thumb": "thumb/SB-MN-1595.webp",
+   "bytes": 86502,
+   "sha256": "5e4f3da89f4243a9b80953ccf36cd504bffc758fbc40069cd73f94db81a0db30"
+  },
+  {
+   "id": "SB-MN-1596",
+   "name": "Field of sunflowers with a barn and sunrise",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "sunflowers",
+    "field",
+    "barn",
+    "sunrise",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1596.svg",
+   "thumb": "thumb/SB-MN-1596.webp",
+   "bytes": 169594,
+   "sha256": "48e7809835948f4616bc4c131924b8096b991a77f599fffee2dd5738f0a1cfc9"
+  },
+  {
+   "id": "SB-MN-1597",
+   "name": "Sunflower with a bee on its face",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "sunflowers",
+    "sunflower",
+    "bee",
+    "face",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1597.svg",
+   "thumb": "thumb/SB-MN-1597.webp",
+   "bytes": 117086,
+   "sha256": "9a82e6f534785da84d0c2708367590955d6eba9c432175e4d54e5d679adeb58f"
+  },
+  {
+   "id": "SB-MN-1598",
+   "name": "Sunflower wreath in a circle",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "sunflowers",
+    "sunflower",
+    "wreath",
+    "circle",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1598.svg",
+   "thumb": "thumb/SB-MN-1598.webp",
+   "bytes": 128836,
+   "sha256": "34d37468d65803a833db3917e8b96c2ab96d23d92172cbbf6abd9d5eddc001b0"
+  },
+  {
+   "id": "SB-MN-1599",
+   "name": "Sunflower beside a wooden cross",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "sunflowers",
+    "sunflower",
+    "wooden",
+    "cross",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1599.svg",
+   "thumb": "thumb/SB-MN-1599.webp",
+   "bytes": 76603,
+   "sha256": "d93731e1ab9d48e2e04367f328e45975a10d81e02bdab036a390807ec1265b60"
+  },
+  {
+   "id": "SB-MN-1600",
+   "name": "Pair of sunflowers leaning together",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "sunflowers",
+    "pair",
+    "leaning",
+    "together",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1600.svg",
+   "thumb": "thumb/SB-MN-1600.webp",
+   "bytes": 80979,
+   "sha256": "7ab7adcca5ed9a5745a266bef4ed24d60d5b8e168bda1fd006cf989cf56d97a7"
+  },
+  {
+   "id": "SB-MN-1601",
+   "name": "Sunflower with a butterfly on a petal",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "sunflowers",
+    "sunflower",
+    "butterfly",
+    "petal",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1601.svg",
+   "thumb": "thumb/SB-MN-1601.webp",
+   "bytes": 73894,
+   "sha256": "97bfc2d19508bb8cd8959bdd5fa14e2b99582fc82db35a5d375cdf651cff5e40"
+  },
+  {
+   "id": "SB-MN-1602",
+   "name": "Sunflower and a watering can",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "sunflowers",
+    "sunflower",
+    "watering",
+    "can",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1602.svg",
+   "thumb": "thumb/SB-MN-1602.webp",
+   "bytes": 64431,
+   "sha256": "80d2b195dd5c0058f180dd9a728a380f5ba630ef97f692f63d78fb31ef5639a8"
+  },
+  {
+   "id": "SB-MN-1603",
+   "name": "Sunflower head turned toward the sun",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "sunflowers",
+    "sunflower",
+    "head",
+    "turned",
+    "toward",
+    "sun",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1603.svg",
+   "thumb": "thumb/SB-MN-1603.webp",
+   "bytes": 72014,
+   "sha256": "9e21b2206548782c78e9ab2388dbc7562f0b95b6b68dd8108a57dcdefad684e0"
   },
   {
    "id": "SB-MN-1604",
@@ -3481,6 +9056,180 @@
    "sha256": "ec4fe8d452cea1687166b5d87df95699ba693667fbd7a52fc1d18234119b353a"
   },
   {
+   "id": "SB-MN-1614",
+   "name": "Monarch butterfly with open wings on a flower",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "butterflies",
+    "monarch",
+    "butterfly",
+    "open",
+    "wings",
+    "flower",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1614.svg",
+   "thumb": "thumb/SB-MN-1614.webp",
+   "bytes": 65498,
+   "sha256": "3dd3435ea6f3b34884fad2f5e10d936282331e6dc960c2186416f98856092d28"
+  },
+  {
+   "id": "SB-MN-1615",
+   "name": "Butterfly landing on a hand",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "butterflies",
+    "butterfly",
+    "landing",
+    "hand",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1615.svg",
+   "thumb": "thumb/SB-MN-1615.webp",
+   "bytes": 49781,
+   "sha256": "432f9695d490b8ba5e73801e94be987812975c79892137f70834050f3ff03a1f"
+  },
+  {
+   "id": "SB-MN-1616",
+   "name": "Pair of butterflies flying above wildflowers",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "butterflies",
+    "pair",
+    "flying",
+    "wildflowers",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1616.svg",
+   "thumb": "thumb/SB-MN-1616.webp",
+   "bytes": 102100,
+   "sha256": "55c2a7d1dc5832f34d95c73b727f8c06e02a0cdc85a9618d907fceaaf4e23133"
+  },
+  {
+   "id": "SB-MN-1617",
+   "name": "Swallowtail butterfly on a leaf",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "butterflies",
+    "swallowtail",
+    "butterfly",
+    "leaf",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1617.svg",
+   "thumb": "thumb/SB-MN-1617.webp",
+   "bytes": 64628,
+   "sha256": "7362c43b999eb3ffa11692fd654d4709fec1974c26a94bb56aa342e9f2c6a2a8"
+  },
+  {
+   "id": "SB-MN-1618",
+   "name": "Butterfly emerging from a cocoon",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "butterflies",
+    "butterfly",
+    "emerging",
+    "cocoon",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1618.svg",
+   "thumb": "thumb/SB-MN-1618.webp",
+   "bytes": 54298,
+   "sha256": "d29e13528969add6610f6c3743a62e29aeb6f977171550ec568f974f4061c7cf"
+  },
+  {
+   "id": "SB-MN-1619",
+   "name": "Butterfly with a cross shape in its wings",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "butterflies",
+    "butterfly",
+    "cross",
+    "shape",
+    "wings",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1619.svg",
+   "thumb": "thumb/SB-MN-1619.webp",
+   "bytes": 20620,
+   "sha256": "52de469cde01d3a665e2a8d98628dc7ea15c379327cb2b0ff6650245dfbaec5d"
+  },
+  {
+   "id": "SB-MN-1620",
+   "name": "Group of three butterflies in a circle",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "butterflies",
+    "group",
+    "circle",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1620.svg",
+   "thumb": "thumb/SB-MN-1620.webp",
+   "bytes": 74122,
+   "sha256": "a3c2e2cb1e5b0aeef6d4863bbc97fa4010ac08de36fae534cbd410c54c746c59"
+  },
+  {
+   "id": "SB-MN-1621",
+   "name": "Butterfly resting on a rose",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "butterflies",
+    "butterfly",
+    "resting",
+    "rose",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1621.svg",
+   "thumb": "thumb/SB-MN-1621.webp",
+   "bytes": 65616,
+   "sha256": "7b7cecfe25590b02b8331c6808ead367620d0395bef3bd5fa2a74d9414428403"
+  },
+  {
+   "id": "SB-MN-1622",
+   "name": "Butterfly above a dandelion field",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "butterflies",
+    "butterfly",
+    "dandelion",
+    "field",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1622.svg",
+   "thumb": "thumb/SB-MN-1622.webp",
+   "bytes": 133962,
+   "sha256": "b0126a0dcc7fc456a32f3373cf876c6cfcd8b5d398ab1610f0a2776ee590471a"
+  },
+  {
+   "id": "SB-MN-1623",
+   "name": "Butterfly with open wings and a heart pattern",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "butterflies",
+    "butterfly",
+    "open",
+    "wings",
+    "heart",
+    "pattern",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1623.svg",
+   "thumb": "thumb/SB-MN-1623.webp",
+   "bytes": 33432,
+   "sha256": "0f0fec5e76c1de2600bf9888c0700fecf06303a098960bb952a1c1224c67e37f"
+  },
+  {
    "id": "SB-MN-1624",
    "name": "Eagle feather bundle tied with leather",
    "category": "symbols",
@@ -3591,6 +9340,62 @@
    "sha256": "c4d6b291715d37278e70dc2bf7025d337303d20adea7f8f508590e6890a3aa5f"
   },
   {
+   "id": "SB-MN-1630",
+   "name": "Thunderbird with outstretched wings in tribal style",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "native",
+    "american",
+    "thunderbird",
+    "outstretched",
+    "wings",
+    "tribal",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1630.svg",
+   "thumb": "thumb/SB-MN-1630.webp",
+   "bytes": 48221,
+   "sha256": "06f5c4c2996ac3559cad78f9e79bd1bbcc6902d8727cd8398e2d73870816589f"
+  },
+  {
+   "id": "SB-MN-1631",
+   "name": "Canoe on a calm lake at dawn",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "native",
+    "american",
+    "canoe",
+    "calm",
+    "lake",
+    "dawn",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1631.svg",
+   "thumb": "thumb/SB-MN-1631.webp",
+   "bytes": 72513,
+   "sha256": "f658162ab0bd9bec10b41086e0db8c1e2c4a823d81f2b332235f845c4ed75a40"
+  },
+  {
+   "id": "SB-MN-1632",
+   "name": "Hawk soaring over a canyon",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "native",
+    "american",
+    "hawk",
+    "soaring",
+    "canyon",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1632.svg",
+   "thumb": "thumb/SB-MN-1632.webp",
+   "bytes": 124732,
+   "sha256": "85f4ab71963750994cae10bc481defc40a2e4227a19d05bef91121c8b9659447"
+  },
+  {
    "id": "SB-MN-1633",
    "name": "Desert landscape with a cactus and a mesa",
    "category": "symbols",
@@ -3626,6 +9431,111 @@
    "thumb": "thumb/SB-MN-1634.webp",
    "bytes": 54979,
    "sha256": "47e6b13963e6f8b34ab2832e89be6507ffa3d3698ba1c33dc94c07af87246e9b"
+  },
+  {
+   "id": "SB-MN-1635",
+   "name": "Triquetra trinity knot with a circle",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "celtic",
+    "triquetra",
+    "trinity",
+    "knot",
+    "circle",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1635.svg",
+   "thumb": "thumb/SB-MN-1635.webp",
+   "bytes": 20791,
+   "sha256": "4bb39daddf869820a367bb0b5adc33175f10431d3bd4f485d5bfa16176d7de5b"
+  },
+  {
+   "id": "SB-MN-1636",
+   "name": "Claddagh with two hands holding a heart and crown",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "celtic",
+    "claddagh",
+    "hands",
+    "holding",
+    "heart",
+    "crown",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1636.svg",
+   "thumb": "thumb/SB-MN-1636.webp",
+   "bytes": 29657,
+   "sha256": "2720a45f6faee6422b61455b3bb27f8070d5266ed139458660cb27da6a324676"
+  },
+  {
+   "id": "SB-MN-1637",
+   "name": "Celtic knot heart",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "celtic",
+    "knot",
+    "heart",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1637.svg",
+   "thumb": "thumb/SB-MN-1637.webp",
+   "bytes": 18193,
+   "sha256": "5ecb6d81cccfc229226fe641e1517e482aa6544847c2bfe86d187297d91f04dd"
+  },
+  {
+   "id": "SB-MN-1638",
+   "name": "Celtic tree of life with interwoven branches",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "celtic",
+    "tree",
+    "life",
+    "interwoven",
+    "branches",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1638.svg",
+   "thumb": "thumb/SB-MN-1638.webp",
+   "bytes": 76374,
+   "sha256": "9590d5543ff9c78043edee7d7c54e2381eddc3ecc798b40d268198479bb0349a"
+  },
+  {
+   "id": "SB-MN-1639",
+   "name": "Celtic harp with knotwork on the frame",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "celtic",
+    "harp",
+    "knotwork",
+    "frame",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1639.svg",
+   "thumb": "thumb/SB-MN-1639.webp",
+   "bytes": 72715,
+   "sha256": "6f2c66fde97be04296d5a7e05020cd5713675a31d1d91f57b20252bf67535159"
+  },
+  {
+   "id": "SB-MN-1640",
+   "name": "Shamrock made of Celtic knots",
+   "category": "symbols",
+   "folder": "Florals",
+   "tags": [
+    "celtic",
+    "shamrock",
+    "made",
+    "knots",
+    "symbols"
+   ],
+   "svg": "svg/Florals/SB-MN-1640.svg",
+   "thumb": "thumb/SB-MN-1640.webp",
+   "bytes": 31114,
+   "sha256": "82d6deff7b767bfd0ae0a6bea871321ab3aa7a34433deaee29b4240535f9b607"
   },
   {
    "id": "SB-MN-1641",
@@ -3718,6 +9628,25 @@
    "thumb": "thumb/SB-MN-1645.webp",
    "bytes": 123758,
    "sha256": "6359442831bea018fc2f2c7fa5d68a5525ffe5a2351cf284fc14998237be9849"
+  },
+  {
+   "id": "SB-MN-1646",
+   "name": "Marigold cempasuchil bouquet with candles",
+   "category": "symbols",
+   "folder": "Florals",
+   "tags": [
+    "dia",
+    "de",
+    "los",
+    "muertos",
+    "marigold",
+    "cempasuchil",
+    "symbols"
+   ],
+   "svg": "svg/Florals/SB-MN-1646.svg",
+   "thumb": "thumb/SB-MN-1646.webp",
+   "bytes": 114983,
+   "sha256": "cf88821d1c928d73c2e7bf8dbf503fa554f1a926a6d4dcbdd866a6c5e95a9ad3"
   },
   {
    "id": "SB-MN-1647",
@@ -3834,6 +9763,25 @@
    "sha256": "5ac02566246a48d0ba18d59d6f4573a41d52758d0949652bf3e40371fc5d0cd7"
   },
   {
+   "id": "SB-MN-1653",
+   "name": "Monarch butterfly above a sugar skull",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "dia",
+    "de",
+    "los",
+    "muertos",
+    "monarch",
+    "butterfly",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1653.svg",
+   "thumb": "thumb/SB-MN-1653.webp",
+   "bytes": 103135,
+   "sha256": "6c4cea5ff3aece24f5c6b748da7d3929c9cd904cd2c6ae6d733e8e875162e513"
+  },
+  {
    "id": "SB-MN-1654",
    "name": "Jesus the good shepherd carrying a lamb on his shoulders",
    "category": "religious",
@@ -3937,6 +9885,23 @@
    "thumb": "thumb/SB-MN-1659.webp",
    "bytes": 128069,
    "sha256": "a53ea4caaa0281f19796055e5e5afd6181f91db23b9e318ef2b673091e5d68a9"
+  },
+  {
+   "id": "SB-MN-1660",
+   "name": "Sacred Heart of Jesus with rays",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "sacred",
+    "heart",
+    "rays",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1660.svg",
+   "thumb": "thumb/SB-MN-1660.webp",
+   "bytes": 76474,
+   "sha256": "080a3f2a82b14a7175695adc646ac8c5d3182737cfaef743cd2aac094285938d"
   },
   {
    "id": "SB-MN-1661",
@@ -4211,6 +10176,24 @@
    "sha256": "ea5142402f9b576bc636d92e7e436840dd104ab6f7edf649eb30753a224e0a25"
   },
   {
+   "id": "SB-MN-1676",
+   "name": "Eagle head in profile with stars",
+   "category": "symbols",
+   "folder": "Patriotic",
+   "tags": [
+    "patriotic",
+    "eagle",
+    "head",
+    "profile",
+    "stars",
+    "symbols"
+   ],
+   "svg": "svg/Patriotic/SB-MN-1676.svg",
+   "thumb": "thumb/SB-MN-1676.webp",
+   "bytes": 47892,
+   "sha256": "206971b14f82426e373f9985cd921400d675c8a4a0e9b04ea6ec0f9080fe408d"
+  },
+  {
    "id": "SB-MN-1677",
    "name": "Statue of Liberty torch and crown rays",
    "category": "symbols",
@@ -4265,6 +10248,23 @@
    "thumb": "thumb/SB-MN-1679.webp",
    "bytes": 38969,
    "sha256": "562f1e5f86448d83c287ad591cc1ff8fdf25bd011e030e012addbd3539557224"
+  },
+  {
+   "id": "SB-MN-1680",
+   "name": "Eagle perched on a flagpole",
+   "category": "symbols",
+   "folder": "Patriotic",
+   "tags": [
+    "patriotic",
+    "eagle",
+    "perched",
+    "flagpole",
+    "symbols"
+   ],
+   "svg": "svg/Patriotic/SB-MN-1680.svg",
+   "thumb": "thumb/SB-MN-1680.webp",
+   "bytes": 57157,
+   "sha256": "1dbee9657770c4475476504d93df6c0c10a5852078b3d1dee4d0017c451fd9b9"
   },
   {
    "id": "SB-MN-1681",
@@ -4377,6 +10377,44 @@
    "sha256": "5cc1d0014fa686a8b6cc17522d0ad2b63102a0d1c4ecd4281d7810e3ee02522c"
   },
   {
+   "id": "SB-MN-1687",
+   "name": "Heart-shaped wreath with roses and ribbon",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "love",
+    "heart",
+    "shaped",
+    "wreath",
+    "roses",
+    "ribbon",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1687.svg",
+   "thumb": "thumb/SB-MN-1687.webp",
+   "bytes": 98267,
+   "sha256": "c5900424e474ee132bec73190f05ec336e59f6f482aaf5eb5a29d60df35caf95"
+  },
+  {
+   "id": "SB-MN-1688",
+   "name": "Elderly couple holding hands on a park bench",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "love",
+    "elderly",
+    "couple",
+    "holding",
+    "hands",
+    "park",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1688.svg",
+   "thumb": "thumb/SB-MN-1688.webp",
+   "bytes": 120860,
+   "sha256": "45d295f9e7f2951497d07d5f54356397a86a12d98098859b540cd721f9cb43e6"
+  },
+  {
    "id": "SB-MN-1689",
    "name": "Father and son fishing from a dock",
    "category": "family",
@@ -4450,6 +10488,138 @@
    "sha256": "da1e4adf1ebdcc17f2761e2e8244ad04b8cf4c6962b2902ad933b56878aad889"
   },
   {
+   "id": "SB-MN-1693",
+   "name": "Two swans forming a heart with their necks",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "love",
+    "swans",
+    "forming",
+    "heart",
+    "necks",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1693.svg",
+   "thumb": "thumb/SB-MN-1693.webp",
+   "bytes": 48046,
+   "sha256": "2bf15fad18123474d4cc7dc11d94a6e6fd59e47e16ceabe986b2ec4718ecf885"
+  },
+  {
+   "id": "SB-MN-1694",
+   "name": "Red barn with a silo and a split-rail fence",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "country",
+    "life",
+    "red",
+    "barn",
+    "silo",
+    "split",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1694.svg",
+   "thumb": "thumb/SB-MN-1694.webp",
+   "bytes": 89998,
+   "sha256": "e1759b5ee0a3cc09fd580bb1db90873286f24e107eea0a9194e132960573d914"
+  },
+  {
+   "id": "SB-MN-1695",
+   "name": "Windmill on a farm field at sunset",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "country",
+    "life",
+    "windmill",
+    "farm",
+    "field",
+    "sunset",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1695.svg",
+   "thumb": "thumb/SB-MN-1695.webp",
+   "bytes": 66738,
+   "sha256": "4286663ff797442db948726cf1979535bb36737910e3ec7b01383ed0922f3ece"
+  },
+  {
+   "id": "SB-MN-1696",
+   "name": "Tractor driving down a country road",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "country",
+    "life",
+    "tractor",
+    "driving",
+    "down",
+    "road",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1696.svg",
+   "thumb": "thumb/SB-MN-1696.webp",
+   "bytes": 111860,
+   "sha256": "50426f90277eef4699e061cb01d5ca405837a35dc4859e265f114e8f2c9fb3de"
+  },
+  {
+   "id": "SB-MN-1697",
+   "name": "Covered bridge over a creek in autumn",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "country",
+    "life",
+    "covered",
+    "bridge",
+    "creek",
+    "autumn",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1697.svg",
+   "thumb": "thumb/SB-MN-1697.webp",
+   "bytes": 183143,
+   "sha256": "75bbec4adbc1b9a864bc1ceddd913c4fb3e06da54e19541715f270ba3f366ec9"
+  },
+  {
+   "id": "SB-MN-1698",
+   "name": "Farmhouse with a porch and a rocking chair",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "country",
+    "life",
+    "farmhouse",
+    "porch",
+    "rocking",
+    "chair",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1698.svg",
+   "thumb": "thumb/SB-MN-1698.webp",
+   "bytes": 99560,
+   "sha256": "c099b81eed85073abdabb1dd2719e313cf2cf666b365fafd7affd95638d2bcc3"
+  },
+  {
+   "id": "SB-MN-1699",
+   "name": "Horse-drawn plow turning a field",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "country",
+    "life",
+    "horse",
+    "drawn",
+    "plow",
+    "turning",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1699.svg",
+   "thumb": "thumb/SB-MN-1699.webp",
+   "bytes": 123256,
+   "sha256": "bc4a5a2f14bfe5ba091919fa4f64a9fec5a3d8735dc25bb00e32e55b5f212ba9"
+  },
+  {
    "id": "SB-MN-1700",
    "name": "Country church with a steeple in a snowy field",
    "category": "scenic",
@@ -4469,6 +10639,44 @@
    "sha256": "db518c2d5a8bfbe070801da7194c23cca9036cfaaeb901e80bc678da6a316443"
   },
   {
+   "id": "SB-MN-1701",
+   "name": "Pickup truck loaded with hay bales on a dirt road",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "country",
+    "life",
+    "pickup",
+    "truck",
+    "loaded",
+    "hay",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1701.svg",
+   "thumb": "thumb/SB-MN-1701.webp",
+   "bytes": 120353,
+   "sha256": "fb941749a858c7d78642ce253e345a0a4127f811793e3ad4bd372fe45104cee7"
+  },
+  {
+   "id": "SB-MN-1702",
+   "name": "Rooster crowing on a fence post",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "country",
+    "life",
+    "rooster",
+    "crowing",
+    "fence",
+    "post",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1702.svg",
+   "thumb": "thumb/SB-MN-1702.webp",
+   "bytes": 87809,
+   "sha256": "b8a4206f7c6dd1370f3a56877e719da0fb9709c487bb71745c42b6ecd303e124"
+  },
+  {
    "id": "SB-MN-1703",
    "name": "Scarecrow in a cornfield with crows",
    "category": "scenic",
@@ -4485,6 +10693,196 @@
    "thumb": "thumb/SB-MN-1703.webp",
    "bytes": 153766,
    "sha256": "7dda2283aa06cac731384970d4e4eedd93eb92be5bfb97dc19cbc4c4a322233c"
+  },
+  {
+   "id": "SB-MN-1704",
+   "name": "Stairway of clouds rising to open gates with rays of light",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "stairway",
+    "heaven",
+    "clouds",
+    "rising",
+    "open",
+    "gates",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1704.svg",
+   "thumb": "thumb/SB-MN-1704.webp",
+   "bytes": 48918,
+   "sha256": "9e0907cc93a40fd3ae6f91bb554d2065f38919f60aa67987e3f5eaf736d584a1"
+  },
+  {
+   "id": "SB-MN-1705",
+   "name": "Pair of pearly gates opening onto bright clouds",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "stairway",
+    "heaven",
+    "pair",
+    "pearly",
+    "gates",
+    "opening",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1705.svg",
+   "thumb": "thumb/SB-MN-1705.webp",
+   "bytes": 59109,
+   "sha256": "0d490a6aadc3a99d684adba295b4809e3405c92e80aa84424a629612476c190c"
+  },
+  {
+   "id": "SB-MN-1706",
+   "name": "Angel wing silhouette over clouds with sun rays",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "stairway",
+    "heaven",
+    "angel",
+    "wing",
+    "silhouette",
+    "clouds",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1706.svg",
+   "thumb": "thumb/SB-MN-1706.webp",
+   "bytes": 40995,
+   "sha256": "14cac7233d5a30b9c023e02f618737d9a8cb0476c8404b10646cdc89a2a8eb91"
+  },
+  {
+   "id": "SB-MN-1707",
+   "name": "Path through a meadow leading to a glowing sky",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "stairway",
+    "heaven",
+    "path",
+    "meadow",
+    "leading",
+    "glowing",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1707.svg",
+   "thumb": "thumb/SB-MN-1707.webp",
+   "bytes": 35346,
+   "sha256": "d0184be73673e926c08824690a33291e5c131b675cf51242ff1a873d2aed0df7"
+  },
+  {
+   "id": "SB-MN-1708",
+   "name": "Dove flying up through a break in the clouds",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "stairway",
+    "heaven",
+    "dove",
+    "flying",
+    "break",
+    "clouds",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1708.svg",
+   "thumb": "thumb/SB-MN-1708.webp",
+   "bytes": 51787,
+   "sha256": "ea6879eb06fcd4392cddb162b83f25e9424503784115d0b4af09735ae19b080f"
+  },
+  {
+   "id": "SB-MN-1709",
+   "name": "Ladder reaching from a hill into the clouds",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "stairway",
+    "heaven",
+    "ladder",
+    "reaching",
+    "hill",
+    "clouds",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1709.svg",
+   "thumb": "thumb/SB-MN-1709.webp",
+   "bytes": 37434,
+   "sha256": "81893019770d9dcf4295880631d5b75c585699122a6086dab9855349c6fe6250"
+  },
+  {
+   "id": "SB-MN-1710",
+   "name": "Lighthouse beam breaking through storm clouds",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "stairway",
+    "heaven",
+    "lighthouse",
+    "beam",
+    "breaking",
+    "storm",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1710.svg",
+   "thumb": "thumb/SB-MN-1710.webp",
+   "bytes": 62111,
+   "sha256": "4be5dfa9e9dd6674fca3ef3638415e1316717a0ffd6ccb0b376958dce699f617"
+  },
+  {
+   "id": "SB-MN-1711",
+   "name": "Pair of hands reaching toward a bright cloud sky",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "stairway",
+    "heaven",
+    "pair",
+    "hands",
+    "reaching",
+    "toward",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1711.svg",
+   "thumb": "thumb/SB-MN-1711.webp",
+   "bytes": 65981,
+   "sha256": "09104d98a86c79653eba6c4f5fe32a5f1dde8e1b8c3cf7095d256289b2266863"
+  },
+  {
+   "id": "SB-MN-1712",
+   "name": "Bridge of clouds over a calm valley at sunrise",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "stairway",
+    "heaven",
+    "bridge",
+    "clouds",
+    "calm",
+    "valley",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1712.svg",
+   "thumb": "thumb/SB-MN-1712.webp",
+   "bytes": 78751,
+   "sha256": "7f30fed8042477e213d4eef37b36b9dc5d17be5031549d018b5ecb355d1af74a"
+  },
+  {
+   "id": "SB-MN-1713",
+   "name": "Feather floating down from the clouds with rays",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "stairway",
+    "heaven",
+    "feather",
+    "floating",
+    "down",
+    "clouds",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1713.svg",
+   "thumb": "thumb/SB-MN-1713.webp",
+   "bytes": 34874,
+   "sha256": "dac136baa88e08a6b4b969f31575b5e3104de4949f11fa2113b049b5ac857c0d"
   },
   {
    "id": "SB-MN-1714",
@@ -4544,6 +10942,44 @@
    "sha256": "8b7db24e5c028b59021bc29f6dad4a729a41ef691707f0be3911d210d6dc9b18"
   },
   {
+   "id": "SB-MN-1717",
+   "name": "Lamb lying down with a small cross banner",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "faith",
+    "symbols",
+    "lamb",
+    "lying",
+    "down",
+    "small",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1717.svg",
+   "thumb": "thumb/SB-MN-1717.webp",
+   "bytes": 56592,
+   "sha256": "2a19c4a1aba2d7f39b54f8178440788854643e66b16a207fe34ed36e7503e6f8"
+  },
+  {
+   "id": "SB-MN-1718",
+   "name": "Pair of praying hands with a cross behind them",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "faith",
+    "symbols",
+    "pair",
+    "praying",
+    "hands",
+    "cross",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1718.svg",
+   "thumb": "thumb/SB-MN-1718.webp",
+   "bytes": 29392,
+   "sha256": "a57cd62537e41c15a16f1822e7c2f343a8d1522166320e05aa93585727af5dae"
+  },
+  {
    "id": "SB-MN-1719",
    "name": "Church window with a cross and rays",
    "category": "religious",
@@ -4598,6 +11034,25 @@
    "thumb": "thumb/SB-MN-1721.webp",
    "bytes": 47109,
    "sha256": "1a8bba240c7e3c0786a5716e38a8942c33924583fe7500810f333be81fd1a568"
+  },
+  {
+   "id": "SB-MN-1722",
+   "name": "Candle burning beside an open prayer book",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "faith",
+    "symbols",
+    "candle",
+    "burning",
+    "open",
+    "prayer",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1722.svg",
+   "thumb": "thumb/SB-MN-1722.webp",
+   "bytes": 39332,
+   "sha256": "bda098acbb96ab83a7933cb3405afeed404678c8dd2152d5b9b7863a20920df4"
   },
   {
    "id": "SB-MN-1723",
@@ -4695,6 +11150,25 @@
    "sha256": "be83b610699e9b71e6ac8b53551e82ab0095ec1d6c7108e55dc246f7b644c42c"
   },
   {
+   "id": "SB-MN-1728",
+   "name": "Eagle carrying a flag over a mountain",
+   "category": "military",
+   "folder": "Patriotic",
+   "tags": [
+    "soldier",
+    "tribute",
+    "eagle",
+    "carrying",
+    "flag",
+    "mountain",
+    "military"
+   ],
+   "svg": "svg/Patriotic/SB-MN-1728.svg",
+   "thumb": "thumb/SB-MN-1728.webp",
+   "bytes": 100960,
+   "sha256": "6632264583bb77601959b4fa31aa9de86a88b80120b74e0c7186d429c6348a4a"
+  },
+  {
    "id": "SB-MN-1729",
    "name": "Soldier kneeling at a cross with a wreath",
    "category": "military",
@@ -4787,6 +11261,213 @@
    "sha256": "4545dbd742533c074a9f91a3be8aa0eaba7dc6adbc85369cdd9b198030c92a64"
   },
   {
+   "id": "SB-MN-1734",
+   "name": "Basketball player dunking a basketball",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "basketball",
+    "player",
+    "dunking",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1734.svg",
+   "thumb": "thumb/SB-MN-1734.webp",
+   "bytes": 80433,
+   "sha256": "e70fb8c0d966ee619ea876e0dd32876be2d551d14cf85bc19eee382c5d10f332"
+  },
+  {
+   "id": "SB-MN-1735",
+   "name": "Soccer player kicking a soccer ball",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "soccer",
+    "player",
+    "kicking",
+    "ball",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1735.svg",
+   "thumb": "thumb/SB-MN-1735.webp",
+   "bytes": 56958,
+   "sha256": "6b0e7a6a9df0f04232edb5342b8393f94775ae6549684b5561a4839e6d646f1f"
+  },
+  {
+   "id": "SB-MN-1736",
+   "name": "Hockey player skating with a stick and puck",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "hockey",
+    "player",
+    "skating",
+    "stick",
+    "puck",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1736.svg",
+   "thumb": "thumb/SB-MN-1736.webp",
+   "bytes": 57477,
+   "sha256": "3028b11d7ca9463a8c4424a52db11bdbeb242942cea7274f9bc4bb565e650c36"
+  },
+  {
+   "id": "SB-MN-1737",
+   "name": "Tennis player serving with a racket",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "tennis",
+    "player",
+    "serving",
+    "racket",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1737.svg",
+   "thumb": "thumb/SB-MN-1737.webp",
+   "bytes": 72437,
+   "sha256": "6a196fb25066b86c5d9a1bb7390fa5d59b4b5bd692f6acb2a1f61eb0ee6b733d"
+  },
+  {
+   "id": "SB-MN-1738",
+   "name": "Volleyball player spiking a ball at the net",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "volleyball",
+    "player",
+    "spiking",
+    "ball",
+    "net",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1738.svg",
+   "thumb": "thumb/SB-MN-1738.webp",
+   "bytes": 82078,
+   "sha256": "3c34d56696428785ac6461c86a2aba3dae30b734f1d2599e4d3f3e5ff2371d31"
+  },
+  {
+   "id": "SB-MN-1739",
+   "name": "Swimmer in mid-stroke in a pool",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "swimmer",
+    "mid",
+    "stroke",
+    "pool",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1739.svg",
+   "thumb": "thumb/SB-MN-1739.webp",
+   "bytes": 48105,
+   "sha256": "b86c13b5bb602959cfd49fcb0295172cc42470113a8f903bf6f55ff440ec5d7b"
+  },
+  {
+   "id": "SB-MN-1740",
+   "name": "Cheerleader with pom poms",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "cheerleader",
+    "pom",
+    "poms",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1740.svg",
+   "thumb": "thumb/SB-MN-1740.webp",
+   "bytes": 92232,
+   "sha256": "3ac6e4a1f0e50bf33a2a050e12f5d9f79d5fc4d5ba7e21521dee66988a943485"
+  },
+  {
+   "id": "SB-MN-1741",
+   "name": "Boxer with gloves raised",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "boxer",
+    "gloves",
+    "raised",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1741.svg",
+   "thumb": "thumb/SB-MN-1741.webp",
+   "bytes": 69363,
+   "sha256": "ee56080eba207e97d7a224c8ca52e8596dfb81a3ed405f98a3cde99d869d3e10"
+  },
+  {
+   "id": "SB-MN-1742",
+   "name": "Cyclist riding a road bike",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "cyclist",
+    "riding",
+    "road",
+    "bike",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1742.svg",
+   "thumb": "thumb/SB-MN-1742.webp",
+   "bytes": 108637,
+   "sha256": "9860c412596de517a9d68a5f65376c13a6f66243f661a6b986fa988c458456fd"
+  },
+  {
+   "id": "SB-MN-1743",
+   "name": "Runner crossing a finish line with arms raised",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "runner",
+    "crossing",
+    "finish",
+    "line",
+    "arms",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1743.svg",
+   "thumb": "thumb/SB-MN-1743.webp",
+   "bytes": 65186,
+   "sha256": "b7a2c2eeacb681d33dee48c87cfda28c401c0d1dbc565d898a31035e86c5b216"
+  },
+  {
+   "id": "SB-MN-1744",
+   "name": "Tall lighthouse on rocky cliffs with crashing waves",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "seaside",
+    "tall",
+    "lighthouse",
+    "rocky",
+    "cliffs",
+    "crashing",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1744.svg",
+   "thumb": "thumb/SB-MN-1744.webp",
+   "bytes": 61981,
+   "sha256": "8485b457eed2b1c6babe2f4ce673e053dd7d4441bdeacea707c2fe53ccc6178c"
+  },
+  {
+   "id": "SB-MN-1745",
+   "name": "Sailboat at sea with a setting sun",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "seaside",
+    "sailboat",
+    "sea",
+    "setting",
+    "sun",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1745.svg",
+   "thumb": "thumb/SB-MN-1745.webp",
+   "bytes": 37983,
+   "sha256": "607f9d184c5054c2f90c4917fbaaf520d4800184c89adb93bcf5a2997264279d"
+  },
+  {
    "id": "SB-MN-1746",
    "name": "Seagull flying over ocean waves",
    "category": "scenic",
@@ -4803,6 +11484,62 @@
    "thumb": "thumb/SB-MN-1746.webp",
    "bytes": 59256,
    "sha256": "fd9f8916c56eec140f808c9544af64442fa386a286102ac3debe1a61bba20458"
+  },
+  {
+   "id": "SB-MN-1747",
+   "name": "Lighthouse with a beam across a stormy sky",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "seaside",
+    "lighthouse",
+    "beam",
+    "stormy",
+    "sky",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1747.svg",
+   "thumb": "thumb/SB-MN-1747.webp",
+   "bytes": 66458,
+   "sha256": "23b53e56d416a04f151727701dcedc34afbef86ce6af4e068f64d00662f5060d"
+  },
+  {
+   "id": "SB-MN-1748",
+   "name": "Wooden pier stretching into a calm bay",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "seaside",
+    "wooden",
+    "pier",
+    "stretching",
+    "calm",
+    "bay",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1748.svg",
+   "thumb": "thumb/SB-MN-1748.webp",
+   "bytes": 77247,
+   "sha256": "a0857b19dc385fa69728862f5d20aad4c4e9a0d958f7d8ac43e9c5e628860af8"
+  },
+  {
+   "id": "SB-MN-1749",
+   "name": "Pair of palm trees on a tropical shore",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "seaside",
+    "pair",
+    "palm",
+    "trees",
+    "tropical",
+    "shore",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1749.svg",
+   "thumb": "thumb/SB-MN-1749.webp",
+   "bytes": 70931,
+   "sha256": "5845d6f92028fbae2435828f26f33b733117c429768bd75b321e16c9a731cfc1"
   },
   {
    "id": "SB-MN-1750",
@@ -4824,6 +11561,42 @@
    "sha256": "92c7ed3d1e2081fb3b4627eadbeef1631d4887cfbedbc1480b62a0d55f872756"
   },
   {
+   "id": "SB-MN-1751",
+   "name": "Ship's wheel with a rope and anchor",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "seaside",
+    "ship",
+    "wheel",
+    "rope",
+    "anchor",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1751.svg",
+   "thumb": "thumb/SB-MN-1751.webp",
+   "bytes": 59481,
+   "sha256": "af9aad8398567896049115dbe735edaae6c2d4619390436586b1f571e2187245"
+  },
+  {
+   "id": "SB-MN-1752",
+   "name": "Rowboat tied to a dock at sunrise",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "seaside",
+    "rowboat",
+    "tied",
+    "dock",
+    "sunrise",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1752.svg",
+   "thumb": "thumb/SB-MN-1752.webp",
+   "bytes": 96477,
+   "sha256": "27ce8246b0d8d8adfae5af1a1a64fccaa1c387f5f7b106ea0f9db5cbb9c59332"
+  },
+  {
    "id": "SB-MN-1753",
    "name": "Dolphin leaping from the waves",
    "category": "scenic",
@@ -4839,6 +11612,185 @@
    "thumb": "thumb/SB-MN-1753.webp",
    "bytes": 27371,
    "sha256": "a955f46b4a59f58dbccd6d536e8986289ddf3aa5fe203794d212a8881e48b552"
+  },
+  {
+   "id": "SB-MN-1754",
+   "name": "Acoustic guitar leaning against a stool",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "music",
+    "acoustic",
+    "guitar",
+    "leaning",
+    "against",
+    "stool",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1754.svg",
+   "thumb": "thumb/SB-MN-1754.webp",
+   "bytes": 97711,
+   "sha256": "8d47545f6c28d7e99e9d1c9916f068c31d50a90d60fa4a239c81f79a0c1c89c6"
+  },
+  {
+   "id": "SB-MN-1755",
+   "name": "Grand piano with an open lid",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "music",
+    "grand",
+    "piano",
+    "open",
+    "lid",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1755.svg",
+   "thumb": "thumb/SB-MN-1755.webp",
+   "bytes": 68760,
+   "sha256": "6dc968645f9a6e525b1b676a83d9b63952eebd7467ce50edbd9f69cbaacd1db7"
+  },
+  {
+   "id": "SB-MN-1756",
+   "name": "Violin and bow with sheet music",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "music",
+    "violin",
+    "bow",
+    "sheet",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1756.svg",
+   "thumb": "thumb/SB-MN-1756.webp",
+   "bytes": 69678,
+   "sha256": "c5f4400f997429cf46983fef5b3bbfbf0422192314c971ee1db8dfcfc0ccfbf6"
+  },
+  {
+   "id": "SB-MN-1757",
+   "name": "Trumpet with musical notes swirling",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "music",
+    "trumpet",
+    "musical",
+    "notes",
+    "swirling",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1757.svg",
+   "thumb": "thumb/SB-MN-1757.webp",
+   "bytes": 72413,
+   "sha256": "7aec134fd6bf02092722c48c030f97ce4f1a33e6a6b441cb6da3d9d8e06a6132"
+  },
+  {
+   "id": "SB-MN-1758",
+   "name": "Church choir robed singers in rows",
+   "category": "sports",
+   "folder": "Religious",
+   "tags": [
+    "music",
+    "church",
+    "choir",
+    "robed",
+    "singers",
+    "rows",
+    "sports"
+   ],
+   "svg": "svg/Religious/SB-MN-1758.svg",
+   "thumb": "thumb/SB-MN-1758.webp",
+   "bytes": 182622,
+   "sha256": "ae0482753276f524d59cd624cf023cf35fa0a3f85ec2089161e5bd07e560a841"
+  },
+  {
+   "id": "SB-MN-1759",
+   "name": "Banjo and fiddle crossed with a hat",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "music",
+    "banjo",
+    "fiddle",
+    "crossed",
+    "hat",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1759.svg",
+   "thumb": "thumb/SB-MN-1759.webp",
+   "bytes": 75218,
+   "sha256": "42683aea2fdeb9b556f0c3d64e177983f415ee9eae293d725637f70042c04d3d"
+  },
+  {
+   "id": "SB-MN-1760",
+   "name": "Saxophone in warm stage light",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "music",
+    "saxophone",
+    "warm",
+    "stage",
+    "light",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1760.svg",
+   "thumb": "thumb/SB-MN-1760.webp",
+   "bytes": 52128,
+   "sha256": "0e977d346e64f8f02a0a9427f53fd2e52a43a2b6d33cdcf8417884ba8245826a"
+  },
+  {
+   "id": "SB-MN-1761",
+   "name": "Harp with flowers and ribbon",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "music",
+    "harp",
+    "flowers",
+    "ribbon",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1761.svg",
+   "thumb": "thumb/SB-MN-1761.webp",
+   "bytes": 81985,
+   "sha256": "9836957c1cbef65813cd966699c1c061a20ef6c3de611b3085935cbe3219e03e"
+  },
+  {
+   "id": "SB-MN-1762",
+   "name": "Drum set with cymbals",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "music",
+    "drum",
+    "set",
+    "cymbals",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1762.svg",
+   "thumb": "thumb/SB-MN-1762.webp",
+   "bytes": 76592,
+   "sha256": "4ffffc844e06212de558390232160e7a8270c419278ad61e91aa14e0145d2f9b"
+  },
+  {
+   "id": "SB-MN-1763",
+   "name": "Treble clef with roses and notes",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "music",
+    "treble",
+    "clef",
+    "roses",
+    "notes",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1763.svg",
+   "thumb": "thumb/SB-MN-1763.webp",
+   "bytes": 60623,
+   "sha256": "104e3fd0992a0bc857d61f5a1724f649e2db8b06df7a56f3eb0daa36476d3a21"
   },
   {
    "id": "SB-MN-185",
@@ -4906,6 +11858,85 @@
    "thumb": "thumb/SB-MN-201.webp",
    "bytes": 101736,
    "sha256": "e6b6f88e212569c7557d1211b5e813a8841776d20e9fc3e3cb3ade4319f15e65"
+  },
+  {
+   "id": "SB-MN-253",
+   "name": "Whitetail buck",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "whitetail",
+    "buck",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-253.svg",
+   "thumb": "thumb/SB-MN-253.webp",
+   "bytes": 152526,
+   "sha256": "1f44d7031527c5b4608e31c99c48e22693fa660da185ca549c897624d3ba52cd"
+  },
+  {
+   "id": "SB-MN-254",
+   "name": "Doe and fawn",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "doe",
+    "fawn",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-254.svg",
+   "thumb": "thumb/SB-MN-254.webp",
+   "bytes": 203808,
+   "sha256": "0384fc7d4490247a762de91a0d084256f65c4e0dd19942619ae6514a21c42a4f"
+  },
+  {
+   "id": "SB-MN-255",
+   "name": "Bald eagle head",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "eagle",
+    "bald",
+    "bird",
+    "prey",
+    "patriotic",
+    "head",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-255.svg",
+   "thumb": "thumb/SB-MN-255.webp",
+   "bytes": 107907,
+   "sha256": "c44d5ff4dc20b5b5b0af832575cc9f80738694d4bd1a9950e9b9b2b743e0b27e"
+  },
+  {
+   "id": "SB-MN-256",
+   "name": "Eagle in flight",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "eagle",
+    "flight",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-256.svg",
+   "thumb": "thumb/SB-MN-256.webp",
+   "bytes": 178486,
+   "sha256": "4669f5126d6dd606292e33085487fd93699182f27986197f583e95870d1a908e"
+  },
+  {
+   "id": "SB-MN-257",
+   "name": "Eagle perched",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "eagle",
+    "perched",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-257.svg",
+   "thumb": "thumb/SB-MN-257.webp",
+   "bytes": 80283,
+   "sha256": "380c411d4f8bc625f1b3c36d629a1f1eabe59e45f68348332d3184429c2bc513"
   },
   {
    "id": "SB-MN-258",
@@ -5163,6 +12194,20 @@
    "sha256": "f9877223413c0dc1685243c5fe885d7b3d45888b9fc53d73dd6ae1e8cd685a27"
   },
   {
+   "id": "SB-MN-275",
+   "name": "Elk",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "elk",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-275.svg",
+   "thumb": "thumb/SB-MN-275.webp",
+   "bytes": 188745,
+   "sha256": "4709c046b852f142f23dabedf0ef0c72c5c6915601f5ee27d0d3a3659a5fa5e2"
+  },
+  {
    "id": "SB-MN-276",
    "name": "Moose",
    "category": "animals",
@@ -5248,6 +12293,35 @@
    "thumb": "thumb/SB-MN-281.webp",
    "bytes": 150479,
    "sha256": "e277bec2914fb596b306431e81daa664cc308340f646bceca5c20fca59c67ebb"
+  },
+  {
+   "id": "SB-MN-282",
+   "name": "Butterfly",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "butterfly",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-282.svg",
+   "thumb": "thumb/SB-MN-282.webp",
+   "bytes": 80157,
+   "sha256": "763006860e2f4a2fdab9731ed9d1ab6a80c730f9f78ced6b70d957f7bcb69598"
+  },
+  {
+   "id": "SB-MN-283",
+   "name": "Mallard duck",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "mallard",
+    "duck",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-283.svg",
+   "thumb": "thumb/SB-MN-283.webp",
+   "bytes": 129912,
+   "sha256": "f76a67c6ababa9e474b3b716c1e716ae1faffb79c460e0f02fb35fb80d6d382b"
   },
   {
    "id": "SB-MN-284",
@@ -5336,6 +12410,36 @@
    "sha256": "e73fcee55a49f719440262acb29ddf2103f2fc9da39f91b261d72bc155c879b8"
   },
   {
+   "id": "SB-MN-290",
+   "name": "Swan pair",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "swan",
+    "pair",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-290.svg",
+   "thumb": "thumb/SB-MN-290.webp",
+   "bytes": 119973,
+   "sha256": "389f899e3fdd74c8e71811bee9b9a1f955f7626d9f172ecc0831c500a4274621"
+  },
+  {
+   "id": "SB-MN-291",
+   "name": "Sheep and lamb",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "sheep",
+    "lamb",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-291.svg",
+   "thumb": "thumb/SB-MN-291.webp",
+   "bytes": 213697,
+   "sha256": "8ccdf171bc41c28a4471ce0fe86d7284dd51354150d20cd3e60b7f223f178e4f"
+  },
+  {
    "id": "SB-MN-292",
    "name": "Rabbit",
    "category": "animals",
@@ -5348,6 +12452,41 @@
    "thumb": "thumb/SB-MN-292.webp",
    "bytes": 139447,
    "sha256": "5b553ee8f222b18098d6dfbee3d782a5d4b8d6ee25a8f2073af1336b67ed8fb0"
+  },
+  {
+   "id": "SB-MN-303",
+   "name": "Sleeping baby on cloud",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "sleeping",
+    "baby",
+    "cloud",
+    "babies",
+    "children",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-303.svg",
+   "thumb": "thumb/SB-MN-303.webp",
+   "bytes": 85408,
+   "sha256": "fa2130ab50d8f61ab63421d5a01e875758f9508f274759942c0f1c33907b62a2"
+  },
+  {
+   "id": "SB-MN-306",
+   "name": "Baby feet",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "baby",
+    "feet",
+    "babies",
+    "children",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-306.svg",
+   "thumb": "thumb/SB-MN-306.webp",
+   "bytes": 101575,
+   "sha256": "5e08bdf77ffb5eb5dde2cc001fe695a0bf686ed4d44b914c572df3d8bdf73742"
   },
   {
    "id": "SB-MN-309",
@@ -5368,6 +12507,22 @@
    "sha256": "cde60759904bade621aa7845542eb80265ba22f6f1d89cb8393add461dbe30af"
   },
   {
+   "id": "SB-MN-312",
+   "name": "Children with balloons",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "children",
+    "balloons",
+    "babies",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-312.svg",
+   "thumb": "thumb/SB-MN-312.webp",
+   "bytes": 155923,
+   "sha256": "72f29393df86b05a4a7a908b86f5dd8ef52903be9333e28cd63575c4ebca53f9"
+  },
+  {
    "id": "SB-MN-315",
    "name": "Jesus holding a lantern",
    "category": "religious",
@@ -5382,6 +12537,22 @@
    "thumb": "thumb/SB-MN-315.webp",
    "bytes": 126016,
    "sha256": "b9caaea60988be81fc281ab29187d3fe4658ac9e29a560f88c9192af7c300429"
+  },
+  {
+   "id": "SB-MN-318",
+   "name": "Sacred Heart with flames",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "sacred",
+    "heart",
+    "flames",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-318.svg",
+   "thumb": "thumb/SB-MN-318.webp",
+   "bytes": 119185,
+   "sha256": "4eaddf9e846bed963d39bc127d28d220d1373146797d2472eb714e86e9f466e8"
   },
   {
    "id": "SB-MN-321",
@@ -5522,6 +12693,154 @@
    "sha256": "b96cf26386b4a6b13080544f53f6f9d365469778467f0e3b6b34027051a0676b"
   },
   {
+   "id": "SB-MN-350",
+   "name": "Rose bud with leaves",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "rose",
+    "bud",
+    "leaves",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-350.svg",
+   "thumb": "thumb/SB-MN-350.webp",
+   "bytes": 58845,
+   "sha256": "3a3cd0c089fa47d8219b7894b67deab977cea5430714c351b84953d7a260530d"
+  },
+  {
+   "id": "SB-MN-352",
+   "name": "Tiger lily",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "tiger",
+    "lily",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-352.svg",
+   "thumb": "thumb/SB-MN-352.webp",
+   "bytes": 125637,
+   "sha256": "655b753aed71cb1abd49464ef65cf7414af1febb53b47b866d35c8d76c34576a"
+  },
+  {
+   "id": "SB-MN-355",
+   "name": "Daffodils",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "daffodils",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-355.svg",
+   "thumb": "thumb/SB-MN-355.webp",
+   "bytes": 133470,
+   "sha256": "8e8f38b97f9e83c330439a506387bebf0a68f0b82c0c4a44ac13a1d27e614231"
+  },
+  {
+   "id": "SB-MN-357",
+   "name": "Lilac branch",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "lilac",
+    "branch",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-357.svg",
+   "thumb": "thumb/SB-MN-357.webp",
+   "bytes": 155778,
+   "sha256": "e96a59db4339248fbdf41b14ab35b2bd06bf8a95c189dc75be21d762a9e9bf69"
+  },
+  {
+   "id": "SB-MN-359",
+   "name": "Foxglove",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "foxglove",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-359.svg",
+   "thumb": "thumb/SB-MN-359.webp",
+   "bytes": 132106,
+   "sha256": "81355302254c2ae2d52471fe99381540865cccff23722a3deaf9e320e3a33895"
+  },
+  {
+   "id": "SB-MN-361",
+   "name": "Whitetail buck head with antlers",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "whitetail",
+    "buck",
+    "head",
+    "antlers",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-361.svg",
+   "thumb": "thumb/SB-MN-361.webp",
+   "bytes": 178467,
+   "sha256": "0e895a3a0c24aaf709268342a05390d8062a1741e42b145c6e2820dce7831ff0"
+  },
+  {
+   "id": "SB-MN-362",
+   "name": "Fawn lying down",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "fawn",
+    "lying",
+    "down",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-362.svg",
+   "thumb": "thumb/SB-MN-362.webp",
+   "bytes": 148624,
+   "sha256": "eb9ffea5daac538d343eec1b29a255a4c6aa9b58937b56ce53d374d001faf833"
+  },
+  {
+   "id": "SB-MN-363",
+   "name": "Bull elk head",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "bull",
+    "elk",
+    "head",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-363.svg",
+   "thumb": "thumb/SB-MN-363.webp",
+   "bytes": 165208,
+   "sha256": "81f9d9954946b26b03f498a438be6c1ff127c71d6e8ccd20c4ab0cf5d351b2a0"
+  },
+  {
+   "id": "SB-MN-364",
+   "name": "Pronghorn antelope",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "pronghorn",
+    "antelope",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-364.svg",
+   "thumb": "thumb/SB-MN-364.webp",
+   "bytes": 132031,
+   "sha256": "15d113786be1d7021fb58911aaf0059a4579ac17e0b59553bae00c3a210940ce"
+  },
+  {
    "id": "SB-MN-365",
    "name": "Buffalo head",
    "category": "animals",
@@ -5566,6 +12885,58 @@
    "thumb": "thumb/SB-MN-367.webp",
    "bytes": 135768,
    "sha256": "a101a110df3dcfca4d2ebeaa9162a586ba979c1ccd48b1e303d73103149c7ebc"
+  },
+  {
+   "id": "SB-MN-395",
+   "name": "Baby on a star",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "baby",
+    "star",
+    "babies",
+    "children",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-395.svg",
+   "thumb": "thumb/SB-MN-395.webp",
+   "bytes": 69568,
+   "sha256": "e76a5c1c817f5ba35b89d0de36103d7b5be64154c57aedaacbc59496c41b06e3"
+  },
+  {
+   "id": "SB-MN-398",
+   "name": "Bunny with balloon",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "bunny",
+    "balloon",
+    "babies",
+    "children",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-398.svg",
+   "thumb": "thumb/SB-MN-398.webp",
+   "bytes": 72457,
+   "sha256": "72f570c64327a6e371cceea8151316ccc6a0d5164f9a7d2302b90bbf182835c5"
+  },
+  {
+   "id": "SB-MN-401",
+   "name": "Child holding a flower",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "child",
+    "holding",
+    "flower",
+    "babies",
+    "children",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-401.svg",
+   "thumb": "thumb/SB-MN-401.webp",
+   "bytes": 106490,
+   "sha256": "d89ac08bcadeae205bb47cda2bedce8413ed940a7775c2d8a95ae2986a39166e"
   },
   {
    "id": "SB-MN-404",
@@ -5670,6 +13041,25 @@
    "thumb": "thumb/SB-MN-451.webp",
    "bytes": 135040,
    "sha256": "19175d43b4cad9452ca5626061c37bf8f4f809baa4f2a72ff411e9da440e36e9"
+  },
+  {
+   "id": "SB-MN-898",
+   "name": "Delicate bouquet of sweet woodland violets",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "delicate",
+    "bouquet",
+    "sweet",
+    "woodland",
+    "violets",
+    "violet",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-898.svg",
+   "thumb": "thumb/SB-MN-898.webp",
+   "bytes": 136979,
+   "sha256": "6288af2c81784175c844a24783cc7699637b1fc25370e97ef048a7af6f78920c"
   }
  ]
 }
