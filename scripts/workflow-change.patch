@@ -1,0 +1,22 @@
+diff --git a/.github/workflows/sync.yml b/.github/workflows/sync.yml
+index 3e64b4f..9c02c5c 100644
+--- a/.github/workflows/sync.yml
++++ b/.github/workflows/sync.yml
+@@ -2,7 +2,7 @@
+ name: Sync art
+ on:
+   push:
+-    paths: ['sources.csv', 'scripts/sync.py']
++    paths: ['sources.csv', 'scripts/sync.py', 'scripts/rules.py', 'scripts/measure.py', 'scripts/hold.json']
+   workflow_dispatch:
+ permissions:
+   contents: write
+@@ -13,6 +13,8 @@ jobs:
+       - uses: actions/checkout@v4
+       - uses: actions/setup-python@v5
+         with: { python-version: '3.12' }
++      - name: Packages used to measure new designs
++        run: pip install numpy opencv-python-headless cairosvg pillow svgpathtools || echo 'measuring packages missing; new designs will be listed without sizes'
+       - name: Official CC0 license text
+         run: curl -fsSL https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt -o LICENSE || true
+       - run: python scripts/sync.py
