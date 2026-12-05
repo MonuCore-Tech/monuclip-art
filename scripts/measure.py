@@ -37,10 +37,10 @@ def _raster(svg_text, only_fill=None):
     """Render to a 2048 px alpha mask (True where ink). only_fill keeps one layer."""
     import cairosvg, cv2, numpy as np
     s = svg_text
-    if only_fill:
+    if only_fill:  # drop every path of another colour (groups are kept; MonuShop flattens them anyway)
         def keep(m):
             return m.group(0) if re.search(r'fill="%s"' % re.escape(only_fill), m.group(0), re.I) else ""
-        s = re.sub(r"<g\b[^>]*>.*?</g>", keep, s, flags=re.S)
+        s = re.sub(r"<path\b[^>]*>", keep, s, flags=re.S)
     png = cairosvg.svg2png(bytestring=s.encode("utf-8"), output_width=CANVAS, output_height=CANVAS)
     a = cv2.imdecode(np.frombuffer(png, np.uint8), cv2.IMREAD_UNCHANGED)
     return a[:, :, 3] > 127
@@ -145,8 +145,7 @@ def update(rows, redo=False):
                 metrics[id_] = r
                 if n % 100 == 0:
                     print(f"{n}/{len(jobs)}", flush=True)
-    live = {r["id"] for r in rows}
-    metrics = {k: v for k, v in sorted(metrics.items()) if k in live}
+    metrics = dict(sorted(metrics.items()))  # repo-made designs are measured too, so nothing is pruned here
     json.dump(metrics, open(METRICS, "w", encoding="utf-8"), indent=0, sort_keys=True)
     return metrics
 

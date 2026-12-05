@@ -1,6 +1,6 @@
 # Held back
 
-108 of 733 designs are not in `catalog.json` because they failed a check, so MonuShop's Online art tab does not list them. Their files are still in `svg/` and `thumb/` (nothing is deleted). This file is rewritten by `scripts/sync.py`.
+108 of 783 designs are not in `catalog.json` because they failed a check, so MonuShop's Online art tab does not list them. Their files are still in `svg/` and `thumb/` (nothing is deleted). This file is rewritten by `scripts/sync.py`.
 
 Checks: closed shapes only; no piece under 0.09 in at the design's intended height; only black and frost; black line work and frost face as two separate layers; a preview that shows the design. Change a rule in `scripts/rules.py` (or add an id and reason to `scripts/hold.json`) and rerun the sync.
 

@@ -8,10 +8,11 @@ Free sandblast stencil art for monuments: line art with closed shapes, ready to 
 | Folder | What's in it |
 |---|---|
 | `svg/<subject>/` | the stencil art, one SVG per design |
+| `svg/Ornaments/` | corners (left/right mirror pairs), panel borders and frames, top-of-die flourishes; made in this repo, not synced |
 | `thumb/` | small previews |
 | `catalog.json` | the list the programs read (only designs that pass the checks below) |
 | `held.json`, `HELD.md` | designs held back from the list, and why (their files stay in `svg/` and `thumb/`) |
-| `scripts/` | `sync.py` (fills the repo and writes the list), `measure.py` (measures each design), `rules.py` (the size and check rules), `metrics.json` (what was measured), `hold.json` (designs held by hand) |
+| `scripts/` | `sync.py` (fills the repo and writes the list), `measure.py` (measures each design), `rules.py` (the size and check rules), `metrics.json` (what was measured), `hold.json` (designs held by hand), `despeckle.py` + `cleaned.json` (specks removed from repo copies) |
 | `sources.csv` | where each design comes from (the sync job fills `svg/` and `thumb/` from it) |
 
 ## Real sizes
@@ -30,7 +31,7 @@ Longest side by category: scenes 12 in; animals, religious, western 8 in; floral
 
 ## Layers
 
-Every stencil SVG is two top-level groups with one path each: the **frost face** (`fill="#E5E5E5"`, class `fil1`) underneath and the **black line work** (`fill="black"`, class `fil0`) on top. MonuShop and any other program can tell them apart by that fill. Keep it that way for new art: no other colours, strokes, effects, text or images.
+Every stencil SVG has exactly one path per colour: the **frost face** (`fill="#E5E5E5"`, class `fil1`) underneath and the **black line work** (`fill="black"` or `#000000`, class `fil0`) on top. Synced MonuClip files put each in its own group; ornaments keep both in one group. MonuShop flattens groups and tells the layers apart by fill. Keep it that way for new art: no other colours, strokes, effects, text or images.
 
 ## Cut-ready checks
 
@@ -42,7 +43,13 @@ Every stencil SVG is two top-level groups with one path each: the **frost face**
 - black line work and frost face are two separate layers;
 - the preview picture shows the design (not blank).
 
+## Cleaned copies (specks removed)
+
+Some repo copies differ from their source file in storage: `scripts/despeckle.py` removed specks (isolated black or frost pieces under 0.09 in both ways at the intended height, together with the matching hole in the other layer) and drew a new preview. Real line work is never removed. A design whose detail is made of tiny openings or dots (mesh, seeds, stipple shading) is left as it is and held back as **stipple-heavy**. `scripts/cleaned.json` records the source SHA-256, the cleaned SHA-256 and exactly which pieces went, so if the sync ever downloads a source file again it repeats the same cleaning (standard library only) and checks the result. The `sha256` in `catalog.json` is always the hash of the file in this repo. The storage files are not changed.
+
 Check line widths and specks after scaling art to fit; MonuShop does this when the art comes in.
+
+Ornament entries (`"source": "repo"`) state their own `intendedHeightIn`, `lineWidthIn` and `minHeightIn` (the size the art is cut-ready at); the sync keeps them, checks them at that stated height, and keeps any other field such as `pair` (a corner's mirror twin). A held repo-made entry is kept in `held.json` until it passes.
 
 Organisation emblems (fraternal orders, service seals, scouting) are not published here.
 

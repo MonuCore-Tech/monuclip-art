@@ -23,11 +23,11 @@ def safe(s):
 
 
 def svg_rel(row):
-    return f"svg/{safe(row['folder'])}/{row['id']}.svg"
+    return row.get("svg") or f"svg/{safe(row['folder'])}/{row['id']}.svg"
 
 
 def thumb_rel(row):
-    return f"thumb/{row['id']}.webp"
+    return row.get("thumb") or f"thumb/{row['id']}.webp"
 
 
 def intended_height_in(category, box_w, box_h):
@@ -36,11 +36,12 @@ def intended_height_in(category, box_w, box_h):
     return round(long_side * box_h / max(box_w, box_h), 2)
 
 
-def size_fields(category, m):
-    """The three catalog fields from one design's metrics, or None if it can't be measured."""
+def size_fields(category, m, h_in=None):
+    """The three catalog fields from one design's metrics, or None if it can't be measured.
+    h_in: a stated intended height (wins over the category rule)."""
     if not m or "boxH" not in m or not m.get("linePx"):
         return None
-    h_in = intended_height_in(category, m["boxW"], m["boxH"])
+    h_in = h_in or intended_height_in(category, m["boxW"], m["boxH"])
     line_in = m["linePx"] * h_in / m["boxH"]
     return {
         "intendedHeightIn": h_in,
@@ -49,7 +50,7 @@ def size_fields(category, m):
     }
 
 
-def failures(category, m):
+def failures(category, m, h_in=None):
     """Why a design must be held back (list of short reasons; empty = cut-ready)."""
     if not m:
         return []
@@ -60,9 +61,9 @@ def failures(category, m):
         why.append(f"open shapes ({m.get('blackOpen', 0) + m.get('frostOpen', 0)})")
     if m.get("otherFills") or m.get("extras"):
         why.append("colours or effects other than black and frost: " + ", ".join(list(m.get("otherFills", [])) + list(m.get("extras", []))))
-    if m.get("groups") != 2 or m.get("frostPaths") != 1 or m.get("blackPaths") != 1:
+    if m.get("frostPaths") != 1 or m.get("blackPaths") != 1:  # one path per colour; grouping does not matter
         why.append("black line work and frost face are not two separate layers")
-    h_in = intended_height_in(category, m["boxW"], m["boxH"])
+    h_in = h_in or intended_height_in(category, m["boxW"], m["boxH"])  # a stated height wins
     px_per_in = m["boxH"] / h_in
     speck_px = BLAST_MIN_IN * px_per_in
     for layer in ("black", "frost"):

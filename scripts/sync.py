@@ -110,6 +110,27 @@ def main():
             if n % 50 == 0:
                 print(f"{n}/{len(rows)} checked, {len(problems)} problem(s)", flush=True)
 
+    # ---- designs made in this repo ("source": "repo", e.g. svg/Ornaments/): not in sources.csv,
+    # kept from the old catalog.json or, if they are held back, from held.json
+    old_cat = load_json("catalog.json", {})
+    old_items = {i["id"]: i for i in old_cat.get("items", [])}
+    repo = {i["id"]: i for i in old_cat.get("items", []) if i.get("source") == "repo"}
+    for h in load_json("held.json", {}).get("items", []):
+        if h.get("item", {}).get("source") == "repo":
+            repo.setdefault(h["id"], h["item"])
+            old_items.setdefault(h["id"], h["item"])
+    have = {d["id"] for d in designs}
+    for i, it in repo.items():
+        p = os.path.join(ROOT, it["svg"])
+        if i in have or not os.path.exists(p):
+            continue
+        d = {**it, "sha256": hashlib.sha256(open(p, "rb").read()).hexdigest(), "bytes": os.path.getsize(p)}
+        designs.append(d)
+        # a row-like record so measuring and checking treat it like any other design
+        rows.append({"id": i, "name": it["name"], "category": it.get("category", ""), "folder": it.get("folder", ""),
+                     "svg": it["svg"], "thumb": it.get("thumb") or "", "sha256": d["sha256"],
+                     **{k: it.get(k, "") for k in SIZE_FIELDS}})
+
     # ---- size and cut-ready check
     by_id = {r["id"]: r for r in rows}
     metrics = load_json("scripts/metrics.json", {})
@@ -121,8 +142,6 @@ def main():
             metrics = measure.update(rows)
         except ImportError as e:
             print(f"WARNING: cannot measure {len(need)} new design(s) ({e}); they get no size fields and no cut-ready check")
-    old_cat = load_json("catalog.json", {})
-    old_items = {i["id"]: i for i in old_cat.get("items", [])}
     manual = load_json("scripts/hold.json", {})
     items, held, unsized = [], [], []
     for d in designs:
@@ -130,7 +149,7 @@ def main():
         if m and m.get("sha256") != d["sha256"]:
             m = None
         fields = {}
-        measured = rules.size_fields(d["category"], m) if m else None
+        measured = rules.size_fields(d["category"], m, number(r.get("intendedHeightIn"))) if m else None
         old = old_items.get(d["id"], {})
         for k in SIZE_FIELDS:
             v = number(r.get(k))                                   # 1. a value written in sources.csv
@@ -142,13 +161,19 @@ def main():
                 fields[k] = v
         if len(fields) < len(SIZE_FIELDS):
             unsized.append(d["id"])
-        reasons = list(rules.failures(d["category"], m))
+        for k, v in old.items():  # keep any other field already in the catalog (pair, source, ...)
+            if k not in d and k not in SIZE_FIELDS:
+                d[k] = v
+        reasons = list(rules.failures(d["category"], m, fields.get("intendedHeightIn")))
         if cleaned.get(d["id"], {}).get("status") == "stipple-heavy":
             reasons.insert(0, "stipple-heavy: the shading is made of specks; cleaning would strip it (" + cleaned[d["id"]].get("why", "") + ")")
         if d["id"] in manual:
             reasons.insert(0, manual[d["id"]])
         if reasons:
-            held.append({"id": d["id"], "name": d["name"], "category": d["category"], "reasons": reasons})
+            h = {"id": d["id"], "name": d["name"], "category": d["category"], "reasons": reasons}
+            if d.get("source") == "repo":
+                h["item"] = {**d, **fields}  # the only copy of a repo-made entry while it is held
+            held.append(h)
         else:
             items.append({**d, **fields})
 
