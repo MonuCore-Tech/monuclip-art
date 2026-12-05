@@ -10,6 +10,8 @@ Free sandblast stencil art for monuments: line art with closed shapes, ready to 
 | `svg/<subject>/` | the stencil art, one SVG per design |
 | `thumb/` | small previews |
 | `catalog.json` | the list the programs read |
+| `granites/<Stone Name>/` | seamless 12 in granite fills for proofs: `polish.jpg`, `frost.jpg`, `rough.jpg` (2048 px) and `granite.json` |
+| `granites/index.json` | the list of granite fills (files, sizes, SHA-256) |
 | `sources.csv` | where each design comes from (the sync job fills `svg/` and `thumb/` from it) |
 
 Check line widths and specks after scaling art to fit; MonuShop does this when the art comes in.

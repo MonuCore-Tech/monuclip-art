@@ -1,0 +1,945 @@
+{
+ "name": "MonuClip granite fills",
+ "license": "CC0-1.0",
+ "updated": "2026-12-05",
+ "count": 39,
+ "base": "https://cdn.jsdelivr.net/gh/MonuCore-Tech/monuclip-art@main/",
+ "items": [
+  {
+   "id": "Africa Impala",
+   "name": "Africa Impala",
+   "folder": "granites/Africa Impala",
+   "tileInches": 12,
+   "json": "granites/Africa Impala/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Africa Impala/polish.jpg",
+     "bytes": 1349113,
+     "sha256": "e39e9d1e00aa19d7e38867250804b95f327cc2030686b0f528e59ce1aebfc609"
+    },
+    "frost": {
+     "file": "granites/Africa Impala/frost.jpg",
+     "bytes": 619291,
+     "sha256": "cb97148a2ec2d25358c57151098cbe1830f4b2fcc07cf4c0740cf956e5700012"
+    },
+    "rough": {
+     "file": "granites/Africa Impala/rough.jpg",
+     "bytes": 1991659,
+     "sha256": "f9e0803d870617ce0431a2f307412d55646ba463b13fdc9878350506a719a661"
+    }
+   }
+  },
+  {
+   "id": "American Black",
+   "name": "American Black",
+   "folder": "granites/American Black",
+   "tileInches": 12,
+   "json": "granites/American Black/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/American Black/polish.jpg",
+     "bytes": 1262234,
+     "sha256": "9e763dd36012d7136cb52335bb18b1c5948409478586e5eb6e9ff14bfa9bac0b"
+    },
+    "frost": {
+     "file": "granites/American Black/frost.jpg",
+     "bytes": 578118,
+     "sha256": "7d601f11da7760ab4ed042a3a2c752043ce210ab3a594dd650941db79139ba12"
+    },
+    "rough": {
+     "file": "granites/American Black/rough.jpg",
+     "bytes": 1799811,
+     "sha256": "90bcb9c673fd7d183a6ed868ee306008ad572c475de7adeb056a49489442e940"
+    }
+   }
+  },
+  {
+   "id": "Bahama blue",
+   "name": "Bahama blue",
+   "folder": "granites/Bahama blue",
+   "tileInches": 12,
+   "json": "granites/Bahama blue/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Bahama blue/polish.jpg",
+     "bytes": 1788332,
+     "sha256": "532e92f7ec46eb994a790da5fa54939a0c66fcafc144d12fbe0a01e8735f0668"
+    },
+    "frost": {
+     "file": "granites/Bahama blue/frost.jpg",
+     "bytes": 654682,
+     "sha256": "9a466b926f839a5d5410c4eaf2baa3983a7ddd25cfdd7534aa7be05dfb989018"
+    },
+    "rough": {
+     "file": "granites/Bahama blue/rough.jpg",
+     "bytes": 1912723,
+     "sha256": "4ce3eda6454e5d0b4226389ff806d2b73f06aee7a886a679dc6ba5cdfa83e0d3"
+    }
+   }
+  },
+  {
+   "id": "Barre Grey",
+   "name": "Barre Grey",
+   "folder": "granites/Barre Grey",
+   "tileInches": 12,
+   "json": "granites/Barre Grey/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Barre Grey/polish.jpg",
+     "bytes": 1733798,
+     "sha256": "ff9216c730fbb28c6eae2f7fb46eeb08803a2b3ab8b7e91c87e20ebc1bbdb6d1"
+    },
+    "frost": {
+     "file": "granites/Barre Grey/frost.jpg",
+     "bytes": 676479,
+     "sha256": "37caa6e01caca3ce453258783ef38f0ba6c91e7f9bd3e932ce14371505f3c63b"
+    },
+    "rough": {
+     "file": "granites/Barre Grey/rough.jpg",
+     "bytes": 2143616,
+     "sha256": "867ed3886c391b35175d82fb4914a334edc72324f0de5eb7cb915ace24613d41"
+    }
+   }
+  },
+  {
+   "id": "Bianco carrara",
+   "name": "Bianco carrara",
+   "folder": "granites/Bianco carrara",
+   "tileInches": 12,
+   "json": "granites/Bianco carrara/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Bianco carrara/polish.jpg",
+     "bytes": 605463,
+     "sha256": "a14790ca5bbbc79e795e516c88a29c14e26a2ba201b64164d02b7ff77dba4652"
+    },
+    "frost": {
+     "file": "granites/Bianco carrara/frost.jpg",
+     "bytes": 526225,
+     "sha256": "45acaf4bf989fffbd7c0af2f2822e02838cc813db9592d2c318798f897a38178"
+    },
+    "rough": {
+     "file": "granites/Bianco carrara/rough.jpg",
+     "bytes": 647857,
+     "sha256": "db7d00fb06e08807e27cf6577460fcf84c6bb56bc3daa1da29ef9e1adfc41db0"
+    }
+   }
+  },
+  {
+   "id": "Black Galaxy",
+   "name": "Black Galaxy",
+   "folder": "granites/Black Galaxy",
+   "tileInches": 12,
+   "json": "granites/Black Galaxy/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Black Galaxy/polish.jpg",
+     "bytes": 1039195,
+     "sha256": "1ccaafc15238aa5a66f22493115020db1320c90e7ae29c53b5815520170451d9"
+    },
+    "frost": {
+     "file": "granites/Black Galaxy/frost.jpg",
+     "bytes": 577587,
+     "sha256": "f9bb5c483983557f3422860e9b434b695763990eea746efcc5f1702004bec616"
+    },
+    "rough": {
+     "file": "granites/Black Galaxy/rough.jpg",
+     "bytes": 1762650,
+     "sha256": "e09256982077478ff524df47086a9211c0809d0f9ec2c79a266883ce9ce01e54"
+    }
+   }
+  },
+  {
+   "id": "Blue Pearl",
+   "name": "Blue Pearl",
+   "folder": "granites/Blue Pearl",
+   "tileInches": 12,
+   "json": "granites/Blue Pearl/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Blue Pearl/polish.jpg",
+     "bytes": 1534566,
+     "sha256": "98d8bd6539ed6f0387ec2ad65870836881e05d06f5a21253e5b4acff2d209d4c"
+    },
+    "frost": {
+     "file": "granites/Blue Pearl/frost.jpg",
+     "bytes": 634100,
+     "sha256": "30ab567bb546089eb7ea76ff7e2bf9b8ed9cf39351c29f300f138b3d9f7e87d6"
+    },
+    "rough": {
+     "file": "granites/Blue Pearl/rough.jpg",
+     "bytes": 1922468,
+     "sha256": "954381189b30eab74b852ad02cc6c145fb3dd7fc6ea1d4eee86798f506668a0b"
+    }
+   }
+  },
+  {
+   "id": "Butter fly Blue",
+   "name": "Butter fly Blue",
+   "folder": "granites/Butter fly Blue",
+   "tileInches": 12,
+   "json": "granites/Butter fly Blue/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Butter fly Blue/polish.jpg",
+     "bytes": 1304754,
+     "sha256": "9cc0c30dc789bb3a03d97d8230afd0f9204dc8a99a2005e48df89405e7e8382b"
+    },
+    "frost": {
+     "file": "granites/Butter fly Blue/frost.jpg",
+     "bytes": 601430,
+     "sha256": "4ea59a488544dcb711a7920481851cb80b50f70c3759511d8a29e204ace06a42"
+    },
+    "rough": {
+     "file": "granites/Butter fly Blue/rough.jpg",
+     "bytes": 1889122,
+     "sha256": "3f104379de2efcd37a7a85229a443e679ad474a690080a1fe15356aedfd61336"
+    }
+   }
+  },
+  {
+   "id": "Cats eye",
+   "name": "Cats eye",
+   "folder": "granites/Cats eye",
+   "tileInches": 12,
+   "json": "granites/Cats eye/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Cats eye/polish.jpg",
+     "bytes": 1725347,
+     "sha256": "d4f75424bbbc035e81997db719d6f4846a11129daa4b07a209605f18997c6478"
+    },
+    "frost": {
+     "file": "granites/Cats eye/frost.jpg",
+     "bytes": 645862,
+     "sha256": "de5453913f03cb6e178026389fb851cc6da9f2445459171e482b7cbd5782155c"
+    },
+    "rough": {
+     "file": "granites/Cats eye/rough.jpg",
+     "bytes": 2072610,
+     "sha256": "5318f7450a11892a230e74b92b6bb833dd30123d567a5120fb4015b2e182a882"
+    }
+   }
+  },
+  {
+   "id": "China Bohus",
+   "name": "China Bohus",
+   "folder": "granites/China Bohus",
+   "tileInches": 12,
+   "json": "granites/China Bohus/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/China Bohus/polish.jpg",
+     "bytes": 1498922,
+     "sha256": "31147b94a4fc0b78069aa5291966e0b7ad2e99d8ce34be32d88b2e7d2e11867f"
+    },
+    "frost": {
+     "file": "granites/China Bohus/frost.jpg",
+     "bytes": 603154,
+     "sha256": "649930101626c6dd55068175331b58e68f6d1c824c3df9ad11a1104381a4a927"
+    },
+    "rough": {
+     "file": "granites/China Bohus/rough.jpg",
+     "bytes": 1993816,
+     "sha256": "57a677f6e0a40771f68f942aaf60d0075719bb0435773a31dd584842b6e4b277"
+    }
+   }
+  },
+  {
+   "id": "China Impala",
+   "name": "China Impala",
+   "folder": "granites/China Impala",
+   "tileInches": 12,
+   "json": "granites/China Impala/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/China Impala/polish.jpg",
+     "bytes": 1686840,
+     "sha256": "10fce4a3910e5d784edd0dfa65419654f577bbdd901ede2da182257f5f79466a"
+    },
+    "frost": {
+     "file": "granites/China Impala/frost.jpg",
+     "bytes": 654782,
+     "sha256": "543e6a075a69d64fb65e8694a2b73889cdaaae1ee1b2f58172ee7effa222a444"
+    },
+    "rough": {
+     "file": "granites/China Impala/rough.jpg",
+     "bytes": 2130131,
+     "sha256": "244fda13fa7268a38a07f539d82272a639e2f6c8c12ca25792dcc494330ed6e9"
+    }
+   }
+  },
+  {
+   "id": "Crystal white",
+   "name": "Crystal white",
+   "folder": "granites/Crystal white",
+   "tileInches": 12,
+   "json": "granites/Crystal white/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Crystal white/polish.jpg",
+     "bytes": 793684,
+     "sha256": "a70610a21d99f9dccc4af62b252e915a92db9770312b37277f003bd9202b045b"
+    },
+    "frost": {
+     "file": "granites/Crystal white/frost.jpg",
+     "bytes": 545658,
+     "sha256": "907e9a4c5d33e144fa4acbb7862e437e769c2ad5f3cd2239660f06b09bdb4e7e"
+    },
+    "rough": {
+     "file": "granites/Crystal white/rough.jpg",
+     "bytes": 1078611,
+     "sha256": "cc57b77ceac2aa81bce972ef6154938c9f7b99cfeb8a211f08b41b95bf31b1ff"
+    }
+   }
+  },
+  {
+   "id": "Dakota Mahogany",
+   "name": "Dakota Mahogany",
+   "folder": "granites/Dakota Mahogany",
+   "tileInches": 12,
+   "json": "granites/Dakota Mahogany/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Dakota Mahogany/polish.jpg",
+     "bytes": 1390909,
+     "sha256": "6eeb44726696cf04b6b9708bea9fcb86d963ab1f2691620c985517a074a80c54"
+    },
+    "frost": {
+     "file": "granites/Dakota Mahogany/frost.jpg",
+     "bytes": 591728,
+     "sha256": "07ad7236c895bfe2e1cbbfb52be9e02f3045865f7105933930233a567f55a4e7"
+    },
+    "rough": {
+     "file": "granites/Dakota Mahogany/rough.jpg",
+     "bytes": 2066366,
+     "sha256": "13e7deb2cc3ba0cf5c658d101095e12910d569435e26640b13c82ee76b676d08"
+    }
+   }
+  },
+  {
+   "id": "Emerald Green",
+   "name": "Emerald Green",
+   "folder": "granites/Emerald Green",
+   "tileInches": 12,
+   "json": "granites/Emerald Green/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Emerald Green/polish.jpg",
+     "bytes": 1317184,
+     "sha256": "33006609d2a7be1ed7ad90907800929a5a90cc9778d2dd108b4e555a5d935057"
+    },
+    "frost": {
+     "file": "granites/Emerald Green/frost.jpg",
+     "bytes": 603833,
+     "sha256": "a1d831414b6964bc116c7f2e50feaf7c359870ea9f7fa02a1ddf18636a37fc3d"
+    },
+    "rough": {
+     "file": "granites/Emerald Green/rough.jpg",
+     "bytes": 2028249,
+     "sha256": "290ce3527b035be04f9d5fc62092ce04cb008bf8805b964c5220ee1ff875d54b"
+    }
+   }
+  },
+  {
+   "id": "Georgia Grey",
+   "name": "Georgia Grey",
+   "folder": "granites/Georgia Grey",
+   "tileInches": 12,
+   "json": "granites/Georgia Grey/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Georgia Grey/polish.jpg",
+     "bytes": 1965241,
+     "sha256": "41e9c93fbb01bb9a1b47b994f168da8bc0afc4d385100db317ad26baf8320b7a"
+    },
+    "frost": {
+     "file": "granites/Georgia Grey/frost.jpg",
+     "bytes": 710094,
+     "sha256": "91567f9dda4a4c568678545b98aaf8bb0771b5cf85e5205a5ed8d03b7dfaa7b3"
+    },
+    "rough": {
+     "file": "granites/Georgia Grey/rough.jpg",
+     "bytes": 1787761,
+     "sha256": "f30834c8b7bef0911a2a76590afd56eba8bb15dabf1d8783362d88d4ba322b21"
+    }
+   }
+  },
+  {
+   "id": "HASAN GREEN",
+   "name": "HASAN GREEN",
+   "folder": "granites/HASAN GREEN",
+   "tileInches": 12,
+   "json": "granites/HASAN GREEN/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/HASAN GREEN/polish.jpg",
+     "bytes": 1528817,
+     "sha256": "bb75bba9d6343af3c84c0f738ec69377a3be7ea670a664d4802e40f961e1fbd5"
+    },
+    "frost": {
+     "file": "granites/HASAN GREEN/frost.jpg",
+     "bytes": 626632,
+     "sha256": "f25b69f880fa3f2752f2ad71a4a77d00c0711c70641cce6c63c598436cc39795"
+    },
+    "rough": {
+     "file": "granites/HASAN GREEN/rough.jpg",
+     "bytes": 2159036,
+     "sha256": "bd49f48ee98f1fa54c1646df3f5e6e99844732dff6c5194651b4c0f8a8f54193"
+    }
+   }
+  },
+  {
+   "id": "India Africa dark",
+   "name": "India Africa dark",
+   "folder": "granites/India Africa dark",
+   "tileInches": 12,
+   "json": "granites/India Africa dark/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/India Africa dark/polish.jpg",
+     "bytes": 1888929,
+     "sha256": "d488f5acf283b726dec442914e569a105d4531daeddf09b2f416286815167013"
+    },
+    "frost": {
+     "file": "granites/India Africa dark/frost.jpg",
+     "bytes": 661984,
+     "sha256": "f911937e3310c2541a957ea3a07733220f6db3610cb1933736ca2dbfac858b05"
+    },
+    "rough": {
+     "file": "granites/India Africa dark/rough.jpg",
+     "bytes": 2350293,
+     "sha256": "d1272c650f55db699b8c25975f4402983ac3c3792d22e2cb886a22572a7a8494"
+    }
+   }
+  },
+  {
+   "id": "India Aurora(Old)",
+   "name": "India Aurora(Old)",
+   "folder": "granites/India Aurora(Old)",
+   "tileInches": 12,
+   "json": "granites/India Aurora(Old)/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/India Aurora(Old)/polish.jpg",
+     "bytes": 1307456,
+     "sha256": "04302d590c50114b90f22f5add36d9ecc41723734342e4ccb1018b8c42e7d755"
+    },
+    "frost": {
+     "file": "granites/India Aurora(Old)/frost.jpg",
+     "bytes": 578720,
+     "sha256": "c6f95991f73768052148bb1c551f9a66b6e6dd98ed3293ba53886301e6ce485d"
+    },
+    "rough": {
+     "file": "granites/India Aurora(Old)/rough.jpg",
+     "bytes": 1764288,
+     "sha256": "4eaf75dbc79dd819c01dd4fe2ac81d17c1a6cddb0410af347292c67f85f5bf3a"
+    }
+   }
+  },
+  {
+   "id": "India Mahogany",
+   "name": "India Mahogany",
+   "folder": "granites/India Mahogany",
+   "tileInches": 12,
+   "json": "granites/India Mahogany/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/India Mahogany/polish.jpg",
+     "bytes": 1638247,
+     "sha256": "bfc7c5263818ddea106f535ab52fa1b82dee152531c1c97f4532dbe3bab17652"
+    },
+    "frost": {
+     "file": "granites/India Mahogany/frost.jpg",
+     "bytes": 617809,
+     "sha256": "b900add0697a18cb002b9fce810dff94fb4c1c89900be2bb7fe515923cba9701"
+    },
+    "rough": {
+     "file": "granites/India Mahogany/rough.jpg",
+     "bytes": 2057636,
+     "sha256": "73cdc3ce63f7e9dae66ae28f70581afabdc51f3b8c4d88dbfac884b732bd26c7"
+    }
+   }
+  },
+  {
+   "id": "India Woodland",
+   "name": "India Woodland",
+   "folder": "granites/India Woodland",
+   "tileInches": 12,
+   "json": "granites/India Woodland/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/India Woodland/polish.jpg",
+     "bytes": 1513061,
+     "sha256": "a79ab24f412879aabdd06aeb66c2e76912366cbc260a367d2b04c25950d4bd29"
+    },
+    "frost": {
+     "file": "granites/India Woodland/frost.jpg",
+     "bytes": 566086,
+     "sha256": "b25fb5656fccd8bce3bf27d926289364285879fa969411bb67dd54d81da98a26"
+    },
+    "rough": {
+     "file": "granites/India Woodland/rough.jpg",
+     "bytes": 1688613,
+     "sha256": "a79c4140a37ff820970f69fe31539528c70b92470ecaf65df0c5325c7d207537"
+    }
+   }
+  },
+  {
+   "id": "Indian Aurora",
+   "name": "Indian Aurora",
+   "folder": "granites/Indian Aurora",
+   "tileInches": 12,
+   "json": "granites/Indian Aurora/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Indian Aurora/polish.jpg",
+     "bytes": 1764907,
+     "sha256": "e956b3f23cde42732e92cf4f8ebb3cc175b488db4620d9b8a28d7b0104036406"
+    },
+    "frost": {
+     "file": "granites/Indian Aurora/frost.jpg",
+     "bytes": 672198,
+     "sha256": "8da7ddb1b4fa92a8feda947d024fc7d355a9b5a0709c8d02cfa6c708efdc0896"
+    },
+    "rough": {
+     "file": "granites/Indian Aurora/rough.jpg",
+     "bytes": 2146099,
+     "sha256": "8a7d0e1c70ecf45939e8ddc3105ac64c53fd6b2d109a170ab60f607c8f5edbea"
+    }
+   }
+  },
+  {
+   "id": "Indian Black",
+   "name": "Indian Black",
+   "folder": "granites/Indian Black",
+   "tileInches": 12,
+   "json": "granites/Indian Black/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Indian Black/polish.jpg",
+     "bytes": 66163,
+     "sha256": "367a8637ddd9e4815afdbceee586418d9cbef697fcf52f07704c8ed05ac7e11f"
+    },
+    "frost": {
+     "file": "granites/Indian Black/frost.jpg",
+     "bytes": 66163,
+     "sha256": "64e3dfc6cca7fee67736c29fa5f4ff268a9b0ec028afe195a7a9908b76da4884"
+    },
+    "rough": {
+     "file": "granites/Indian Black/rough.jpg",
+     "bytes": 66163,
+     "sha256": "215d3ea7b07c796029c84ea16c2392429fca95aa8a457a218420c8d3bd3a3879"
+    }
+   }
+  },
+  {
+   "id": "Indian red(PG red)",
+   "name": "Indian red(PG red)",
+   "folder": "granites/Indian red(PG red)",
+   "tileInches": 12,
+   "json": "granites/Indian red(PG red)/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Indian red(PG red)/polish.jpg",
+     "bytes": 1516032,
+     "sha256": "2744981e5b5408de5b1d4add23943d82665a4ba9d5cc4863f5aad6bcdc6eee59"
+    },
+    "frost": {
+     "file": "granites/Indian red(PG red)/frost.jpg",
+     "bytes": 651781,
+     "sha256": "d8f248939ade6a870a6c7db41431a28350bdf8d3debb097e4e40edcfda2966aa"
+    },
+    "rough": {
+     "file": "granites/Indian red(PG red)/rough.jpg",
+     "bytes": 2198872,
+     "sha256": "5146b147381a41aa20f192f339b562b823b81e9fed3ccba2a55772926c9958d9"
+    }
+   }
+  },
+  {
+   "id": "Light Grey",
+   "name": "Light Grey",
+   "folder": "granites/Light Grey",
+   "tileInches": 12,
+   "json": "granites/Light Grey/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Light Grey/polish.jpg",
+     "bytes": 1992083,
+     "sha256": "32baaffb29c7be063954fb42e824e88dba76074083f1ce31083fff7675f3ce61"
+    },
+    "frost": {
+     "file": "granites/Light Grey/frost.jpg",
+     "bytes": 725520,
+     "sha256": "4f17a8ceb38329d1833024fbbe9f09efb6afae377b6e5ca8c9c3da5ab333f5ba"
+    },
+    "rough": {
+     "file": "granites/Light Grey/rough.jpg",
+     "bytes": 1850211,
+     "sha256": "36b09cdf9bbe781396052858dc04a71420eab68e246d9ca6c4069430ac517ec2"
+    }
+   }
+  },
+  {
+   "id": "Maple red",
+   "name": "Maple red",
+   "folder": "granites/Maple red",
+   "tileInches": 12,
+   "json": "granites/Maple red/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Maple red/polish.jpg",
+     "bytes": 1738787,
+     "sha256": "7a027a5ab2cb06358ee7b40ff640d5f5eaaa65a36f0ca55d018df655fe699779"
+    },
+    "frost": {
+     "file": "granites/Maple red/frost.jpg",
+     "bytes": 680865,
+     "sha256": "b279f520ffb33895c042642456f666d9bf61b60468130912ddd6f0d955a330aa"
+    },
+    "rough": {
+     "file": "granites/Maple red/rough.jpg",
+     "bytes": 1911148,
+     "sha256": "f53ff5e951985ec98508960cbc727a5e2d9d91d0f011cb775489c590ba46dc99"
+    }
+   }
+  },
+  {
+   "id": "Mocha",
+   "name": "Mocha",
+   "folder": "granites/Mocha",
+   "tileInches": 12,
+   "json": "granites/Mocha/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Mocha/polish.jpg",
+     "bytes": 1814797,
+     "sha256": "7e6828f366bbcd6328fdae4124f5f30efc51ef2884ae2b0a9ecd28d71cd1ceb2"
+    },
+    "frost": {
+     "file": "granites/Mocha/frost.jpg",
+     "bytes": 661093,
+     "sha256": "191c8b13dae3e16bdc9c2a365b3decbb189884de70c55e1842b811b08507ecb3"
+    },
+    "rough": {
+     "file": "granites/Mocha/rough.jpg",
+     "bytes": 1860646,
+     "sha256": "bf3c8008a91f4ab43d1a2e1ee07ea525bf2d7f773c5d271f27b1f9456866e85e"
+    }
+   }
+  },
+  {
+   "id": "Multicolor Red",
+   "name": "Multicolor Red",
+   "folder": "granites/Multicolor Red",
+   "tileInches": 12,
+   "json": "granites/Multicolor Red/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Multicolor Red/polish.jpg",
+     "bytes": 1741654,
+     "sha256": "741a228dc78e5fa2ae5d8965355a34fdf67c5c81f21e7f0a839ec95fa03042de"
+    },
+    "frost": {
+     "file": "granites/Multicolor Red/frost.jpg",
+     "bytes": 669370,
+     "sha256": "692853a9d5bfd5e64d637d535404548458563f51377fde703ed61d14844c0d9d"
+    },
+    "rough": {
+     "file": "granites/Multicolor Red/rough.jpg",
+     "bytes": 1981497,
+     "sha256": "4544eb154dfb7474dd3d7aaf9162a663f6c42a0f7a792b8baa472b8233d4b3af"
+    }
+   }
+  },
+  {
+   "id": "New614",
+   "name": "New614",
+   "folder": "granites/New614",
+   "tileInches": 12,
+   "json": "granites/New614/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/New614/polish.jpg",
+     "bytes": 1593522,
+     "sha256": "13c1802c220ea3d0282b65aa7b13db2d3df7dfc38702fa50e85bb8d6947b2f0b"
+    },
+    "frost": {
+     "file": "granites/New614/frost.jpg",
+     "bytes": 693665,
+     "sha256": "50c2b07ef44e8db9eb9f25407017f9b999ec490c11d7faa4ba37f1cddbaa268a"
+    },
+    "rough": {
+     "file": "granites/New614/rough.jpg",
+     "bytes": 1886397,
+     "sha256": "3c4f2ac57caefaf26c2f619033cb9f51784426bce8c74087de1b07a10127d891"
+    }
+   }
+  },
+  {
+   "id": "Ocean beige",
+   "name": "Ocean beige",
+   "folder": "granites/Ocean beige",
+   "tileInches": 12,
+   "json": "granites/Ocean beige/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Ocean beige/polish.jpg",
+     "bytes": 771932,
+     "sha256": "f945939057bfd2414ca75018600546b5529a3a4b9c92461f93c6bd735711edef"
+    },
+    "frost": {
+     "file": "granites/Ocean beige/frost.jpg",
+     "bytes": 526107,
+     "sha256": "818d93f33d33783c5f995671c5141da3eeee3fe0dbfc81f6c3b8b2d472a39128"
+    },
+    "rough": {
+     "file": "granites/Ocean beige/rough.jpg",
+     "bytes": 810742,
+     "sha256": "e4d67450f5b0a891ea0a916fab6d456b14ba82f3833278b65b7d540a3ff6d4e0"
+    }
+   }
+  },
+  {
+   "id": "Olive green",
+   "name": "Olive green",
+   "folder": "granites/Olive green",
+   "tileInches": 12,
+   "json": "granites/Olive green/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Olive green/polish.jpg",
+     "bytes": 1522090,
+     "sha256": "64c95ef87c80de918e80edb4bd5b6c3877274b1e6571f95eab3ea65b7e6599fb"
+    },
+    "frost": {
+     "file": "granites/Olive green/frost.jpg",
+     "bytes": 601115,
+     "sha256": "93220147b8943bc73e8ed3da9170ef32b104e803f9acbcde662d50d44e5da0cb"
+    },
+    "rough": {
+     "file": "granites/Olive green/rough.jpg",
+     "bytes": 2057923,
+     "sha256": "4f30430a1f137db79644898e4412714dde2624a106e5b5717a3be0aab6a18588"
+    }
+   }
+  },
+  {
+   "id": "Orlando",
+   "name": "Orlando",
+   "folder": "granites/Orlando",
+   "tileInches": 12,
+   "json": "granites/Orlando/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Orlando/polish.jpg",
+     "bytes": 1232219,
+     "sha256": "0d963d2799eb39bdc809a5457d993f7064a44beecf611a8a911e17268fe2f40c"
+    },
+    "frost": {
+     "file": "granites/Orlando/frost.jpg",
+     "bytes": 595297,
+     "sha256": "d6e65e2c193e654f6e99f69cf9244d70e685eb4d0fe3a3921ecec49d196512cd"
+    },
+    "rough": {
+     "file": "granites/Orlando/rough.jpg",
+     "bytes": 1352740,
+     "sha256": "11ab6a639898346eeb8c24ad3f6e17b313c357270cf2dcf9e46c7b50b15703e0"
+    }
+   }
+  },
+  {
+   "id": "Paradiso",
+   "name": "Paradiso",
+   "folder": "granites/Paradiso",
+   "tileInches": 12,
+   "json": "granites/Paradiso/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Paradiso/polish.jpg",
+     "bytes": 1421873,
+     "sha256": "bd7dfa2935ba063c36bd2ec58f252d9e6bd35ada67c9d1657834c1a6ee5cc8db"
+    },
+    "frost": {
+     "file": "granites/Paradiso/frost.jpg",
+     "bytes": 597591,
+     "sha256": "9f1494fb1ed50b416a7e4aaefa1b5a10979019db3321aad5e90ce0a9b6c16f43"
+    },
+    "rough": {
+     "file": "granites/Paradiso/rough.jpg",
+     "bytes": 2045824,
+     "sha256": "3ebf5b276f247b66f1b8ca8571e0fb566fa7ee4a3619f3d3313b47351d401df2"
+    }
+   }
+  },
+  {
+   "id": "Sea Shell Pink",
+   "name": "Sea Shell Pink",
+   "folder": "granites/Sea Shell Pink",
+   "tileInches": 12,
+   "json": "granites/Sea Shell Pink/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Sea Shell Pink/polish.jpg",
+     "bytes": 1744213,
+     "sha256": "c0799992ac90cd86a5afb551e05d5f3af56d596b3f981859e7906245c99ecf3c"
+    },
+    "frost": {
+     "file": "granites/Sea Shell Pink/frost.jpg",
+     "bytes": 665470,
+     "sha256": "dc4945d2fa6ad0e29083279b6c19a47372f23ae0a4b1ea92d6b7462c24a1467d"
+    },
+    "rough": {
+     "file": "granites/Sea Shell Pink/rough.jpg",
+     "bytes": 1934618,
+     "sha256": "f6545546c1bf2d963cfb29cc54fe1b57daa1e033f25447f475ba2e2152b92fb9"
+    }
+   }
+  },
+  {
+   "id": "Slate Grey",
+   "name": "Slate Grey",
+   "folder": "granites/Slate Grey",
+   "tileInches": 12,
+   "json": "granites/Slate Grey/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Slate Grey/polish.jpg",
+     "bytes": 2275835,
+     "sha256": "e6f1467578fec71677a62be533ea74513d5888e43b957a5988d7d79d0e6bf53b"
+    },
+    "frost": {
+     "file": "granites/Slate Grey/frost.jpg",
+     "bytes": 727226,
+     "sha256": "c9847add1cf912cda2d66c9b272f5d862cb1a72096734e1537d3321314ea1061"
+    },
+    "rough": {
+     "file": "granites/Slate Grey/rough.jpg",
+     "bytes": 2278595,
+     "sha256": "c97c036c7e0eb8c09b7ba87475b62d4cb967ab66c841204a5adc23063d10336d"
+    }
+   }
+  },
+  {
+   "id": "Steel Grey",
+   "name": "Steel Grey",
+   "folder": "granites/Steel Grey",
+   "tileInches": 12,
+   "json": "granites/Steel Grey/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Steel Grey/polish.jpg",
+     "bytes": 1401299,
+     "sha256": "7b5c782dc81072cc85f4ff6555135540c21f06c61c0d9ced1489be920cf705a8"
+    },
+    "frost": {
+     "file": "granites/Steel Grey/frost.jpg",
+     "bytes": 614073,
+     "sha256": "64d08a20fb6a7d755c1dd44e7526d11a8466b74098d0bd28bb7a687c9107dc6e"
+    },
+    "rough": {
+     "file": "granites/Steel Grey/rough.jpg",
+     "bytes": 1991615,
+     "sha256": "cfff65afa1052e2e8e99ffbee6b534f40f9cc9f8e7c8427f9c2825d47f6cf950"
+    }
+   }
+  },
+  {
+   "id": "Tan Brown",
+   "name": "Tan Brown",
+   "folder": "granites/Tan Brown",
+   "tileInches": 12,
+   "json": "granites/Tan Brown/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Tan Brown/polish.jpg",
+     "bytes": 1434273,
+     "sha256": "bd30046e95231b5912553d08754449d4890875d3e9073ff308aaa53f346a46a3"
+    },
+    "frost": {
+     "file": "granites/Tan Brown/frost.jpg",
+     "bytes": 614180,
+     "sha256": "ecd96a2562081a1e883319b9794edf35731afb17485ffe0c87ed7b095151b7f4"
+    },
+    "rough": {
+     "file": "granites/Tan Brown/rough.jpg",
+     "bytes": 2239886,
+     "sha256": "d33ed7899be7700733dea76dc04a14ba62cb5b71b4469b6b4c3f76ae9b29c74e"
+    }
+   }
+  },
+  {
+   "id": "Top black",
+   "name": "Top black",
+   "folder": "granites/Top black",
+   "tileInches": 12,
+   "json": "granites/Top black/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Top black/polish.jpg",
+     "bytes": 66163,
+     "sha256": "367a8637ddd9e4815afdbceee586418d9cbef697fcf52f07704c8ed05ac7e11f"
+    },
+    "frost": {
+     "file": "granites/Top black/frost.jpg",
+     "bytes": 66163,
+     "sha256": "64e3dfc6cca7fee67736c29fa5f4ff268a9b0ec028afe195a7a9908b76da4884"
+    },
+    "rough": {
+     "file": "granites/Top black/rough.jpg",
+     "bytes": 66163,
+     "sha256": "215d3ea7b07c796029c84ea16c2392429fca95aa8a457a218420c8d3bd3a3879"
+    }
+   }
+  },
+  {
+   "id": "Vert Tropical",
+   "name": "Vert Tropical",
+   "folder": "granites/Vert Tropical",
+   "tileInches": 12,
+   "json": "granites/Vert Tropical/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Vert Tropical/polish.jpg",
+     "bytes": 1155968,
+     "sha256": "1c79d2857b9de120ac07f37092df1477ad02becf3ced38cc098c2179b1583957"
+    },
+    "frost": {
+     "file": "granites/Vert Tropical/frost.jpg",
+     "bytes": 562089,
+     "sha256": "71c628b2d20c87bd54a8c87eeae3eb9780b7b32ff4947526631d3609864e70a5"
+    },
+    "rough": {
+     "file": "granites/Vert Tropical/rough.jpg",
+     "bytes": 1431562,
+     "sha256": "7619acefa9927abb72587aabb2a584316f92493341e7d64531b73b08a16f6898"
+    }
+   }
+  },
+  {
+   "id": "Viscont white",
+   "name": "Viscont white",
+   "folder": "granites/Viscont white",
+   "tileInches": 12,
+   "json": "granites/Viscont white/granite.json",
+   "finishes": {
+    "polish": {
+     "file": "granites/Viscont white/polish.jpg",
+     "bytes": 1768210,
+     "sha256": "92a0acc4c4ec2f0c2e56d9cc4c6f2218887627f61e39de73431f8054a0b37d8b"
+    },
+    "frost": {
+     "file": "granites/Viscont white/frost.jpg",
+     "bytes": 656795,
+     "sha256": "833dfc6639eccf5ebe6b11678aff76beef38c7b36dda67e2697c39d7fb579c22"
+    },
+    "rough": {
+     "file": "granites/Viscont white/rough.jpg",
+     "bytes": 1861993,
+     "sha256": "a8d7cf4d36896bee970a30b4329a1419b98967fb4ae320ec09e00e671cad0c38"
+    }
+   }
+  }
+ ]
+}
