@@ -2,6 +2,7 @@
 check the SVG against its SHA-256, and write catalog.json. Standard library only.
 Runs in GitHub Actions (.github/workflows/sync.yml); safe to rerun (only missing files download)."""
 import csv, hashlib, json, os, sys, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {"User-Agent": "monuclip-art-sync/1.0"}
@@ -10,7 +11,7 @@ UA = {"User-Agent": "monuclip-art-sync/1.0"}
 def get(url, tries=3):
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
                 return r.read()
         except Exception as e:  # network hiccup: wait and retry
             if i == tries - 1:
@@ -24,8 +25,7 @@ def safe(s):
 
 def main():
     rows = list(csv.DictReader(open(os.path.join(ROOT, "sources.csv"), encoding="utf-8")))
-    items, problems = [], []
-    for r in rows:
+    def fetch(r):
         svg_rel = f"svg/{safe(r['folder'])}/{r['id']}.svg"
         thumb_rel = f"thumb/{r['id']}.webp"
         svg_abs, thumb_abs = os.path.join(ROOT, svg_rel), os.path.join(ROOT, thumb_rel)
@@ -37,18 +37,30 @@ def main():
                 os.makedirs(os.path.dirname(svg_abs), exist_ok=True)
                 open(svg_abs, "wb").write(data)
             if not os.path.exists(thumb_abs) and r.get("thumb_url"):
-                data = get(r["thumb_url"])
-                os.makedirs(os.path.dirname(thumb_abs), exist_ok=True)
-                open(thumb_abs, "wb").write(data)
+                try:
+                    data = get(r["thumb_url"])
+                    os.makedirs(os.path.dirname(thumb_abs), exist_ok=True)
+                    open(thumb_abs, "wb").write(data)
+                except Exception:
+                    pass  # a missing preview never blocks the design
         except Exception as e:
-            problems.append(f"{r['id']}: {e}")
-            continue
-        items.append({
+            return None, f"{r['id']}: {e}"
+        return {
             "id": r["id"], "name": r["name"], "category": r["category"], "folder": r["folder"],
             "tags": [t for t in r["tags"].split("|") if t],
             "svg": svg_rel, "thumb": thumb_rel if os.path.exists(thumb_abs) else None,
             "bytes": os.path.getsize(svg_abs), "sha256": r["sha256"],
-        })
+        }, None
+
+    items, problems = [], []
+    with ThreadPoolExecutor(16) as pool:
+        for n, (item, problem) in enumerate(pool.map(fetch, rows), 1):
+            if item:
+                items.append(item)
+            else:
+                problems.append(problem)
+            if n % 50 == 0:
+                print(f"{n}/{len(rows)} checked, {len(problems)} problem(s)", flush=True)
     catalog = {
         "name": "MonuClip stencil art", "license": "CC0-1.0",
         "updated": time.strftime("%Y-%m-%d"), "count": len(items),
