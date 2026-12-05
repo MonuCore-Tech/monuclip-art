@@ -1,0 +1,5675 @@
+{
+ "name": "MonuClip stencil art",
+ "license": "CC0-1.0",
+ "updated": "2026-12-05",
+ "count": 321,
+ "base": "https://cdn.jsdelivr.net/gh/MonuCore-Tech/monuclip-art@main/",
+ "items": [
+  {
+   "id": "SB-MN-001",
+   "name": "Crucifix with INRI",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "crucifix",
+    "inri",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-001.svg",
+   "thumb": "thumb/SB-MN-001.webp",
+   "bytes": 118858,
+   "sha256": "0c5edf83fc32c9aa75ad060bff36ad94526e92505e885a468a6f4db30c401413"
+  },
+  {
+   "id": "SB-MN-003",
+   "name": "Celtic cross",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "celtic",
+    "cross",
+    "knotwork",
+    "irish",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-003.svg",
+   "thumb": "thumb/SB-MN-003.webp",
+   "bytes": 58698,
+   "sha256": "cf91cc64091c9d83264a683b41be86729431201f8339128adbbf553761c1cfee"
+  },
+  {
+   "id": "SB-MN-005",
+   "name": "Cross with roses",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "cross",
+    "roses",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-005.svg",
+   "thumb": "thumb/SB-MN-005.webp",
+   "bytes": 104572,
+   "sha256": "11cd5e1326d38e46bf44c40171dd50513d0fa93a1900fbcc202a3ebcdd7c240a"
+  },
+  {
+   "id": "SB-MN-008",
+   "name": "Ornate Gothic cross",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "ornate",
+    "gothic",
+    "cross",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-008.svg",
+   "thumb": "thumb/SB-MN-008.webp",
+   "bytes": 126396,
+   "sha256": "6aad301dcfd973cd049e18b7108bdfe76c7e1b314acef35f00276e67b9acc154"
+  },
+  {
+   "id": "SB-MN-011",
+   "name": "Jesus the Good Shepherd",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "good",
+    "shepherd",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-011.svg",
+   "thumb": "thumb/SB-MN-011.webp",
+   "bytes": 108101,
+   "sha256": "1cb3a87e9f0af3d554bb942c4f20e7769e7ef89329846eb4194b67ebbeb461db"
+  },
+  {
+   "id": "SB-MN-014",
+   "name": "Jesus with outstretched arms",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "outstretched",
+    "arms",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-014.svg",
+   "thumb": "thumb/SB-MN-014.webp",
+   "bytes": 116794,
+   "sha256": "ed31811409cd1866d360ed8c64a5514c49bc66ec13513a287f457a535291486d"
+  },
+  {
+   "id": "SB-MN-017",
+   "name": "Face of Jesus with crown of thorns",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "face",
+    "jesus",
+    "crown",
+    "thorns",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-017.svg",
+   "thumb": "thumb/SB-MN-017.webp",
+   "bytes": 134893,
+   "sha256": "8125a189be0d5604222f41439b72b275b55fd47d131bc655abae75a6652bc0c0"
+  },
+  {
+   "id": "SB-MN-020",
+   "name": "Jesus carrying the cross",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "carrying",
+    "cross",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-020.svg",
+   "thumb": "thumb/SB-MN-020.webp",
+   "bytes": 135344,
+   "sha256": "6d7a67553de747cdf80d6bdf1bcad751e266be8b0ca6210c1e3ded78d3cc0815"
+  },
+  {
+   "id": "SB-MN-023",
+   "name": "Madonna and Child",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "madonna",
+    "child",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-023.svg",
+   "thumb": "thumb/SB-MN-023.webp",
+   "bytes": 121623,
+   "sha256": "87ea63b4c3a25cd6ab04fdfc3041c3fbb3b784033579933c944077f9142d4eeb"
+  },
+  {
+   "id": "SB-MN-026",
+   "name": "Our Lady of Grace",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "lady",
+    "grace",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-026.svg",
+   "thumb": "thumb/SB-MN-026.webp",
+   "bytes": 95189,
+   "sha256": "8e8e133e492800267dabdd89e7b32a4eb610d565891980cf2bfa650e521845d4"
+  },
+  {
+   "id": "SB-MN-029",
+   "name": "Holy Family",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "holy",
+    "family",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-029.svg",
+   "thumb": "thumb/SB-MN-029.webp",
+   "bytes": 200014,
+   "sha256": "0555e3979443f50f28011d6e1064751a82075987672f51499a829fd9f55b6a48"
+  },
+  {
+   "id": "SB-MN-032",
+   "name": "Praying hands with rosary",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "praying",
+    "hands",
+    "rosary",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-032.svg",
+   "thumb": "thumb/SB-MN-032.webp",
+   "bytes": 70735,
+   "sha256": "ff9876da47c5e3523d4910abfc69477e4bd6e66585e982889ce1f495c617fc5b"
+  },
+  {
+   "id": "SB-MN-035",
+   "name": "Hands holding a rosary",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "hands",
+    "holding",
+    "rosary",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-035.svg",
+   "thumb": "thumb/SB-MN-035.webp",
+   "bytes": 71060,
+   "sha256": "fc98dc0141baabe0a33a9b0bfec133e6a1605274d0f3bb268b6d6bc678b45e3a"
+  },
+  {
+   "id": "SB-MN-040",
+   "name": "Angel with wings spread",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angel",
+    "wings",
+    "prayer",
+    "heaven",
+    "spread",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-040.svg",
+   "thumb": "thumb/SB-MN-040.webp",
+   "bytes": 154435,
+   "sha256": "f9919c265f540b0ffd2bd55f5258dd24f12099dfd657f088fd8838bb68d476e1"
+  },
+  {
+   "id": "SB-MN-042",
+   "name": "Kneeling angel",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "kneeling",
+    "angel",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-042.svg",
+   "thumb": "thumb/SB-MN-042.webp",
+   "bytes": 136309,
+   "sha256": "82eb71df0e40b1d482981af185aab2ddd1f0aa53963f56d1f6e28ef0b1ee1962"
+  },
+  {
+   "id": "SB-MN-045",
+   "name": "Cherub",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "cherub",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-045.svg",
+   "thumb": "thumb/SB-MN-045.webp",
+   "bytes": 170141,
+   "sha256": "a8d114012436f72c8f4d9d60c4798ba7e4030fe39655c15fefd49c3a74ebab2c"
+  },
+  {
+   "id": "SB-MN-048",
+   "name": "Angel with lilies",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angel",
+    "lilies",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-048.svg",
+   "thumb": "thumb/SB-MN-048.webp",
+   "bytes": 168723,
+   "sha256": "fbbb371998702776976710911fadffedb8d31ef1e5b7d01a24ad10c1ce683afb"
+  },
+  {
+   "id": "SB-MN-051",
+   "name": "Two doves",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "two",
+    "doves",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-051.svg",
+   "thumb": "thumb/SB-MN-051.webp",
+   "bytes": 78924,
+   "sha256": "a2060bc5e8f884ddba0e043c4ddcff162166364cae32728c39b4ae7bff7d8d77"
+  },
+  {
+   "id": "SB-MN-054",
+   "name": "Last Supper",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "last",
+    "supper",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-054.svg",
+   "thumb": "thumb/SB-MN-054.webp",
+   "bytes": 305441,
+   "sha256": "91c036a3cabecd17cb59938c4eb4b6bacc5cc309714c47229a1e86a460bc7179"
+  },
+  {
+   "id": "SB-MN-057",
+   "name": "Open Bible with cross",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "open",
+    "bible",
+    "cross",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-057.svg",
+   "thumb": "thumb/SB-MN-057.webp",
+   "bytes": 84179,
+   "sha256": "54b7a3f748a85d08b9526acb4909c848e406814de9cd4f295f87bf0cd719eab0"
+  },
+  {
+   "id": "SB-MN-060",
+   "name": "Star of David",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "star",
+    "david",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-060.svg",
+   "thumb": "thumb/SB-MN-060.webp",
+   "bytes": 31880,
+   "sha256": "fd085e403a1ea8f7f7dc8f11da1aeb86f66dfc983dbb671afeaeb9cae3fb1d51"
+  },
+  {
+   "id": "SB-MN-063",
+   "name": "Alpha and Omega",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "alpha",
+    "omega",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-063.svg",
+   "thumb": "thumb/SB-MN-063.webp",
+   "bytes": 126537,
+   "sha256": "e8bfa5a94bab474a220a0e2af2a89a6b95c09657539bd501e8c66b9fa0d73183"
+  },
+  {
+   "id": "SB-MN-066",
+   "name": "Stained glass style window with cross",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "stained",
+    "glass",
+    "style",
+    "window",
+    "cross",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-066.svg",
+   "thumb": "thumb/SB-MN-066.webp",
+   "bytes": 91554,
+   "sha256": "c29dfff64966970e278db6bf6da30252e8cad9c901dc7b115778070ee6d9fef0"
+  },
+  {
+   "id": "SB-MN-069",
+   "name": "Anchor and cross",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "anchor",
+    "cross",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-069.svg",
+   "thumb": "thumb/SB-MN-069.webp",
+   "bytes": 40727,
+   "sha256": "0a1acf20bfce5769965025afc29f309fb87d8d03d6582a7de423baeb7187edda"
+  },
+  {
+   "id": "SB-MN-073",
+   "name": "Burning bush",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "burning",
+    "bush",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-073.svg",
+   "thumb": "thumb/SB-MN-073.webp",
+   "bytes": 195628,
+   "sha256": "32c6f2c53eae9b6141e40259f2da6fe807a0b3bd794524622b89a1f6650f6714"
+  },
+  {
+   "id": "SB-MN-076",
+   "name": "Saint Michael",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "saint",
+    "michael",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-076.svg",
+   "thumb": "thumb/SB-MN-076.webp",
+   "bytes": 226813,
+   "sha256": "e34d6319ba61ff3432500b73da7c15a33484c69ffdadc19afd680523f930d062"
+  },
+  {
+   "id": "SB-MN-079",
+   "name": "Holy Bible and rosary",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "holy",
+    "bible",
+    "rosary",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-079.svg",
+   "thumb": "thumb/SB-MN-079.webp",
+   "bytes": 117531,
+   "sha256": "84fd532bb7df18af432a16485988901d9d40b6235767a09c5c00a815af4d4d36"
+  },
+  {
+   "id": "SB-MN-085",
+   "name": "Rose and cross",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "rose",
+    "cross",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-085.svg",
+   "thumb": "thumb/SB-MN-085.webp",
+   "bytes": 77969,
+   "sha256": "fc344b9b9075f3039966f187591ab756cc329df6d1545acdac2b8391928ace39"
+  },
+  {
+   "id": "SB-MN-1165",
+   "name": "Bronco rider",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "cowboy",
+    "bronco",
+    "rodeo",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1165.svg",
+   "thumb": "thumb/SB-MN-1165.webp",
+   "bytes": 107753,
+   "sha256": "95ccf0b0f6d865d49a4962f2601440d61b013ee7ffec446aab479e9d480d5ed4"
+  },
+  {
+   "id": "SB-MN-1166",
+   "name": "Longhorn skull with feathers",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "longhorn",
+    "skull",
+    "feathers",
+    "desert",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1166.svg",
+   "thumb": "thumb/SB-MN-1166.webp",
+   "bytes": 67028,
+   "sha256": "d6a471bb8dd37693f5c77a632a9d608826c0db219f426e02974920fcd9bf2379"
+  },
+  {
+   "id": "SB-MN-1167",
+   "name": "Cowboy riding along a ridge",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "cowboy",
+    "horse",
+    "ridge",
+    "sunset",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1167.svg",
+   "thumb": "thumb/SB-MN-1167.webp",
+   "bytes": 93408,
+   "sha256": "f69fb622e1526273ab318f0c59ff33b0f6c021fd4eb1a02a3b3af4951c3ae438"
+  },
+  {
+   "id": "SB-MN-1170",
+   "name": "Rodeo calf roper",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "rodeo",
+    "roper",
+    "calf",
+    "cowboy",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1170.svg",
+   "thumb": "thumb/SB-MN-1170.webp",
+   "bytes": 115848,
+   "sha256": "f41336a89d21c818ddd879b76be18e606955a59ab9a69d04b0613a0251b35e26"
+  },
+  {
+   "id": "SB-MN-1173",
+   "name": "Wild mustang galloping",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "mustang",
+    "horse",
+    "wild",
+    "plains",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1173.svg",
+   "thumb": "thumb/SB-MN-1173.webp",
+   "bytes": 71275,
+   "sha256": "22490a5556ded1a5e7611df9724bf0b84fddcd12d3d16471ada1da871ecdb59b"
+  },
+  {
+   "id": "SB-MN-118",
+   "name": "Weeping willow",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "weeping",
+    "willow",
+    "flowers",
+    "plants",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-118.svg",
+   "thumb": "thumb/SB-MN-118.webp",
+   "bytes": 246594,
+   "sha256": "559e7139c532de0b6ceae6590f82965c9ff2f50186ba6c23353e713306cf2224"
+  },
+  {
+   "id": "SB-MN-1203",
+   "name": "Winged wheel emblem with crossed pistons",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "winged",
+    "wheel",
+    "emblem",
+    "pistons",
+    "biker",
+    "emblems",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1203.svg",
+   "thumb": "thumb/SB-MN-1203.webp",
+   "bytes": 64515,
+   "sha256": "10af487e52c0dde48f334ca79ff433f7020ec4c18585895070319e8b33997af0"
+  },
+  {
+   "id": "SB-MN-1204",
+   "name": "Largemouth bass jumping",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "bass",
+    "largemouth",
+    "jump",
+    "fishing",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1204.svg",
+   "thumb": "thumb/SB-MN-1204.webp",
+   "bytes": 88157,
+   "sha256": "da337d6aa3aa68acaf6b52e8ab99e85fc210ab4318fef429ed8f0ef6eefd85b9"
+  },
+  {
+   "id": "SB-MN-1207",
+   "name": "Trout leaping with a fly",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "trout",
+    "rainbow",
+    "fly",
+    "stream",
+    "fishing",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1207.svg",
+   "thumb": "thumb/SB-MN-1207.webp",
+   "bytes": 81848,
+   "sha256": "8628fa198e9e7798d4838eae812cb6a5707a22a288f18f6abb2b01726895ba72"
+  },
+  {
+   "id": "SB-MN-1211",
+   "name": "Northern pike",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "pike",
+    "northern",
+    "muskie",
+    "fishing",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1211.svg",
+   "thumb": "thumb/SB-MN-1211.webp",
+   "bytes": 53611,
+   "sha256": "8bd1ed04dab018ff494fde0d8e192b3a2bd0226d1d4828eacfa054acded8b0cc"
+  },
+  {
+   "id": "SB-MN-1237",
+   "name": "Row of utility poles with power lines along a country road",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "lineman",
+    "row",
+    "utility",
+    "poles",
+    "power",
+    "lines",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1237.svg",
+   "thumb": "thumb/SB-MN-1237.webp",
+   "bytes": 97521,
+   "sha256": "7f1b78ccaf1c3b27b5f2ac6453e0bf91fe1353a9a101a970f24dca2fb0666694"
+  },
+  {
+   "id": "SB-MN-1243",
+   "name": "Utility pole with angel wings and a halo",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "lineman",
+    "utility",
+    "pole",
+    "angel",
+    "wings",
+    "halo",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1243.svg",
+   "thumb": "thumb/SB-MN-1243.webp",
+   "bytes": 81233,
+   "sha256": "3c671f8c4ed99419feac010c4fc2385d07fa8cf9a84f2d0f25d628e111faf4d3"
+  },
+  {
+   "id": "SB-MN-1256",
+   "name": "Police K-9 dog sitting alert in a harness",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "police",
+    "dog",
+    "sitting",
+    "alert",
+    "harness",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1256.svg",
+   "thumb": "thumb/SB-MN-1256.webp",
+   "bytes": 85971,
+   "sha256": "51c209c05f115d3e742c8666e55859ed1eb621dc7ab6964dd46e4f65611c0bc5"
+  },
+  {
+   "id": "SB-MN-1258",
+   "name": "Thin blue line flag rippling on a pole with an eagle on top",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "police",
+    "thin",
+    "blue",
+    "line",
+    "flag",
+    "rippling",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1258.svg",
+   "thumb": "thumb/SB-MN-1258.webp",
+   "bytes": 60742,
+   "sha256": "09ee808c4d4cef73d8f93435be33dedafcc0321bdaa5a050872399cd81491f6e"
+  },
+  {
+   "id": "SB-MN-1264",
+   "name": "Soldier's combat helmet resting on a pair of combat boots",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "army",
+    "soldier",
+    "combat",
+    "helmet",
+    "resting",
+    "pair",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1264.svg",
+   "thumb": "thumb/SB-MN-1264.webp",
+   "bytes": 79152,
+   "sha256": "48ee7964317c82a9daabe930e77a449f7268ab46fa7b4dd6c847f60af6029b02"
+  },
+  {
+   "id": "SB-MN-1265",
+   "name": "Folded flag in a triangle with dog tags and a helmet",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "army",
+    "folded",
+    "flag",
+    "triangle",
+    "dog",
+    "tags",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1265.svg",
+   "thumb": "thumb/SB-MN-1265.webp",
+   "bytes": 68149,
+   "sha256": "e0b26c14dbbad14febb4d1c481cdcda0b00b58e7112364b3579cb11e8370e72d"
+  },
+  {
+   "id": "SB-MN-1266",
+   "name": "Soldier saluting a flag, full figure side view",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "army",
+    "soldier",
+    "saluting",
+    "flag",
+    "full",
+    "figure",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1266.svg",
+   "thumb": "thumb/SB-MN-1266.webp",
+   "bytes": 55618,
+   "sha256": "f3079f27a0029a2e14f942f3563a82dc809b8a4f9eb259e1f1bc42cda01b3d44"
+  },
+  {
+   "id": "SB-MN-1267",
+   "name": "Military star in a circle with an eagle and laurel branches",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "army",
+    "star",
+    "circle",
+    "eagle",
+    "laurel",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1267.svg",
+   "thumb": "thumb/SB-MN-1267.webp",
+   "bytes": 80403,
+   "sha256": "ec22aeef174678a9df0f01853c03fa99d50c5da3826d1d41c35cc48bb726457f"
+  },
+  {
+   "id": "SB-MN-1268",
+   "name": "Soldier kneeling at a memorial of a helmet and boots",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "army",
+    "soldier",
+    "kneeling",
+    "memorial",
+    "helmet",
+    "boots",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1268.svg",
+   "thumb": "thumb/SB-MN-1268.webp",
+   "bytes": 110658,
+   "sha256": "3798658b308246411205c3ae6abe1d47e7dbc2953c066230775814f9ba3b8f69"
+  },
+  {
+   "id": "SB-MN-1270",
+   "name": "Soldier with a backpack walking on a road at sunset",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "army",
+    "soldier",
+    "backpack",
+    "walking",
+    "road",
+    "sunset",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1270.svg",
+   "thumb": "thumb/SB-MN-1270.webp",
+   "bytes": 112717,
+   "sha256": "8b271208831d63732294b9a872fae0fc8694b9403aeae117bbbe627d43e6341b"
+  },
+  {
+   "id": "SB-MN-1271",
+   "name": "Combat boots and dog tags in front of an American flag",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "army",
+    "combat",
+    "boots",
+    "dog",
+    "tags",
+    "front",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1271.svg",
+   "thumb": "thumb/SB-MN-1271.webp",
+   "bytes": 93328,
+   "sha256": "5924a66a8e431b879345587e3a5c36e957b1f9c1103320fb9f6f59024a088fae"
+  },
+  {
+   "id": "SB-MN-1272",
+   "name": "Tank in side view with turret and treads",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "army",
+    "tank",
+    "side",
+    "view",
+    "turret",
+    "treads",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1272.svg",
+   "thumb": "thumb/SB-MN-1272.webp",
+   "bytes": 96375,
+   "sha256": "53a65599616e0d69c9ed088df0c37ab5dda05bb36b47a20702444cdd154544ef"
+  },
+  {
+   "id": "SB-MN-1273",
+   "name": "Soldier standing with an eagle flying above holding a flag",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "army",
+    "soldier",
+    "standing",
+    "eagle",
+    "flying",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1273.svg",
+   "thumb": "thumb/SB-MN-1273.webp",
+   "bytes": 126731,
+   "sha256": "5b9ed139f8f7c8c1bd7ccb6d0070cdec9c986202c59e43c32d484f12a6338a82"
+  },
+  {
+   "id": "SB-MN-1274",
+   "name": "Ship anchor wrapped with rope in front of a ship wheel",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "navy",
+    "ship",
+    "anchor",
+    "wrapped",
+    "rope",
+    "front",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1274.svg",
+   "thumb": "thumb/SB-MN-1274.webp",
+   "bytes": 53886,
+   "sha256": "fe1eda34ae7c3e5bb5fdc0979ba144f32eb3328004c201671c12fbc25575dbda"
+  },
+  {
+   "id": "SB-MN-1276",
+   "name": "Sailor saluting in a white sailor cap, head and shoulders",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "navy",
+    "sailor",
+    "saluting",
+    "white",
+    "cap",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1276.svg",
+   "thumb": "thumb/SB-MN-1276.webp",
+   "bytes": 41634,
+   "sha256": "1235d87519ea85a7b34e307a1403dbc5caf85c2a548eb35dd91b03cda03c4a3a"
+  },
+  {
+   "id": "SB-MN-1281",
+   "name": "Anchor with feathered wings and a rope circle",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "navy",
+    "anchor",
+    "feathered",
+    "wings",
+    "rope",
+    "circle",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1281.svg",
+   "thumb": "thumb/SB-MN-1281.webp",
+   "bytes": 83905,
+   "sha256": "4f06d57fafbdf9beb81fd55b471f374c2633165a8a53d8f45c8568f4b97ff315"
+  },
+  {
+   "id": "SB-MN-1283",
+   "name": "Sailor at the ship's bow at sunset with a seagull",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "navy",
+    "sailor",
+    "ship",
+    "bow",
+    "sunset",
+    "seagull",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1283.svg",
+   "thumb": "thumb/SB-MN-1283.webp",
+   "bytes": 60168,
+   "sha256": "c1ad9951da719b880a8cfb350d5681d66bddc5e4668fe0e704de207b4184f290"
+  },
+  {
+   "id": "SB-MN-1285",
+   "name": "Pilot in a flight helmet and oxygen mask, head and shoulders",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "air",
+    "force",
+    "pilot",
+    "flight",
+    "helmet",
+    "oxygen",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1285.svg",
+   "thumb": "thumb/SB-MN-1285.webp",
+   "bytes": 83226,
+   "sha256": "06a6da56833be1d3eeff22f8706de54f8e5ea1f6a3fdd1fea8973a63e17ca60f"
+  },
+  {
+   "id": "SB-MN-1289",
+   "name": "Star in a circle with large spread eagle wings",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "air",
+    "force",
+    "star",
+    "circle",
+    "large",
+    "spread",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1289.svg",
+   "thumb": "thumb/SB-MN-1289.webp",
+   "bytes": 69493,
+   "sha256": "90a23797dc13e76fd62bae8948d2206914d48085cef5d7d9df74b71fa4334b8d"
+  },
+  {
+   "id": "SB-MN-1290",
+   "name": "Aviator wings pin badge with a star in the center",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "air",
+    "force",
+    "aviator",
+    "wings",
+    "pin",
+    "badge",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1290.svg",
+   "thumb": "thumb/SB-MN-1290.webp",
+   "bytes": 31023,
+   "sha256": "c5c99341a12bb81be8856e987e3d252f6611ec79322d65c1829d70ef89d88445"
+  },
+  {
+   "id": "SB-MN-1293",
+   "name": "Pilot at attention saluting beside a jet",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "air",
+    "force",
+    "pilot",
+    "attention",
+    "saluting",
+    "jet",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1293.svg",
+   "thumb": "thumb/SB-MN-1293.webp",
+   "bytes": 98417,
+   "sha256": "850f533efb899f1c1c3a981eff80b26662dc0ff07eb56956ad654ab7eaf9d21f"
+  },
+  {
+   "id": "SB-MN-1294",
+   "name": "Eagle perched on a globe with an anchor behind it",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "marines",
+    "eagle",
+    "perched",
+    "globe",
+    "anchor",
+    "letters",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1294.svg",
+   "thumb": "thumb/SB-MN-1294.webp",
+   "bytes": 87677,
+   "sha256": "a96d7054e4e8dc049a6751b02c3a6052ca7ea235e519d761be07361326efabeb"
+  },
+  {
+   "id": "SB-MN-1295",
+   "name": "Marine standing at attention in dress uniform, head and shoulders",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "marines",
+    "marine",
+    "standing",
+    "attention",
+    "dress",
+    "uniform",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1295.svg",
+   "thumb": "thumb/SB-MN-1295.webp",
+   "bytes": 82247,
+   "sha256": "653783a5a358af44b1d4e353ee8c8710be525d1dd172cd52ea0445ce8c1f0d39"
+  },
+  {
+   "id": "SB-MN-1296",
+   "name": "Combat boots, helmet and dog tags at a memorial",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "marines",
+    "combat",
+    "boots",
+    "helmet",
+    "dog",
+    "tags",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1296.svg",
+   "thumb": "thumb/SB-MN-1296.webp",
+   "bytes": 70644,
+   "sha256": "2a468d98dee01fa79259a6a06bd47807fa807e3057d65de3c6eaaf44e0d1244c"
+  },
+  {
+   "id": "SB-MN-1297",
+   "name": "Marine saluting a flag in front of a monument",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "marines",
+    "marine",
+    "saluting",
+    "flag",
+    "front",
+    "monument",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1297.svg",
+   "thumb": "thumb/SB-MN-1297.webp",
+   "bytes": 59481,
+   "sha256": "ab457d4c9ef825a9b41b29752b15e37b1fcf56ae9f180c778f949a758df8066d"
+  },
+  {
+   "id": "SB-MN-1298",
+   "name": "Bulldog wearing a helmet, sitting, front view",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "marines",
+    "bulldog",
+    "wearing",
+    "helmet",
+    "sitting",
+    "front",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1298.svg",
+   "thumb": "thumb/SB-MN-1298.webp",
+   "bytes": 55433,
+   "sha256": "501c6aac8641cd874a9156c6d76315d9b29a5a5543f7de41d1bb350ad7e1ad24"
+  },
+  {
+   "id": "SB-MN-1301",
+   "name": "Marine kneeling in prayer at a cross with a helmet and boots",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "marines",
+    "marine",
+    "kneeling",
+    "prayer",
+    "cross",
+    "helmet",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1301.svg",
+   "thumb": "thumb/SB-MN-1301.webp",
+   "bytes": 81926,
+   "sha256": "8df32b4949cc2f1cd2c84fa73bc469d6fe819f0a940d26c940ae3929ee73eedc"
+  },
+  {
+   "id": "SB-MN-1302",
+   "name": "Large American flag waving behind a helmet and boots",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "marines",
+    "large",
+    "american",
+    "flag",
+    "waving",
+    "helmet",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1302.svg",
+   "thumb": "thumb/SB-MN-1302.webp",
+   "bytes": 80769,
+   "sha256": "85fc04aef29e13270bc7911acc01e3c290652bd407e78a9590b38be91c91fc8c"
+  },
+  {
+   "id": "SB-MN-1303",
+   "name": "Two crossed ceremonial swords with a star",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "marines",
+    "crossed",
+    "ceremonial",
+    "swords",
+    "star",
+    "letters",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1303.svg",
+   "thumb": "thumb/SB-MN-1303.webp",
+   "bytes": 32146,
+   "sha256": "c76ca85e335cc42e30f3af28abb45f71a923e98048e36c13b5750dfc034799c3"
+  },
+  {
+   "id": "SB-MN-1304",
+   "name": "Nurse cap and a stethoscope",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "nurse",
+    "cap",
+    "stethoscope",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1304.svg",
+   "thumb": "thumb/SB-MN-1304.webp",
+   "bytes": 30540,
+   "sha256": "8f51e8b63e8cf4c0b38e760324ce231d6bfb6eb6fef599f997dd1edf87e39840"
+  },
+  {
+   "id": "SB-MN-1305",
+   "name": "Stethoscope forming a heart shape",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "nurse",
+    "stethoscope",
+    "forming",
+    "heart",
+    "shape",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1305.svg",
+   "thumb": "thumb/SB-MN-1305.webp",
+   "bytes": 21109,
+   "sha256": "79da811a5d607ae9889885a76f094caefeb956da37c1f4b903053e6dc5f42dcb"
+  },
+  {
+   "id": "SB-MN-1306",
+   "name": "Nurse's hands holding an elderly person's hands",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "nurse",
+    "hands",
+    "holding",
+    "elderly",
+    "person",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1306.svg",
+   "thumb": "thumb/SB-MN-1306.webp",
+   "bytes": 70495,
+   "sha256": "ae85b201676cb8c94865245493217820db8fdb4c0a53ac509ac3cc2c3508afb7"
+  },
+  {
+   "id": "SB-MN-1307",
+   "name": "Nurse in scrubs with a stethoscope, head and shoulders, caring smile",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "nurse",
+    "scrubs",
+    "stethoscope",
+    "head",
+    "shoulders",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1307.svg",
+   "thumb": "thumb/SB-MN-1307.webp",
+   "bytes": 60722,
+   "sha256": "196d7c34c12206c6c540839242741c2b7a580edf24c55859af2a984654ebf13c"
+  },
+  {
+   "id": "SB-MN-1308",
+   "name": "Oil lamp with a flame and a pair of caring hands, symbol of nursing",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "nurse",
+    "oil",
+    "lamp",
+    "flame",
+    "pair",
+    "caring",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1308.svg",
+   "thumb": "thumb/SB-MN-1308.webp",
+   "bytes": 29765,
+   "sha256": "dd23d9429ba0bc2f8658743af800eb523a32fff48dfa01a227a52faef45984cd"
+  },
+  {
+   "id": "SB-MN-1309",
+   "name": "Medical caduceus staff with two snakes and wings",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "nurse",
+    "medical",
+    "caduceus",
+    "staff",
+    "snakes",
+    "wings",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1309.svg",
+   "thumb": "thumb/SB-MN-1309.webp",
+   "bytes": 50352,
+   "sha256": "79e6ca6722fb7fd41a80fbc5252a3c3f721c44e37c2190d669c6c98141be1a60"
+  },
+  {
+   "id": "SB-MN-1310",
+   "name": "Nurse tending to a patient in a hospital bed",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "nurse",
+    "tending",
+    "patient",
+    "hospital",
+    "bed",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1310.svg",
+   "thumb": "thumb/SB-MN-1310.webp",
+   "bytes": 78336,
+   "sha256": "fc4d64121e71fd4115e2c559a44fbbc93768b27bd9039a90845d0a4e62d3f42a"
+  },
+  {
+   "id": "SB-MN-1311",
+   "name": "Stethoscope, thermometer and a bandage roll arranged together",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "nurse",
+    "stethoscope",
+    "thermometer",
+    "bandage",
+    "roll",
+    "arranged",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1311.svg",
+   "thumb": "thumb/SB-MN-1311.webp",
+   "bytes": 39403,
+   "sha256": "f8ea2ba4bb2d5ca61941e91e17d9116a759e7d5f46e2ff86ca36efd1ed9b1cf3"
+  },
+  {
+   "id": "SB-MN-1312",
+   "name": "Nurse angel with wings and a cap holding a lantern",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "nurse",
+    "angel",
+    "wings",
+    "cap",
+    "holding",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1312.svg",
+   "thumb": "thumb/SB-MN-1312.webp",
+   "bytes": 77133,
+   "sha256": "c48992c70615d0175bc10fdb0c6bef0fb930fc189ef0fe7de406a1f0ae6f715f"
+  },
+  {
+   "id": "SB-MN-1313",
+   "name": "Heart with a heartbeat line and a nurse cap",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "nurse",
+    "heart",
+    "heartbeat",
+    "line",
+    "cap",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1313.svg",
+   "thumb": "thumb/SB-MN-1313.webp",
+   "bytes": 18818,
+   "sha256": "6da4bff728c5b780adb0980782ba62aaef7b9aea0e03b24e7a9571236916c082"
+  },
+  {
+   "id": "SB-MN-1314",
+   "name": "Apple on a stack of books with a pencil",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "teacher",
+    "apple",
+    "stack",
+    "books",
+    "pencil",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1314.svg",
+   "thumb": "thumb/SB-MN-1314.webp",
+   "bytes": 49417,
+   "sha256": "d78c38664f849d458687f79f8ef985bccd5c04251da17ccac68e51a563549c9c"
+  },
+  {
+   "id": "SB-MN-1316",
+   "name": "Open book with a quill pen and an owl",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "teacher",
+    "open",
+    "book",
+    "quill",
+    "pen",
+    "owl",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1316.svg",
+   "thumb": "thumb/SB-MN-1316.webp",
+   "bytes": 67691,
+   "sha256": "36db771ff58eb53a508504abe8b40dfc6309507f0f26e87a108f96970e20a5b1"
+  },
+  {
+   "id": "SB-MN-1317",
+   "name": "Teacher reading a book to a circle of children",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "teacher",
+    "reading",
+    "book",
+    "circle",
+    "children",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1317.svg",
+   "thumb": "thumb/SB-MN-1317.webp",
+   "bytes": 144793,
+   "sha256": "78b8e3585933c1bda8ba84b96b403d94c725e5cd3dd45ec8c7b210a03e436ce0"
+  },
+  {
+   "id": "SB-MN-1318",
+   "name": "Stack of school books tied with a strap and a ruler",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "teacher",
+    "stack",
+    "school",
+    "books",
+    "tied",
+    "strap",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1318.svg",
+   "thumb": "thumb/SB-MN-1318.webp",
+   "bytes": 68371,
+   "sha256": "196708dc8aae2f1c022eda949d202ba12a3ca68c1c47f1e9c0ec48637557de17"
+  },
+  {
+   "id": "SB-MN-1319",
+   "name": "School bell and an apple beside a pencil",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "teacher",
+    "school",
+    "bell",
+    "apple",
+    "pencil",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1319.svg",
+   "thumb": "thumb/SB-MN-1319.webp",
+   "bytes": 30323,
+   "sha256": "bfa41f1e4f2a50c83e59f93fc7471c49b60ac570b20eaace5a49c2bfd1613a6f"
+  },
+  {
+   "id": "SB-MN-1320",
+   "name": "Globe on a stand with books",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "teacher",
+    "globe",
+    "stand",
+    "books",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1320.svg",
+   "thumb": "thumb/SB-MN-1320.webp",
+   "bytes": 74058,
+   "sha256": "0dbd5383eaa5b6124d942dcd8cced432dd240f693a5b84e0710bb7c04ae9cbfd"
+  },
+  {
+   "id": "SB-MN-1321",
+   "name": "Owl wearing glasses sitting on books",
+   "category": "occupation",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "teacher",
+    "owl",
+    "wearing",
+    "glasses",
+    "sitting",
+    "books",
+    "occupation"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1321.svg",
+   "thumb": "thumb/SB-MN-1321.webp",
+   "bytes": 66490,
+   "sha256": "0c7d7ded77ab53d2f04866d44ccf406abe85c905d8d024f8d9258369f5355ff4"
+  },
+  {
+   "id": "SB-MN-1326",
+   "name": "Deer stand in a tree overlooking a field at dawn",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "deer",
+    "hunter",
+    "stand",
+    "tree",
+    "overlooking",
+    "field",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1326.svg",
+   "thumb": "thumb/SB-MN-1326.webp",
+   "bytes": 171301,
+   "sha256": "3ddcf20b5b10622ab1df6ba60d8b079bb213290b5540e166d557f91fb7351104"
+  },
+  {
+   "id": "SB-MN-1328",
+   "name": "Hunter in camouflage and a cap sitting against a tree with binoculars",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "deer",
+    "hunter",
+    "camouflage",
+    "cap",
+    "sitting",
+    "against",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1328.svg",
+   "thumb": "thumb/SB-MN-1328.webp",
+   "bytes": 118712,
+   "sha256": "11b082f209f07cd897bf59c9b73f274fe5064de9482de0e73ad301b206f47088"
+  },
+  {
+   "id": "SB-MN-1337",
+   "name": "Hunting dog retrieving a duck from the water",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "duck",
+    "hunter",
+    "hunting",
+    "dog",
+    "retrieving",
+    "water",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1337.svg",
+   "thumb": "thumb/SB-MN-1337.webp",
+   "bytes": 112585,
+   "sha256": "f59fb45cef5f97f4329389642518218a45bedd9384dc4293fb8f69760d220c97"
+  },
+  {
+   "id": "SB-MN-1342",
+   "name": "Hunter in waders with a duck call and a Labrador at his side",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "duck",
+    "hunter",
+    "waders",
+    "call",
+    "labrador",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1342.svg",
+   "thumb": "thumb/SB-MN-1342.webp",
+   "bytes": 108809,
+   "sha256": "35e90940d7511471df56c7d3958676390ccc5aa3bf36752402014fe83ed974e8"
+  },
+  {
+   "id": "SB-MN-1344",
+   "name": "Tent with a campfire under a starry sky and pine trees",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "camping",
+    "tent",
+    "campfire",
+    "starry",
+    "sky",
+    "pine",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1344.svg",
+   "thumb": "thumb/SB-MN-1344.webp",
+   "bytes": 70383,
+   "sha256": "fc19e6de0da6827f4795a4b7fecc7a97234eefd86bf7c7084f8c3759913d0873"
+  },
+  {
+   "id": "SB-MN-1345",
+   "name": "Campfire with a coffee pot and logs",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "camping",
+    "campfire",
+    "coffee",
+    "pot",
+    "logs",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1345.svg",
+   "thumb": "thumb/SB-MN-1345.webp",
+   "bytes": 61709,
+   "sha256": "68e3a7271c1a84e059c568b0f62c77420357213b2a6a1a57e92be534ff47d2e1"
+  },
+  {
+   "id": "SB-MN-1348",
+   "name": "Hiker with a backpack walking a forest trail",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "camping",
+    "hiker",
+    "backpack",
+    "walking",
+    "forest",
+    "trail",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1348.svg",
+   "thumb": "thumb/SB-MN-1348.webp",
+   "bytes": 150820,
+   "sha256": "e8f4296024c97f27f58c1f4ba196388cf17d79417339f4da1787563330cb817f"
+  },
+  {
+   "id": "SB-MN-1349",
+   "name": "Bear standing near a tent at dusk",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "camping",
+    "bear",
+    "standing",
+    "tent",
+    "dusk",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1349.svg",
+   "thumb": "thumb/SB-MN-1349.webp",
+   "bytes": 110403,
+   "sha256": "92c31bca3d422199bf9c43116a19de5352c8cbd9be36e1d8d3c2dc269353593d"
+  },
+  {
+   "id": "SB-MN-1350",
+   "name": "Lantern hanging from a pine branch above a campfire",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "camping",
+    "lantern",
+    "hanging",
+    "pine",
+    "branch",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1350.svg",
+   "thumb": "thumb/SB-MN-1350.webp",
+   "bytes": 91220,
+   "sha256": "810dfcf4bc1c19600b9a7b9b158e757e6ccb24f672d62cacc53cb7f8a7d83171"
+  },
+  {
+   "id": "SB-MN-1352",
+   "name": "Pair of marshmallows roasting on sticks over a fire",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "camping",
+    "pair",
+    "marshmallows",
+    "roasting",
+    "sticks",
+    "fire",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1352.svg",
+   "thumb": "thumb/SB-MN-1352.webp",
+   "bytes": 49314,
+   "sha256": "4f67579bc27729af8a8174f1bba3b6076287839bb68ee701f63a20e0eb1131f4"
+  },
+  {
+   "id": "SB-MN-1353",
+   "name": "Starry night sky over a tent with a crescent moon",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "camping",
+    "starry",
+    "night",
+    "sky",
+    "tent",
+    "crescent",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1353.svg",
+   "thumb": "thumb/SB-MN-1353.webp",
+   "bytes": 67946,
+   "sha256": "71ae71ac04bf1508b4fa8b4370f91cd8adbcf61565910bf76edd24ee01775137"
+  },
+  {
+   "id": "SB-MN-1354",
+   "name": "Tall snow-capped mountain peak with pine trees in front",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "mountains",
+    "tall",
+    "snow",
+    "capped",
+    "mountain",
+    "peak",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1354.svg",
+   "thumb": "thumb/SB-MN-1354.webp",
+   "bytes": 123733,
+   "sha256": "6a216d0a9d68f8eb715725ed97eaf1be6c60469fc1cde24be4f115886ccd0158"
+  },
+  {
+   "id": "SB-MN-1355",
+   "name": "Mountain range reflected in a calm lake",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "mountains",
+    "mountain",
+    "range",
+    "reflected",
+    "calm",
+    "lake",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1355.svg",
+   "thumb": "thumb/SB-MN-1355.webp",
+   "bytes": 85037,
+   "sha256": "6a9cc77abe0bc8f6526ba049e6f85b0d76975cdb7d508f1f393b9f501b433d16"
+  },
+  {
+   "id": "SB-MN-1356",
+   "name": "Mountain valley with a river and pine forest",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "mountains",
+    "mountain",
+    "valley",
+    "river",
+    "pine",
+    "forest",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1356.svg",
+   "thumb": "thumb/SB-MN-1356.webp",
+   "bytes": 131686,
+   "sha256": "242c18606dabf89738c8e6381ba9bd49fa6d2d563f766213cec51427edeb5864"
+  },
+  {
+   "id": "SB-MN-1357",
+   "name": "Mountain peak with a rising sun and rays",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "mountains",
+    "mountain",
+    "peak",
+    "rising",
+    "sun",
+    "rays",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1357.svg",
+   "thumb": "thumb/SB-MN-1357.webp",
+   "bytes": 41097,
+   "sha256": "970a9d9fd99adfd7edf0669f8fe7594e24148c7df9d9241e0884bf59656970ab"
+  },
+  {
+   "id": "SB-MN-1361",
+   "name": "Mountain road winding through pine trees to the peaks",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "mountains",
+    "mountain",
+    "road",
+    "winding",
+    "pine",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1361.svg",
+   "thumb": "thumb/SB-MN-1361.webp",
+   "bytes": 120439,
+   "sha256": "a9f9d197701081f99eca14e1019c253d551c68bc2ad161ed27874040b232db1e"
+  },
+  {
+   "id": "SB-MN-1362",
+   "name": "Full moon over mountains with pine silhouettes",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "mountains",
+    "full",
+    "moon",
+    "pine",
+    "silhouettes",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1362.svg",
+   "thumb": "thumb/SB-MN-1362.webp",
+   "bytes": 97740,
+   "sha256": "5d1da9b0e1b6bd80bc10c9d1e6f841b6667bc4f868c40a9d298a53a747934e3e"
+  },
+  {
+   "id": "SB-MN-1372",
+   "name": "Heron wading in shallow water among cattails",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "lake",
+    "life",
+    "heron",
+    "wading",
+    "shallow",
+    "water",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1372.svg",
+   "thumb": "thumb/SB-MN-1372.webp",
+   "bytes": 67355,
+   "sha256": "dd8052a8a899b72fa8921db88521b7b1298e7691a04870fcdaad69f235b80239"
+  },
+  {
+   "id": "SB-MN-1378",
+   "name": "Pair of seagulls flying over ocean waves",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "beach",
+    "pair",
+    "seagulls",
+    "flying",
+    "ocean",
+    "waves",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1378.svg",
+   "thumb": "thumb/SB-MN-1378.webp",
+   "bytes": 72868,
+   "sha256": "b9f054faff517cd56b3aed5e331faf5902b24d77d6528a278bbbd5dfe07c3135"
+  },
+  {
+   "id": "SB-MN-1380",
+   "name": "Dolphin leaping out of the ocean",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "beach",
+    "dolphin",
+    "leaping",
+    "ocean",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1380.svg",
+   "thumb": "thumb/SB-MN-1380.webp",
+   "bytes": 30927,
+   "sha256": "f88f0733947e8a42a9ab864146ab27a5538d38ce1ee288f15f1c63776716e5a8"
+  },
+  {
+   "id": "SB-MN-1381",
+   "name": "Sea turtle swimming underwater with waves above",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "beach",
+    "sea",
+    "turtle",
+    "swimming",
+    "underwater",
+    "waves",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1381.svg",
+   "thumb": "thumb/SB-MN-1381.webp",
+   "bytes": 68754,
+   "sha256": "a8f9e8d510f6062663b02a201b952d9eb186f186c75f950d1c6abc375f653c5d"
+  },
+  {
+   "id": "SB-MN-1397",
+   "name": "Vegetable garden with tomatoes and carrots in rows",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "gardening",
+    "vegetable",
+    "garden",
+    "tomatoes",
+    "carrots",
+    "rows",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1397.svg",
+   "thumb": "thumb/SB-MN-1397.webp",
+   "bytes": 162450,
+   "sha256": "1ee44f9f74813e700f09573f2cb02fb0747491d5fcf7ce22436829ab6ef82817"
+  },
+  {
+   "id": "SB-MN-1401",
+   "name": "Gardener kneeling and planting flowers",
+   "category": "floral",
+   "folder": "Florals",
+   "tags": [
+    "gardening",
+    "gardener",
+    "kneeling",
+    "planting",
+    "flowers",
+    "floral"
+   ],
+   "svg": "svg/Florals/SB-MN-1401.svg",
+   "thumb": "thumb/SB-MN-1401.webp",
+   "bytes": 81188,
+   "sha256": "9db6d8937402098b2fd04dff690aa319bed934f6005b7138ce4e24c1f3a75f62"
+  },
+  {
+   "id": "SB-MN-1410",
+   "name": "Grandmother kneading dough on a floured table",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "cooking",
+    "grandmother",
+    "kneading",
+    "dough",
+    "floured",
+    "table",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1410.svg",
+   "thumb": "thumb/SB-MN-1410.webp",
+   "bytes": 85450,
+   "sha256": "2bdb8d9f953fa3d9f08f5852869d53302b8b7f59dba41bd4a1826591d91e3b13"
+  },
+  {
+   "id": "SB-MN-1418",
+   "name": "Grandmother sewing in a rocking chair",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "quilting",
+    "sewing",
+    "grandmother",
+    "rocking",
+    "chair",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1418.svg",
+   "thumb": "thumb/SB-MN-1418.webp",
+   "bytes": 87436,
+   "sha256": "c20cf8c12c93360ca3db97a48ca8fed24954ca0934dce3deabe4eaaaffc56cd5"
+  },
+  {
+   "id": "SB-MN-1435",
+   "name": "Checkered flag crossed with another checkered flag and a racing helmet",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "racing",
+    "checkered",
+    "flag",
+    "crossed",
+    "another",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1435.svg",
+   "thumb": "thumb/SB-MN-1435.webp",
+   "bytes": 37715,
+   "sha256": "24907c65a3eda72802a2b998616bb55a86feee0dd528c565961c3ee491ae8ed9"
+  },
+  {
+   "id": "SB-MN-1436",
+   "name": "Race car driver in a helmet and fire suit holding a helmet",
+   "category": "sports",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "racing",
+    "race",
+    "car",
+    "driver",
+    "helmet",
+    "fire",
+    "sports"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1436.svg",
+   "thumb": "thumb/SB-MN-1436.webp",
+   "bytes": 87968,
+   "sha256": "5981b8b49f01349fa6618e1aa779d74d11138c5368a739d1d53fb610e3767d9a"
+  },
+  {
+   "id": "SB-MN-1444",
+   "name": "Large Celtic cross with knotwork on a hill at sunrise",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "crosses",
+    "large",
+    "celtic",
+    "cross",
+    "knotwork",
+    "hill",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1444.svg",
+   "thumb": "thumb/SB-MN-1444.webp",
+   "bytes": 65063,
+   "sha256": "859db5c6c4d299a989eeddadd7b67672f964b25be1c287ec7952b4758c54c97d"
+  },
+  {
+   "id": "SB-MN-1445",
+   "name": "Rugged wooden cross with a coiled thorny vine hanging on it",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "crosses",
+    "rugged",
+    "wooden",
+    "cross",
+    "crown",
+    "thorns",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1445.svg",
+   "thumb": "thumb/SB-MN-1445.webp",
+   "bytes": 96089,
+   "sha256": "c9a13fad6ebf0bfc5c8d99a7a3dc21af67cf2fa60917a5e33bd711f119a49c2a"
+  },
+  {
+   "id": "SB-MN-1446",
+   "name": "Cross with roses wrapped around it",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "crosses",
+    "cross",
+    "roses",
+    "wrapped",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1446.svg",
+   "thumb": "thumb/SB-MN-1446.webp",
+   "bytes": 77233,
+   "sha256": "be5b75d7129eb674001842a4f2c6745b1a0a630282e8014e207bd5014de259f3"
+  },
+  {
+   "id": "SB-MN-1447",
+   "name": "Cross with a draped shroud on a hilltop at sunset",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "crosses",
+    "cross",
+    "draped",
+    "shroud",
+    "hilltop",
+    "sunset",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1447.svg",
+   "thumb": "thumb/SB-MN-1447.webp",
+   "bytes": 28668,
+   "sha256": "51f5b79cf2766935e7380376b3ec0376d344b1f8be7e2419194867914c1da0d3"
+  },
+  {
+   "id": "SB-MN-1448",
+   "name": "Stone cross surrounded by lilies",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "crosses",
+    "stone",
+    "cross",
+    "surrounded",
+    "lilies",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1448.svg",
+   "thumb": "thumb/SB-MN-1448.webp",
+   "bytes": 87489,
+   "sha256": "7e72505e8ed58e74c8ad8e9b0844b19604843f064d374a26f8e4653d07b580e0"
+  },
+  {
+   "id": "SB-MN-1449",
+   "name": "Three crosses on a hill under dramatic clouds",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "crosses",
+    "hill",
+    "dramatic",
+    "clouds",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1449.svg",
+   "thumb": "thumb/SB-MN-1449.webp",
+   "bytes": 26360,
+   "sha256": "ed8090572eb0014e7f364f2c3761952acb1a27c5d82a236ab0d74dc77e00e43f"
+  },
+  {
+   "id": "SB-MN-1450",
+   "name": "Cross with praying hands and a rosary",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "crosses",
+    "cross",
+    "praying",
+    "hands",
+    "rosary",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1450.svg",
+   "thumb": "thumb/SB-MN-1450.webp",
+   "bytes": 44210,
+   "sha256": "1623bd2ef3daf8082092c37188cc433c190745ee0ff125bb66bcb7bd35751bda"
+  },
+  {
+   "id": "SB-MN-1451",
+   "name": "Cross with radiating beams of light and a dove",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "crosses",
+    "cross",
+    "radiating",
+    "beams",
+    "light",
+    "dove",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1451.svg",
+   "thumb": "thumb/SB-MN-1451.webp",
+   "bytes": 23001,
+   "sha256": "13fec5dcc298a9110f1ab0ed6a4b6ef4f398ecd029618a3a4d38bc1ec2835f6d"
+  },
+  {
+   "id": "SB-MN-1452",
+   "name": "Ornate Latin cross with filigree scrollwork",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "crosses",
+    "ornate",
+    "latin",
+    "cross",
+    "filigree",
+    "scrollwork",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1452.svg",
+   "thumb": "thumb/SB-MN-1452.webp",
+   "bytes": 51571,
+   "sha256": "fbe2bdbbd78dc3dd2e5b92a2a2ac8e0fb926ef33985b5f01b36d92aebc4f0545"
+  },
+  {
+   "id": "SB-MN-1453",
+   "name": "Cross made of two rough wooden planks with wildflowers at its base",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "crosses",
+    "cross",
+    "made",
+    "rough",
+    "wooden",
+    "planks",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1453.svg",
+   "thumb": "thumb/SB-MN-1453.webp",
+   "bytes": 96140,
+   "sha256": "d94c5c16b33f0d9d321951f5b92fa6665a71e071e7587be300a1edc3c157f9c7"
+  },
+  {
+   "id": "SB-MN-1464",
+   "name": "Guardian angel with large wings watching over two children on a bridge",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angels",
+    "guardian",
+    "angel",
+    "large",
+    "wings",
+    "watching",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1464.svg",
+   "thumb": "thumb/SB-MN-1464.webp",
+   "bytes": 175075,
+   "sha256": "595819166ac44deeeaafbc37fb6f5e7b63075e79b84ce38b4c1b4974655ea48e"
+  },
+  {
+   "id": "SB-MN-1465",
+   "name": "Angel kneeling in prayer with folded wings",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angels",
+    "angel",
+    "kneeling",
+    "prayer",
+    "folded",
+    "wings",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1465.svg",
+   "thumb": "thumb/SB-MN-1465.webp",
+   "bytes": 56470,
+   "sha256": "83425f7298198d583b630ffeddf3fb0ddc6d985b49a36fa056fc8c0d0a5d84b7"
+  },
+  {
+   "id": "SB-MN-1466",
+   "name": "Angel with outstretched wings holding a lantern",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angels",
+    "angel",
+    "outstretched",
+    "wings",
+    "holding",
+    "lantern",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1466.svg",
+   "thumb": "thumb/SB-MN-1466.webp",
+   "bytes": 85027,
+   "sha256": "28c484ea4c44c92de984f9361c321a6525b5cf370b0e72e496d58e85cbd3df9a"
+  },
+  {
+   "id": "SB-MN-1467",
+   "name": "Angel playing a harp among clouds",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angels",
+    "angel",
+    "harp",
+    "among",
+    "clouds",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1467.svg",
+   "thumb": "thumb/SB-MN-1467.webp",
+   "bytes": 113749,
+   "sha256": "7d446cbd60556ff32c80d5bc7f05f541d1b97f6cc254d5aa9bd3e4b35250edea"
+  },
+  {
+   "id": "SB-MN-1469",
+   "name": "Angel with wings spread looking toward the sky",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angels",
+    "angel",
+    "wings",
+    "spread",
+    "looking",
+    "toward",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1469.svg",
+   "thumb": "thumb/SB-MN-1469.webp",
+   "bytes": 87893,
+   "sha256": "f9e1846dd4273b70d9d5918b55b5955f4e8075f5af134d2f6b4c6323586be74b"
+  },
+  {
+   "id": "SB-MN-1470",
+   "name": "Angel holding a dove",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angels",
+    "angel",
+    "holding",
+    "dove",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1470.svg",
+   "thumb": "thumb/SB-MN-1470.webp",
+   "bytes": 89837,
+   "sha256": "690ef9993e49b94ddfe3dd73c9c833156688486e28b53c19a84e378cb4e36ac0"
+  },
+  {
+   "id": "SB-MN-1471",
+   "name": "Angel carrying a lamb in her arms",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angels",
+    "angel",
+    "carrying",
+    "lamb",
+    "arms",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1471.svg",
+   "thumb": "thumb/SB-MN-1471.webp",
+   "bytes": 99617,
+   "sha256": "369ccffb8f9e252e0fabe6469dde1df8ae7f97324d5033377d048c55d34e86da"
+  },
+  {
+   "id": "SB-MN-1472",
+   "name": "Angel standing beside a cross with roses",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angels",
+    "angel",
+    "standing",
+    "cross",
+    "roses",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1472.svg",
+   "thumb": "thumb/SB-MN-1472.webp",
+   "bytes": 91975,
+   "sha256": "120864f272b281cf97a23500449fdd73d92a6282853bc6abc8bb58ad3e721745"
+  },
+  {
+   "id": "SB-MN-1473",
+   "name": "Angel holding a heart with a halo of light",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angels",
+    "angel",
+    "holding",
+    "heart",
+    "halo",
+    "light",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1473.svg",
+   "thumb": "thumb/SB-MN-1473.webp",
+   "bytes": 65309,
+   "sha256": "af11dcb1f9a80ec383bf341f86d1709dfb514a99c1f1df19da30a3c313175d1b"
+  },
+  {
+   "id": "SB-MN-1504",
+   "name": "Bull rider on a bucking bull",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "rodeo",
+    "bull",
+    "rider",
+    "bucking",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1504.svg",
+   "thumb": "thumb/SB-MN-1504.webp",
+   "bytes": 89465,
+   "sha256": "93a8bc51b9dd7a4e4c61ac40b202a3224b1103ad936dfd0c6fef8c59cabbf764"
+  },
+  {
+   "id": "SB-MN-1505",
+   "name": "Barrel racer on a galloping horse around a barrel",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "rodeo",
+    "barrel",
+    "racer",
+    "galloping",
+    "horse",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1505.svg",
+   "thumb": "thumb/SB-MN-1505.webp",
+   "bytes": 110550,
+   "sha256": "90f0bb46a57dc027ee4a923e32d31df4f2c5e7685d7f54b8db33c3270f0591bc"
+  },
+  {
+   "id": "SB-MN-1506",
+   "name": "Cowboy roping a calf at a rodeo",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "rodeo",
+    "cowboy",
+    "roping",
+    "calf",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1506.svg",
+   "thumb": "thumb/SB-MN-1506.webp",
+   "bytes": 148848,
+   "sha256": "7aed9d1f828956cafe636a4d591187d0b7b16bea4d6ded84e2e393fc65a743a1"
+  },
+  {
+   "id": "SB-MN-1507",
+   "name": "Saddle bronc rider on a bucking horse",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "rodeo",
+    "saddle",
+    "bronc",
+    "rider",
+    "bucking",
+    "horse",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1507.svg",
+   "thumb": "thumb/SB-MN-1507.webp",
+   "bytes": 102371,
+   "sha256": "99e2074f6c5a06276788b4a23c6fb5d25c9b5f8a95ad35248da4a02b3d9fc29e"
+  },
+  {
+   "id": "SB-MN-1508",
+   "name": "Rodeo cowgirl on a horse carrying a flag",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "rodeo",
+    "cowgirl",
+    "horse",
+    "carrying",
+    "flag",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1508.svg",
+   "thumb": "thumb/SB-MN-1508.webp",
+   "bytes": 116755,
+   "sha256": "0e756994a0ad5c278550dad18a37e1142ac8307c4e3c796b0c73840c9ac51a90"
+  },
+  {
+   "id": "SB-MN-1509",
+   "name": "Rodeo bull with large horns snorting in a pen",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "rodeo",
+    "bull",
+    "large",
+    "horns",
+    "snorting",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1509.svg",
+   "thumb": "thumb/SB-MN-1509.webp",
+   "bytes": 94979,
+   "sha256": "9c583700a7875ddf8be34d9cdac1bb0a50544eee808ed0b56a45702101ea4c15"
+  },
+  {
+   "id": "SB-MN-1510",
+   "name": "Cowboy hat, boots and a rope hanging on a fence at the arena",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "rodeo",
+    "cowboy",
+    "hat",
+    "boots",
+    "rope",
+    "hanging",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1510.svg",
+   "thumb": "thumb/SB-MN-1510.webp",
+   "bytes": 116347,
+   "sha256": "bdb945fd18617dc63c840471128bbeaf42ed25e2ff2c0798bae59d3120bbcf12"
+  },
+  {
+   "id": "SB-MN-1511",
+   "name": "Rodeo clown barrel in an arena with a bull behind",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "rodeo",
+    "clown",
+    "barrel",
+    "arena",
+    "bull",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1511.svg",
+   "thumb": "thumb/SB-MN-1511.webp",
+   "bytes": 101895,
+   "sha256": "728aa146f800cde7aae559b60823ddc572e4db9e000bb8c50208bea9cc21fb58"
+  },
+  {
+   "id": "SB-MN-1513",
+   "name": "Cowboy tipping his hat at sunset with a bucking horse silhouette",
+   "category": "western",
+   "folder": "Hobbies & Trades",
+   "tags": [
+    "rodeo",
+    "cowboy",
+    "tipping",
+    "hat",
+    "sunset",
+    "bucking",
+    "western"
+   ],
+   "svg": "svg/Hobbies  Trades/SB-MN-1513.svg",
+   "thumb": "thumb/SB-MN-1513.webp",
+   "bytes": 91302,
+   "sha256": "e0485976825767d600abfdc325ecec2585c48b7ee7b0c0089c5c6f5f0200687d"
+  },
+  {
+   "id": "SB-MN-1524",
+   "name": "Golden retriever sitting and looking up with a happy face",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "dogs",
+    "golden",
+    "retriever",
+    "sitting",
+    "looking",
+    "happy",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1524.svg",
+   "thumb": "thumb/SB-MN-1524.webp",
+   "bytes": 86034,
+   "sha256": "0d574fb9018d487d875c415bfc6b910db38f4b789bbd8475d8a0937017f70bc8"
+  },
+  {
+   "id": "SB-MN-1525",
+   "name": "German shepherd standing alert on a hill",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "dogs",
+    "german",
+    "shepherd",
+    "standing",
+    "alert",
+    "hill",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1525.svg",
+   "thumb": "thumb/SB-MN-1525.webp",
+   "bytes": 74908,
+   "sha256": "f452ba61fd68d1134ac96830d80fe07801726a1570cba65cb50390b5d75a34be"
+  },
+  {
+   "id": "SB-MN-1526",
+   "name": "Beagle with floppy ears sniffing the ground",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "dogs",
+    "beagle",
+    "floppy",
+    "ears",
+    "sniffing",
+    "ground",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1526.svg",
+   "thumb": "thumb/SB-MN-1526.webp",
+   "bytes": 39694,
+   "sha256": "3810d7a8eba95a9648bcfe63553c1cfe6c3d40a0b1a4a5f433581a9d64e27660"
+  },
+  {
+   "id": "SB-MN-1527",
+   "name": "Labrador retriever lying beside a pair of boots",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "dogs",
+    "labrador",
+    "retriever",
+    "lying",
+    "pair",
+    "boots",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1527.svg",
+   "thumb": "thumb/SB-MN-1527.webp",
+   "bytes": 94169,
+   "sha256": "b72d074952d0222627b6d7094e395246e8e863b934be107930b5e973e31bd32c"
+  },
+  {
+   "id": "SB-MN-1528",
+   "name": "Border collie running across a meadow",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "dogs",
+    "border",
+    "collie",
+    "running",
+    "meadow",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1528.svg",
+   "thumb": "thumb/SB-MN-1528.webp",
+   "bytes": 103590,
+   "sha256": "365b0bb6d0062ff83446ff841615d750a8a02c4680895f3999e938302ac09328"
+  },
+  {
+   "id": "SB-MN-1529",
+   "name": "Boy hugging his dog",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "dogs",
+    "boy",
+    "hugging",
+    "dog",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1529.svg",
+   "thumb": "thumb/SB-MN-1529.webp",
+   "bytes": 74895,
+   "sha256": "48fa0c5be6b274a9cd43557f3c2cbfe5d4ed4b16f26bce5c12453000e5572ceb"
+  },
+  {
+   "id": "SB-MN-1530",
+   "name": "Pair of dog paw prints with a bone and a heart",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "dogs",
+    "pair",
+    "dog",
+    "paw",
+    "prints",
+    "bone",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1530.svg",
+   "thumb": "thumb/SB-MN-1530.webp",
+   "bytes": 14009,
+   "sha256": "1d5f72e7df5db44adc65f3587c4e0bc3da132812d9302e4c2d13433b20a67733"
+  },
+  {
+   "id": "SB-MN-1531",
+   "name": "Dog waiting by a doorway with a leash hanging",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "dogs",
+    "dog",
+    "waiting",
+    "doorway",
+    "leash",
+    "hanging",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1531.svg",
+   "thumb": "thumb/SB-MN-1531.webp",
+   "bytes": 74375,
+   "sha256": "2e0c1c877c89865a6887f3ef7089a4bf5ef06efbbb9cc73dc6ab866762168e62"
+  },
+  {
+   "id": "SB-MN-1532",
+   "name": "Bulldog sitting with a collar and a tag",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "dogs",
+    "bulldog",
+    "sitting",
+    "collar",
+    "tag",
+    "text",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1532.svg",
+   "thumb": "thumb/SB-MN-1532.webp",
+   "bytes": 57955,
+   "sha256": "298407b62947eb8f2e4950496953d7f04f2e098872f2bbb45544b76d706a7309"
+  },
+  {
+   "id": "SB-MN-1533",
+   "name": "Dog with angel wings sitting on a cloud",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "dogs",
+    "dog",
+    "angel",
+    "wings",
+    "sitting",
+    "cloud",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1533.svg",
+   "thumb": "thumb/SB-MN-1533.webp",
+   "bytes": 76712,
+   "sha256": "46e8b7d6e1dd6ca76ad25bcc918800d4a7066380495a723919ddadbf4a212870"
+  },
+  {
+   "id": "SB-MN-1534",
+   "name": "Cat sitting and looking over its shoulder",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "cats",
+    "cat",
+    "sitting",
+    "looking",
+    "shoulder",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1534.svg",
+   "thumb": "thumb/SB-MN-1534.webp",
+   "bytes": 48214,
+   "sha256": "f2972e8db98d53072e3f3272ae6ca96bfa0fc7205c71e1da9cc506201e34a2e7"
+  },
+  {
+   "id": "SB-MN-1535",
+   "name": "Tabby cat curled up asleep on a cushion",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "cats",
+    "tabby",
+    "cat",
+    "curled",
+    "asleep",
+    "cushion",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1535.svg",
+   "thumb": "thumb/SB-MN-1535.webp",
+   "bytes": 94059,
+   "sha256": "3a3fd4a3f7a8963cde038c801bc9a7419c480040169f26a4049b8dea3ec5cad8"
+  },
+  {
+   "id": "SB-MN-1536",
+   "name": "Kitten playing with a ball of yarn",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "cats",
+    "kitten",
+    "ball",
+    "yarn",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1536.svg",
+   "thumb": "thumb/SB-MN-1536.webp",
+   "bytes": 67373,
+   "sha256": "3a48a93956db2c86bd8e34a34002a6eb70997cb8a6dd0b16748cd089d4f8ec78"
+  },
+  {
+   "id": "SB-MN-1537",
+   "name": "Cat sitting on a windowsill looking at the moon",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "cats",
+    "cat",
+    "sitting",
+    "windowsill",
+    "looking",
+    "moon",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1537.svg",
+   "thumb": "thumb/SB-MN-1537.webp",
+   "bytes": 71681,
+   "sha256": "00721f063e04b5d2965dc5fedc8e7fbe379a9f237992f192ca633521b39ab1e8"
+  },
+  {
+   "id": "SB-MN-1538",
+   "name": "Cat walking along a garden fence",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "cats",
+    "cat",
+    "walking",
+    "garden",
+    "fence",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1538.svg",
+   "thumb": "thumb/SB-MN-1538.webp",
+   "bytes": 126837,
+   "sha256": "87f6e35b21e3e78a9dc88e15ef3dc6b128b5d1d51bcbb17d5ece304b694a7ef8"
+  },
+  {
+   "id": "SB-MN-1539",
+   "name": "Elegant cat with a collar and a bell",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "cats",
+    "elegant",
+    "cat",
+    "collar",
+    "bell",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1539.svg",
+   "thumb": "thumb/SB-MN-1539.webp",
+   "bytes": 53763,
+   "sha256": "d3763c0a369fa87f5b54d142e381d4e1f509811ca20762024051c87f82d4e4c7"
+  },
+  {
+   "id": "SB-MN-1540",
+   "name": "Cat and a kitten snuggled together",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "cats",
+    "cat",
+    "kitten",
+    "snuggled",
+    "together",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1540.svg",
+   "thumb": "thumb/SB-MN-1540.webp",
+   "bytes": 63412,
+   "sha256": "db84f4aa150e7ff0a51bc356fd5741787eb26a922445e5c20bc711072ab57f05"
+  },
+  {
+   "id": "SB-MN-1541",
+   "name": "Cat's paw prints with a heart and a mouse toy",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "cats",
+    "cat",
+    "paw",
+    "prints",
+    "heart",
+    "mouse",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1541.svg",
+   "thumb": "thumb/SB-MN-1541.webp",
+   "bytes": 28120,
+   "sha256": "09667fab3b710cd5aaa8aebe9953e001f77d0fc2b5726a54eb3a391c712d610c"
+  },
+  {
+   "id": "SB-MN-1542",
+   "name": "Cat with angel wings sitting on a cloud",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "cats",
+    "cat",
+    "angel",
+    "wings",
+    "sitting",
+    "cloud",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1542.svg",
+   "thumb": "thumb/SB-MN-1542.webp",
+   "bytes": 80364,
+   "sha256": "b30611c9d1365b2e7e21f644a25ea7ebb4aa2214e7ea2fd7ca2222227a8dd2ee"
+  },
+  {
+   "id": "SB-MN-1543",
+   "name": "Black cat sitting in front of a full moon",
+   "category": "animals",
+   "folder": "Pets",
+   "tags": [
+    "cats",
+    "black",
+    "cat",
+    "sitting",
+    "front",
+    "full",
+    "animals"
+   ],
+   "svg": "svg/Pets/SB-MN-1543.svg",
+   "thumb": "thumb/SB-MN-1543.webp",
+   "bytes": 59569,
+   "sha256": "ff955fb4203e67d959ab7a6ab29eecb11c2ac1d6f61b89d2c755e28fbf0e0ac4"
+  },
+  {
+   "id": "SB-MN-1544",
+   "name": "Horse galloping across a field with its mane flying",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "horses",
+    "horse",
+    "galloping",
+    "field",
+    "mane",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1544.svg",
+   "thumb": "thumb/SB-MN-1544.webp",
+   "bytes": 74930,
+   "sha256": "5702ffe6980035226fa5257c0edc3c0c8783bb740292fe40ebd83a03563a01a3"
+  },
+  {
+   "id": "SB-MN-1545",
+   "name": "Horse standing in a pasture beside a wooden fence",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "horses",
+    "horse",
+    "standing",
+    "pasture",
+    "wooden",
+    "fence",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1545.svg",
+   "thumb": "thumb/SB-MN-1545.webp",
+   "bytes": 90911,
+   "sha256": "5a4f31adb9630d7a7263a4bd527b7e6ca8f2e134194fac0b850a0d1dfe285628"
+  },
+  {
+   "id": "SB-MN-1546",
+   "name": "Horse head in profile with a halter",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "horses",
+    "horse",
+    "head",
+    "profile",
+    "halter",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1546.svg",
+   "thumb": "thumb/SB-MN-1546.webp",
+   "bytes": 45469,
+   "sha256": "5319dd631cad7c1f524239a2663420c6de22f0f4cf7dc33e92ad59e2c8665bfe"
+  },
+  {
+   "id": "SB-MN-1547",
+   "name": "Mare and a foal standing together",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "horses",
+    "mare",
+    "foal",
+    "standing",
+    "together",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1547.svg",
+   "thumb": "thumb/SB-MN-1547.webp",
+   "bytes": 92157,
+   "sha256": "f6431cb57eabae24adcb2048dabe740683e5a0d50cb8c7123bd999ede8fd6de7"
+  },
+  {
+   "id": "SB-MN-1548",
+   "name": "Horse rearing up on its hind legs",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "horses",
+    "horse",
+    "rearing",
+    "hind",
+    "legs",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1548.svg",
+   "thumb": "thumb/SB-MN-1548.webp",
+   "bytes": 51862,
+   "sha256": "bdf733f20446b925b3ffe0e86b724b636552cf94e4eb14f9d54ad7e12fb99987"
+  },
+  {
+   "id": "SB-MN-1549",
+   "name": "Saddle, bridle and a horseshoe on a fence post",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "horses",
+    "saddle",
+    "bridle",
+    "horseshoe",
+    "fence",
+    "post",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1549.svg",
+   "thumb": "thumb/SB-MN-1549.webp",
+   "bytes": 101051,
+   "sha256": "a7106e14166dae3749f7fbfc44416aca4df4b78f8d32a1487fa1195ac3b96bdf"
+  },
+  {
+   "id": "SB-MN-1550",
+   "name": "Horse and rider jumping over a fence",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "horses",
+    "horse",
+    "rider",
+    "jumping",
+    "fence",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1550.svg",
+   "thumb": "thumb/SB-MN-1550.webp",
+   "bytes": 106248,
+   "sha256": "4380a76c4cdf66c5b6026a68149f715aa4f03f4fc23c1b988e79aaec61231ba1"
+  },
+  {
+   "id": "SB-MN-1551",
+   "name": "Pair of horses pulling a wagon on a country road",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "horses",
+    "pair",
+    "pulling",
+    "wagon",
+    "country",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1551.svg",
+   "thumb": "thumb/SB-MN-1551.webp",
+   "bytes": 154451,
+   "sha256": "3da90df031ae186d011fa6687114503fe8a0e2c326885b59a246d2c91e203fed"
+  },
+  {
+   "id": "SB-MN-1552",
+   "name": "Horse drinking from a stream at sunset",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "horses",
+    "horse",
+    "drinking",
+    "stream",
+    "sunset",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1552.svg",
+   "thumb": "thumb/SB-MN-1552.webp",
+   "bytes": 93501,
+   "sha256": "fb6f7bd05b6bee0f5c856809ce46b5cc76bbb9bc77c7c1f9d4d4d5564d8b05aa"
+  },
+  {
+   "id": "SB-MN-1553",
+   "name": "Horseshoe with roses and a horse head",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "horses",
+    "horseshoe",
+    "roses",
+    "horse",
+    "head",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1553.svg",
+   "thumb": "thumb/SB-MN-1553.webp",
+   "bytes": 93405,
+   "sha256": "525b03e81287bf0f05685c87590f4d95969e164e60853c7ec667282e2710bdb3"
+  },
+  {
+   "id": "SB-MN-1554",
+   "name": "Black bear standing beside a mountain stream",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wildlife",
+    "black",
+    "bear",
+    "standing",
+    "mountain",
+    "stream",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1554.svg",
+   "thumb": "thumb/SB-MN-1554.webp",
+   "bytes": 140162,
+   "sha256": "26aea6b3b8aa7532fde488928ec4f972be0af3ce830ea75bcd4a5dfc287b558d"
+  },
+  {
+   "id": "SB-MN-1555",
+   "name": "Gray wolf howling at the moon",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wildlife",
+    "gray",
+    "wolf",
+    "howling",
+    "moon",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1555.svg",
+   "thumb": "thumb/SB-MN-1555.webp",
+   "bytes": 74624,
+   "sha256": "6dedee4e038dbd75c7a3618d6458615f9ff282ad0d1c7a0f039dac6bd27bae83"
+  },
+  {
+   "id": "SB-MN-1558",
+   "name": "Moose standing in shallow lake water",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wildlife",
+    "moose",
+    "standing",
+    "shallow",
+    "lake",
+    "water",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1558.svg",
+   "thumb": "thumb/SB-MN-1558.webp",
+   "bytes": 110960,
+   "sha256": "56de5b45b4eb47fbde199e7e60c4545f38861b98faf8a2a4047963a7e003ff3c"
+  },
+  {
+   "id": "SB-MN-1559",
+   "name": "Red fox sitting in tall grass",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wildlife",
+    "red",
+    "fox",
+    "sitting",
+    "tall",
+    "grass",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1559.svg",
+   "thumb": "thumb/SB-MN-1559.webp",
+   "bytes": 81907,
+   "sha256": "810807419df7f1eaff45a774ec28f54fc18ee0108b8187a08724fb1ca6a5860b"
+  },
+  {
+   "id": "SB-MN-1560",
+   "name": "Mountain lion crouched on a rock",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wildlife",
+    "mountain",
+    "lion",
+    "crouched",
+    "rock",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1560.svg",
+   "thumb": "thumb/SB-MN-1560.webp",
+   "bytes": 82392,
+   "sha256": "9e3f42a7b93c37b2a74bd7dff9ba268c29dd47872863ef8d388232f4c611d1e1"
+  },
+  {
+   "id": "SB-MN-1562",
+   "name": "Buffalo standing in snow",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wildlife",
+    "buffalo",
+    "standing",
+    "snow",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1562.svg",
+   "thumb": "thumb/SB-MN-1562.webp",
+   "bytes": 85462,
+   "sha256": "18bd517b491052ea4fe2cd622e85ba2aea7e538a0b1281d3b66ee1ddfcccc260"
+  },
+  {
+   "id": "SB-MN-1563",
+   "name": "Pair of white-tailed rabbits in a meadow of wildflowers",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wildlife",
+    "pair",
+    "white",
+    "tailed",
+    "rabbits",
+    "meadow",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1563.svg",
+   "thumb": "thumb/SB-MN-1563.webp",
+   "bytes": 146089,
+   "sha256": "1d38a9e0872cc353c0afb1914783526d73e29fbdb8658deea7a838b23c099ec2"
+  },
+  {
+   "id": "SB-MN-1564",
+   "name": "Cardinal perched on a snowy pine branch",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "birds",
+    "cardinal",
+    "perched",
+    "snowy",
+    "pine",
+    "branch",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1564.svg",
+   "thumb": "thumb/SB-MN-1564.webp",
+   "bytes": 84396,
+   "sha256": "9ab60d5159695981c83cdc7aec95a582eb277d7da9595e1cfea94bcc96b79223"
+  },
+  {
+   "id": "SB-MN-1566",
+   "name": "Hummingbird feeding at a trumpet flower",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "birds",
+    "hummingbird",
+    "feeding",
+    "trumpet",
+    "flower",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1566.svg",
+   "thumb": "thumb/SB-MN-1566.webp",
+   "bytes": 56741,
+   "sha256": "b3ebac5cda90bbcf15719948684b35a01be8eaadb5ab07fc93520d9a6493da2e"
+  },
+  {
+   "id": "SB-MN-1567",
+   "name": "Owl perched on a branch under the moon",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "birds",
+    "owl",
+    "perched",
+    "branch",
+    "moon",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1567.svg",
+   "thumb": "thumb/SB-MN-1567.webp",
+   "bytes": 105616,
+   "sha256": "2820ab0269d0ba24a38ac701f6b7485def0e473dcc314c031f54034c739e7f53"
+  },
+  {
+   "id": "SB-MN-1568",
+   "name": "Robin singing on a fence post",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "birds",
+    "robin",
+    "singing",
+    "fence",
+    "post",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1568.svg",
+   "thumb": "thumb/SB-MN-1568.webp",
+   "bytes": 73002,
+   "sha256": "0edc0e82fa20f4b649ef4b1b273f92f9deea8f010772fb43bde78d6a259895ed"
+  },
+  {
+   "id": "SB-MN-1570",
+   "name": "Mockingbird perched on a branch of flowers",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "birds",
+    "mockingbird",
+    "perched",
+    "branch",
+    "flowers",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1570.svg",
+   "thumb": "thumb/SB-MN-1570.webp",
+   "bytes": 83229,
+   "sha256": "743fead18b8edf141348d22834b311c9a6e862e2c73b4e5743a91763f3734a39"
+  },
+  {
+   "id": "SB-MN-1571",
+   "name": "Pair of cardinals in a dogwood tree",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "birds",
+    "pair",
+    "cardinals",
+    "dogwood",
+    "tree",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1571.svg",
+   "thumb": "thumb/SB-MN-1571.webp",
+   "bytes": 125559,
+   "sha256": "541a245fc72688ed057d4fbe3614b82416908478c70007054f7a22e71bd9e7ba"
+  },
+  {
+   "id": "SB-MN-1573",
+   "name": "Pelican perched on a dock post at the ocean",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "birds",
+    "pelican",
+    "perched",
+    "dock",
+    "post",
+    "ocean",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-1573.svg",
+   "thumb": "thumb/SB-MN-1573.webp",
+   "bytes": 77392,
+   "sha256": "691ee9ac34886bc98180bb4338924a6401cf82a244949382f32d9fc6c618b272"
+  },
+  {
+   "id": "SB-MN-1604",
+   "name": "Mighty oak tree with wide branches",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "trees",
+    "mighty",
+    "oak",
+    "tree",
+    "wide",
+    "branches",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1604.svg",
+   "thumb": "thumb/SB-MN-1604.webp",
+   "bytes": 245578,
+   "sha256": "5067f9efc6f25f71457e70dee4473162cd6b79fd670abeaeb48bba5c7e370cdc"
+  },
+  {
+   "id": "SB-MN-1605",
+   "name": "Weeping willow beside a pond",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "trees",
+    "weeping",
+    "willow",
+    "pond",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1605.svg",
+   "thumb": "thumb/SB-MN-1605.webp",
+   "bytes": 142649,
+   "sha256": "f276aba9a8aceeed145bc750714f53afa06079306a828d566255ff0b3bd6a48c"
+  },
+  {
+   "id": "SB-MN-1606",
+   "name": "Pine tree forest with a mountain behind",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "trees",
+    "pine",
+    "tree",
+    "forest",
+    "mountain",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1606.svg",
+   "thumb": "thumb/SB-MN-1606.webp",
+   "bytes": 119393,
+   "sha256": "fda0d6343cf12c33b7582dec45bdc070f4797e073f61ec77370e9bbe25afd93a"
+  },
+  {
+   "id": "SB-MN-1607",
+   "name": "Lone tree on a hill at sunset",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "trees",
+    "lone",
+    "tree",
+    "hill",
+    "sunset",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1607.svg",
+   "thumb": "thumb/SB-MN-1607.webp",
+   "bytes": 72977,
+   "sha256": "c78bc1d2a818a003c1ef94e4d22f3210db062cfefe579648ea3a0b99a866f0f0"
+  },
+  {
+   "id": "SB-MN-1608",
+   "name": "Tree of life with spreading roots and branches",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "trees",
+    "tree",
+    "life",
+    "spreading",
+    "roots",
+    "branches",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1608.svg",
+   "thumb": "thumb/SB-MN-1608.webp",
+   "bytes": 95921,
+   "sha256": "615b5b33c771ad0ba30513aa0aa598801e15269b241b6700c244b3e22d7a7b1c"
+  },
+  {
+   "id": "SB-MN-1609",
+   "name": "Maple tree with falling leaves",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "trees",
+    "maple",
+    "tree",
+    "falling",
+    "leaves",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1609.svg",
+   "thumb": "thumb/SB-MN-1609.webp",
+   "bytes": 108090,
+   "sha256": "98a35cdc44d82d39bb8cb51afde6b05f5daffd6502e7241fc9bbcd63b7dd2dd1"
+  },
+  {
+   "id": "SB-MN-1610",
+   "name": "Birch grove with several trunks",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "trees",
+    "birch",
+    "grove",
+    "several",
+    "trunks",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1610.svg",
+   "thumb": "thumb/SB-MN-1610.webp",
+   "bytes": 198527,
+   "sha256": "588c6e477d9c541479d52990f3598cca778d8ec3ace147ef8187a9e2249f3c9d"
+  },
+  {
+   "id": "SB-MN-1611",
+   "name": "Tree with a wooden swing hanging from a branch",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "trees",
+    "tree",
+    "wooden",
+    "swing",
+    "hanging",
+    "branch",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1611.svg",
+   "thumb": "thumb/SB-MN-1611.webp",
+   "bytes": 150104,
+   "sha256": "d251bc88c31f4b6fa6850258c0e7470e23e9139b4b5ce136ac23bdb1890f0850"
+  },
+  {
+   "id": "SB-MN-1612",
+   "name": "Leafless winter oak tree with a small songbird sitting on a branch",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "trees",
+    "bare",
+    "winter",
+    "tree",
+    "bird",
+    "perched",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1612.svg",
+   "thumb": "thumb/SB-MN-1612.webp",
+   "bytes": 95789,
+   "sha256": "1e117c5e6e58b921977e0c8a1e0666aeb58e7a98b456f6636a889ac9ff3f4036"
+  },
+  {
+   "id": "SB-MN-1613",
+   "name": "Palm tree on a beach with waves",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "trees",
+    "palm",
+    "tree",
+    "beach",
+    "waves",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1613.svg",
+   "thumb": "thumb/SB-MN-1613.webp",
+   "bytes": 46909,
+   "sha256": "ec4fe8d452cea1687166b5d87df95699ba693667fbd7a52fc1d18234119b353a"
+  },
+  {
+   "id": "SB-MN-1624",
+   "name": "Eagle feather bundle tied with leather",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "native",
+    "american",
+    "eagle",
+    "feather",
+    "bundle",
+    "tied",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1624.svg",
+   "thumb": "thumb/SB-MN-1624.webp",
+   "bytes": 59798,
+   "sha256": "47167f04b0933b07527e62540639e7536f19d31d975f39d5870ae8e822569b6b"
+  },
+  {
+   "id": "SB-MN-1625",
+   "name": "Dreamcatcher with feathers and beads",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "native",
+    "american",
+    "dreamcatcher",
+    "feathers",
+    "beads",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1625.svg",
+   "thumb": "thumb/SB-MN-1625.webp",
+   "bytes": 75308,
+   "sha256": "8dd2f443ffe1059aadeab6aaf2ee9501aeaeecebcca3f917f6e6cad466fba9d6"
+  },
+  {
+   "id": "SB-MN-1626",
+   "name": "Tipi at sunset with mountains",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "native",
+    "american",
+    "tipi",
+    "sunset",
+    "mountains",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1626.svg",
+   "thumb": "thumb/SB-MN-1626.webp",
+   "bytes": 57655,
+   "sha256": "cebd50adf0eb5d3cf3c8685a0b11c409856478d53e76f1e4fffc008639b0516b"
+  },
+  {
+   "id": "SB-MN-1627",
+   "name": "Wolf howling at the moon",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "native",
+    "american",
+    "wolf",
+    "howling",
+    "moon",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1627.svg",
+   "thumb": "thumb/SB-MN-1627.webp",
+   "bytes": 74717,
+   "sha256": "d2a5316f13fc30d3f187d4f1d5bea7964c807ea772b03348137a2a27c7f0bce4"
+  },
+  {
+   "id": "SB-MN-1628",
+   "name": "Bison standing on the plains",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "native",
+    "american",
+    "bison",
+    "standing",
+    "plains",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1628.svg",
+   "thumb": "thumb/SB-MN-1628.webp",
+   "bytes": 120843,
+   "sha256": "1897fec8b9e3c2f98220ef51052bc6c572891da630a9ca65e6930c0aef185197"
+  },
+  {
+   "id": "SB-MN-1629",
+   "name": "Bear paw print with a feather",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "native",
+    "american",
+    "bear",
+    "paw",
+    "print",
+    "feather",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1629.svg",
+   "thumb": "thumb/SB-MN-1629.webp",
+   "bytes": 24668,
+   "sha256": "c4d6b291715d37278e70dc2bf7025d337303d20adea7f8f508590e6890a3aa5f"
+  },
+  {
+   "id": "SB-MN-1633",
+   "name": "Desert landscape with a cactus and a mesa",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "native",
+    "american",
+    "desert",
+    "landscape",
+    "cactus",
+    "mesa",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1633.svg",
+   "thumb": "thumb/SB-MN-1633.webp",
+   "bytes": 63948,
+   "sha256": "0a1acf17c17359332cf8c1e05bc1244b102dbd7151373a19ff2309e5ac423f92"
+  },
+  {
+   "id": "SB-MN-1634",
+   "name": "Large Celtic cross with interlaced knotwork",
+   "category": "symbols",
+   "folder": "Religious",
+   "tags": [
+    "celtic",
+    "large",
+    "cross",
+    "interlaced",
+    "knotwork",
+    "symbols"
+   ],
+   "svg": "svg/Religious/SB-MN-1634.svg",
+   "thumb": "thumb/SB-MN-1634.webp",
+   "bytes": 54979,
+   "sha256": "47e6b13963e6f8b34ab2832e89be6507ffa3d3698ba1c33dc94c07af87246e9b"
+  },
+  {
+   "id": "SB-MN-1641",
+   "name": "Celtic cross on a green hill with rising sun",
+   "category": "symbols",
+   "folder": "Religious",
+   "tags": [
+    "celtic",
+    "cross",
+    "green",
+    "hill",
+    "rising",
+    "symbols"
+   ],
+   "svg": "svg/Religious/SB-MN-1641.svg",
+   "thumb": "thumb/SB-MN-1641.webp",
+   "bytes": 64095,
+   "sha256": "0ae29eab284baebdcdec46870e3e5722a39c11f53fefdf3a55a2a3cb287cbaad"
+  },
+  {
+   "id": "SB-MN-1642",
+   "name": "Pair of Celtic knot dogs forming a circle",
+   "category": "symbols",
+   "folder": "Pets",
+   "tags": [
+    "celtic",
+    "pair",
+    "knot",
+    "dogs",
+    "forming",
+    "symbols"
+   ],
+   "svg": "svg/Pets/SB-MN-1642.svg",
+   "thumb": "thumb/SB-MN-1642.webp",
+   "bytes": 43406,
+   "sha256": "c10f06aedfbaf530c69c8ddc18e49d33d82bb64cb71b646750d7739ef710fc15"
+  },
+  {
+   "id": "SB-MN-1643",
+   "name": "Celtic angel with spread wings and knotwork robe",
+   "category": "symbols",
+   "folder": "Religious",
+   "tags": [
+    "celtic",
+    "angel",
+    "spread",
+    "wings",
+    "knotwork",
+    "symbols"
+   ],
+   "svg": "svg/Religious/SB-MN-1643.svg",
+   "thumb": "thumb/SB-MN-1643.webp",
+   "bytes": 141667,
+   "sha256": "d4271e64fa0f7f004e8fd1587df88fd3d69a666ca6d5d58ace4ab7af12c3f79a"
+  },
+  {
+   "id": "SB-MN-1644",
+   "name": "Decorated sugar skull with flowers and swirl patterns",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "dia",
+    "de",
+    "los",
+    "muertos",
+    "decorated",
+    "sugar",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1644.svg",
+   "thumb": "thumb/SB-MN-1644.webp",
+   "bytes": 101440,
+   "sha256": "704e3a20c87c4fe8684c2c6c63997082ac629636e5aee3fac484b05b224ca8eb"
+  },
+  {
+   "id": "SB-MN-1645",
+   "name": "Woman with calavera face paint and a flower crown",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "dia",
+    "de",
+    "los",
+    "muertos",
+    "woman",
+    "calavera",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1645.svg",
+   "thumb": "thumb/SB-MN-1645.webp",
+   "bytes": 123758,
+   "sha256": "6359442831bea018fc2f2c7fa5d68a5525ffe5a2351cf284fc14998237be9849"
+  },
+  {
+   "id": "SB-MN-1647",
+   "name": "Ofrenda altar with candles, flowers and framed picture",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "dia",
+    "de",
+    "los",
+    "muertos",
+    "ofrenda",
+    "altar",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1647.svg",
+   "thumb": "thumb/SB-MN-1647.webp",
+   "bytes": 153785,
+   "sha256": "3e4806c8bc66fa6194fa969afae37fab649476d4e983a8d73e7362442dbdd9b4"
+  },
+  {
+   "id": "SB-MN-1648",
+   "name": "Calavera skeleton guitarist in a sombrero",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "dia",
+    "de",
+    "los",
+    "muertos",
+    "calavera",
+    "skeleton",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1648.svg",
+   "thumb": "thumb/SB-MN-1648.webp",
+   "bytes": 103354,
+   "sha256": "24de72576b6554d78e3374360c8114a986085925eb11cec4f86a79f0630b918e"
+  },
+  {
+   "id": "SB-MN-1649",
+   "name": "Papel picado banner with skulls and flowers",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "dia",
+    "de",
+    "los",
+    "muertos",
+    "papel",
+    "picado",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1649.svg",
+   "thumb": "thumb/SB-MN-1649.webp",
+   "bytes": 82501,
+   "sha256": "149ec0d139b7f24cdf49875c1284e518d980abb7f43110f53425219eac443857"
+  },
+  {
+   "id": "SB-MN-1650",
+   "name": "Calavera couple dancing",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "dia",
+    "de",
+    "los",
+    "muertos",
+    "calavera",
+    "couple",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1650.svg",
+   "thumb": "thumb/SB-MN-1650.webp",
+   "bytes": 131900,
+   "sha256": "a50dbef3877bd6fc8c3a9101eec76170b9ec9cc55c7b3a165971c8e7236d3bd4"
+  },
+  {
+   "id": "SB-MN-1651",
+   "name": "Skull with a rose and butterflies",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "dia",
+    "de",
+    "los",
+    "muertos",
+    "skull",
+    "rose",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1651.svg",
+   "thumb": "thumb/SB-MN-1651.webp",
+   "bytes": 87661,
+   "sha256": "a7cface8fbcfd1980aa4ea8cddebddb134470c3b443e8f9d68a014fe518afc4a"
+  },
+  {
+   "id": "SB-MN-1652",
+   "name": "Candle skull with marigold petals path",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "dia",
+    "de",
+    "los",
+    "muertos",
+    "candle",
+    "skull",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-1652.svg",
+   "thumb": "thumb/SB-MN-1652.webp",
+   "bytes": 82990,
+   "sha256": "5ac02566246a48d0ba18d59d6f4573a41d52758d0949652bf3e40371fc5d0cd7"
+  },
+  {
+   "id": "SB-MN-1654",
+   "name": "Jesus the good shepherd carrying a lamb on his shoulders",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "good",
+    "shepherd",
+    "carrying",
+    "lamb",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1654.svg",
+   "thumb": "thumb/SB-MN-1654.webp",
+   "bytes": 74330,
+   "sha256": "96b64806d04488baa90ab765c80472d4e5eb62ccc851aca22d8d698c34683d3b"
+  },
+  {
+   "id": "SB-MN-1655",
+   "name": "Jesus with open arms and a glowing halo",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "open",
+    "arms",
+    "glowing",
+    "halo",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1655.svg",
+   "thumb": "thumb/SB-MN-1655.webp",
+   "bytes": 65080,
+   "sha256": "bdac67d8ed328d43dacc309d8b03e84e645aa2d91397f6d99f5451d861d34cc6"
+  },
+  {
+   "id": "SB-MN-1656",
+   "name": "Jesus knocking at a wooden door",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "knocking",
+    "wooden",
+    "door",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1656.svg",
+   "thumb": "thumb/SB-MN-1656.webp",
+   "bytes": 98699,
+   "sha256": "20ae95854ad5ee1d86cca3431f3caab1220fc605d51e7588eee6ef0d0d79f92b"
+  },
+  {
+   "id": "SB-MN-1657",
+   "name": "Jesus kneeling in prayer on a rock",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "kneeling",
+    "prayer",
+    "rock",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1657.svg",
+   "thumb": "thumb/SB-MN-1657.webp",
+   "bytes": 67934,
+   "sha256": "7183b493be6c083839cb7e9d1209326d4cd168d4062ee18926610710ac773739"
+  },
+  {
+   "id": "SB-MN-1658",
+   "name": "Jesus holding a child on his lap",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "holding",
+    "child",
+    "lap",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1658.svg",
+   "thumb": "thumb/SB-MN-1658.webp",
+   "bytes": 83871,
+   "sha256": "d51a03b5e6b755c060fcc99012587b1bbecc49fdfce8f2f80e8f2d364aca4023"
+  },
+  {
+   "id": "SB-MN-1659",
+   "name": "Jesus walking on water toward a boat",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "walking",
+    "water",
+    "toward",
+    "boat",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1659.svg",
+   "thumb": "thumb/SB-MN-1659.webp",
+   "bytes": 128069,
+   "sha256": "a53ea4caaa0281f19796055e5e5afd6181f91db23b9e318ef2b673091e5d68a9"
+  },
+  {
+   "id": "SB-MN-1661",
+   "name": "Jesus beside a plain wooden cross at sunrise",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "plain",
+    "wooden",
+    "cross",
+    "sunrise",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1661.svg",
+   "thumb": "thumb/SB-MN-1661.webp",
+   "bytes": 92002,
+   "sha256": "d79683ebb217a0b86e37b0e05d2bac768831606836e9f9b232b0095521c14c0e"
+  },
+  {
+   "id": "SB-MN-1662",
+   "name": "Last Supper table with Jesus and twelve disciples",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "last",
+    "supper",
+    "table",
+    "twelve",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1662.svg",
+   "thumb": "thumb/SB-MN-1662.webp",
+   "bytes": 192507,
+   "sha256": "4bdcc32aa8b862b0b35b3a6d2b7e0c07d8cd066cbda250338e48b76a945e2183"
+  },
+  {
+   "id": "SB-MN-1663",
+   "name": "Jesus with hand raised in blessing",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "hand",
+    "raised",
+    "blessing",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1663.svg",
+   "thumb": "thumb/SB-MN-1663.webp",
+   "bytes": 66921,
+   "sha256": "d1d4de68b5e5741df6b422e0d2253a340612d5e3caad2707a27eb8aafeb412aa"
+  },
+  {
+   "id": "SB-MN-1664",
+   "name": "Virgin Mary praying with veil and rosary",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "virgin",
+    "mary",
+    "praying",
+    "veil",
+    "rosary",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1664.svg",
+   "thumb": "thumb/SB-MN-1664.webp",
+   "bytes": 54708,
+   "sha256": "703419832daaf48170ec70485ac2746e293796edbccffd64323241f91dafab97"
+  },
+  {
+   "id": "SB-MN-1665",
+   "name": "Mary holding the baby Jesus",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "virgin",
+    "mary",
+    "holding",
+    "baby",
+    "jesus",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1665.svg",
+   "thumb": "thumb/SB-MN-1665.webp",
+   "bytes": 64132,
+   "sha256": "94923a675ec1943d953789d50aaec8a7794c00fa7a95a6711d3be34bbfc3befe"
+  },
+  {
+   "id": "SB-MN-1666",
+   "name": "Our Lady of Guadalupe with radiant mandorla rays and stars",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "virgin",
+    "mary",
+    "lady",
+    "guadalupe",
+    "radiant",
+    "mandorla",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1666.svg",
+   "thumb": "thumb/SB-MN-1666.webp",
+   "bytes": 89851,
+   "sha256": "499d1e2b6eb94a52864ae547bf011f44ec3e1a20cf8095d7f26b0beabc9b1eb2"
+  },
+  {
+   "id": "SB-MN-1667",
+   "name": "Pieta Mary holding Jesus",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "virgin",
+    "mary",
+    "pieta",
+    "holding",
+    "jesus",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1667.svg",
+   "thumb": "thumb/SB-MN-1667.webp",
+   "bytes": 97707,
+   "sha256": "86c9f837b112c57e88db2d1947bfb89b1740c95bd1d1d3ff4bb8f9f6dd67ed0c"
+  },
+  {
+   "id": "SB-MN-1668",
+   "name": "Mary with open arms standing on a crescent moon",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "virgin",
+    "mary",
+    "open",
+    "arms",
+    "standing",
+    "crescent",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1668.svg",
+   "thumb": "thumb/SB-MN-1668.webp",
+   "bytes": 62828,
+   "sha256": "63ebfea4d145c3c6362e6a5ee4dccc8aba4b2383bc833ef750d2b0932a39ab16"
+  },
+  {
+   "id": "SB-MN-1669",
+   "name": "Mary statue with roses at her feet",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "virgin",
+    "mary",
+    "statue",
+    "roses",
+    "feet",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1669.svg",
+   "thumb": "thumb/SB-MN-1669.webp",
+   "bytes": 76788,
+   "sha256": "8e14fceccdd014209145d44d180a87e69534991b205052bec02075a13c23dac3"
+  },
+  {
+   "id": "SB-MN-1670",
+   "name": "Immaculate Heart of Mary with roses",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "virgin",
+    "mary",
+    "immaculate",
+    "heart",
+    "roses",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1670.svg",
+   "thumb": "thumb/SB-MN-1670.webp",
+   "bytes": 105160,
+   "sha256": "c90e3a471e89ed64c311bd9c2a7ed49cfe2dda08d6423e02b5a68080bc8b7d0f"
+  },
+  {
+   "id": "SB-MN-1671",
+   "name": "Mary with a halo of twelve stars",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "virgin",
+    "mary",
+    "halo",
+    "twelve",
+    "stars",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1671.svg",
+   "thumb": "thumb/SB-MN-1671.webp",
+   "bytes": 62030,
+   "sha256": "02949e7e45ba32267232b920260195d089f399dea57a1832ad4fa9cd052d4e11"
+  },
+  {
+   "id": "SB-MN-1672",
+   "name": "Mary kneeling at a manger",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "virgin",
+    "mary",
+    "kneeling",
+    "manger",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1672.svg",
+   "thumb": "thumb/SB-MN-1672.webp",
+   "bytes": 67884,
+   "sha256": "45c3cf2aca352545553c439a53f82c24da37651cb7582b2f9ddb4518e0af4e40"
+  },
+  {
+   "id": "SB-MN-1673",
+   "name": "Mary face in profile with veil and halo",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "virgin",
+    "mary",
+    "face",
+    "profile",
+    "veil",
+    "halo",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1673.svg",
+   "thumb": "thumb/SB-MN-1673.webp",
+   "bytes": 29649,
+   "sha256": "84a3304311fff63514fef806b58daca5232b7f898de05562868c01c0c65892c1"
+  },
+  {
+   "id": "SB-MN-1674",
+   "name": "Bald eagle with spread wings in front of a waving American flag",
+   "category": "symbols",
+   "folder": "Patriotic",
+   "tags": [
+    "patriotic",
+    "bald",
+    "eagle",
+    "spread",
+    "wings",
+    "front",
+    "symbols"
+   ],
+   "svg": "svg/Patriotic/SB-MN-1674.svg",
+   "thumb": "thumb/SB-MN-1674.webp",
+   "bytes": 106085,
+   "sha256": "72f19bdf1af11ac816ffaba5b764c61f0c8dc5597938855adb470e4ef814326f"
+  },
+  {
+   "id": "SB-MN-1675",
+   "name": "Waving American flag on a pole",
+   "category": "symbols",
+   "folder": "Patriotic",
+   "tags": [
+    "patriotic",
+    "waving",
+    "american",
+    "flag",
+    "pole",
+    "symbols"
+   ],
+   "svg": "svg/Patriotic/SB-MN-1675.svg",
+   "thumb": "thumb/SB-MN-1675.webp",
+   "bytes": 47658,
+   "sha256": "ea5142402f9b576bc636d92e7e436840dd104ab6f7edf649eb30753a224e0a25"
+  },
+  {
+   "id": "SB-MN-1677",
+   "name": "Statue of Liberty torch and crown rays",
+   "category": "symbols",
+   "folder": "Patriotic",
+   "tags": [
+    "patriotic",
+    "statue",
+    "liberty",
+    "torch",
+    "crown",
+    "rays",
+    "symbols"
+   ],
+   "svg": "svg/Patriotic/SB-MN-1677.svg",
+   "thumb": "thumb/SB-MN-1677.webp",
+   "bytes": 58777,
+   "sha256": "4232fafa74f91c6d644278abc89ffe399364b9cb763a43dbc70e3e6f57c53cdb"
+  },
+  {
+   "id": "SB-MN-1678",
+   "name": "Folded flag triangle with a pair of stars",
+   "category": "symbols",
+   "folder": "Patriotic",
+   "tags": [
+    "patriotic",
+    "folded",
+    "flag",
+    "triangle",
+    "pair",
+    "stars",
+    "symbols"
+   ],
+   "svg": "svg/Patriotic/SB-MN-1678.svg",
+   "thumb": "thumb/SB-MN-1678.webp",
+   "bytes": 24170,
+   "sha256": "5a1c1705c71a826ef0940345e10cb3dc9c599650547506b71f439c1a7e290bb5"
+  },
+  {
+   "id": "SB-MN-1679",
+   "name": "Liberty Bell with a crack",
+   "category": "symbols",
+   "folder": "Patriotic",
+   "tags": [
+    "patriotic",
+    "liberty",
+    "bell",
+    "crack",
+    "text",
+    "symbols"
+   ],
+   "svg": "svg/Patriotic/SB-MN-1679.svg",
+   "thumb": "thumb/SB-MN-1679.webp",
+   "bytes": 38969,
+   "sha256": "562f1e5f86448d83c287ad591cc1ff8fdf25bd011e030e012addbd3539557224"
+  },
+  {
+   "id": "SB-MN-1681",
+   "name": "Stars and stripes shield with oak leaves",
+   "category": "symbols",
+   "folder": "Patriotic",
+   "tags": [
+    "patriotic",
+    "stars",
+    "stripes",
+    "shield",
+    "oak",
+    "leaves",
+    "symbols"
+   ],
+   "svg": "svg/Patriotic/SB-MN-1681.svg",
+   "thumb": "thumb/SB-MN-1681.webp",
+   "bytes": 59266,
+   "sha256": "f9047aae57017e294c021bc63c52d95d43038a5ddaa638d6a5a8ed20bf751ae1"
+  },
+  {
+   "id": "SB-MN-1682",
+   "name": "American flag with a soldier silhouette saluting",
+   "category": "symbols",
+   "folder": "Patriotic",
+   "tags": [
+    "patriotic",
+    "american",
+    "flag",
+    "soldier",
+    "silhouette",
+    "saluting",
+    "symbols"
+   ],
+   "svg": "svg/Patriotic/SB-MN-1682.svg",
+   "thumb": "thumb/SB-MN-1682.webp",
+   "bytes": 85005,
+   "sha256": "50e73e66ad2a8a589623cf1f6a8ca11e3d036109bf5963e3be81289cbb9e4cba"
+  },
+  {
+   "id": "SB-MN-1683",
+   "name": "Eagle and flag over a mountain landscape",
+   "category": "symbols",
+   "folder": "Patriotic",
+   "tags": [
+    "patriotic",
+    "eagle",
+    "flag",
+    "mountain",
+    "landscape",
+    "symbols"
+   ],
+   "svg": "svg/Patriotic/SB-MN-1683.svg",
+   "thumb": "thumb/SB-MN-1683.webp",
+   "bytes": 125459,
+   "sha256": "137c25cd4e640b58e2bfbb6aeae285084081d6ac81c10eef35112bcd5b49d491"
+  },
+  {
+   "id": "SB-MN-1684",
+   "name": "Two interlocking wedding rings with a rose",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "love",
+    "interlocking",
+    "wedding",
+    "rings",
+    "rose",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1684.svg",
+   "thumb": "thumb/SB-MN-1684.webp",
+   "bytes": 44052,
+   "sha256": "3a177bc070c2f759d8a9d1b45ec3274be77381fe375658467ca977b2e60900df"
+  },
+  {
+   "id": "SB-MN-1685",
+   "name": "Heart with a mother and child silhouette",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "love",
+    "heart",
+    "mother",
+    "child",
+    "silhouette",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1685.svg",
+   "thumb": "thumb/SB-MN-1685.webp",
+   "bytes": 46178,
+   "sha256": "ab665cc267693d5246679190b4320bf35a64b4451faf862e7818bd90f0f7ce88"
+  },
+  {
+   "id": "SB-MN-1686",
+   "name": "Family of four holding hands on a beach at sunset",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "love",
+    "four",
+    "holding",
+    "hands",
+    "beach",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1686.svg",
+   "thumb": "thumb/SB-MN-1686.webp",
+   "bytes": 110235,
+   "sha256": "5cc1d0014fa686a8b6cc17522d0ad2b63102a0d1c4ecd4281d7810e3ee02522c"
+  },
+  {
+   "id": "SB-MN-1689",
+   "name": "Father and son fishing from a dock",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "love",
+    "father",
+    "son",
+    "fishing",
+    "dock",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1689.svg",
+   "thumb": "thumb/SB-MN-1689.webp",
+   "bytes": 112756,
+   "sha256": "9245fd2832aa799c7d0930bb2cdb1db30a385cb239c3a68b8896758ef725b271"
+  },
+  {
+   "id": "SB-MN-1690",
+   "name": "Mother rocking a baby in a chair",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "love",
+    "mother",
+    "rocking",
+    "baby",
+    "chair",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1690.svg",
+   "thumb": "thumb/SB-MN-1690.webp",
+   "bytes": 80819,
+   "sha256": "24ffc57805aea92209e7cac303c8f16db72b2e4e3133eaf0260538e694e692fd"
+  },
+  {
+   "id": "SB-MN-1691",
+   "name": "Pair of hearts joined with an infinity loop",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "love",
+    "pair",
+    "hearts",
+    "joined",
+    "infinity",
+    "loop",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1691.svg",
+   "thumb": "thumb/SB-MN-1691.webp",
+   "bytes": 40511,
+   "sha256": "87057195a633036f26102ad991d6662d9494bee859fa39dda4ef0392b4ae3b74"
+  },
+  {
+   "id": "SB-MN-1692",
+   "name": "Grandmother reading a book to a grandchild",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "love",
+    "grandmother",
+    "reading",
+    "book",
+    "grandchild",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-1692.svg",
+   "thumb": "thumb/SB-MN-1692.webp",
+   "bytes": 107916,
+   "sha256": "da1e4adf1ebdcc17f2761e2e8244ad04b8cf4c6962b2902ad933b56878aad889"
+  },
+  {
+   "id": "SB-MN-1700",
+   "name": "Country church with a steeple in a snowy field",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "country",
+    "life",
+    "church",
+    "steeple",
+    "snowy",
+    "field",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1700.svg",
+   "thumb": "thumb/SB-MN-1700.webp",
+   "bytes": 123961,
+   "sha256": "db518c2d5a8bfbe070801da7194c23cca9036cfaaeb901e80bc678da6a316443"
+  },
+  {
+   "id": "SB-MN-1703",
+   "name": "Scarecrow in a cornfield with crows",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "country",
+    "life",
+    "scarecrow",
+    "cornfield",
+    "crows",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1703.svg",
+   "thumb": "thumb/SB-MN-1703.webp",
+   "bytes": 153766,
+   "sha256": "7dda2283aa06cac731384970d4e4eedd93eb92be5bfb97dc19cbc4c4a322233c"
+  },
+  {
+   "id": "SB-MN-1714",
+   "name": "Open Bible with a ribbon bookmark and a cross",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "faith",
+    "symbols",
+    "open",
+    "bible",
+    "ribbon",
+    "bookmark",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1714.svg",
+   "thumb": "thumb/SB-MN-1714.webp",
+   "bytes": 36014,
+   "sha256": "9b7dfdf41ab9e1eeb526a79ee6e327a1fc757e4c9554113cbdd95682d76ed6a3"
+  },
+  {
+   "id": "SB-MN-1715",
+   "name": "Rosary with a crucifix coiled on a prayer book",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "faith",
+    "symbols",
+    "rosary",
+    "crucifix",
+    "coiled",
+    "prayer",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1715.svg",
+   "thumb": "thumb/SB-MN-1715.webp",
+   "bytes": 86994,
+   "sha256": "0f278352b9b8bdc6d81356668c0e558eea2c48697b42ab4653efab56a0398e31"
+  },
+  {
+   "id": "SB-MN-1716",
+   "name": "Chalice and a communion wafer with grapes and wheat",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "faith",
+    "symbols",
+    "chalice",
+    "communion",
+    "wafer",
+    "grapes",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1716.svg",
+   "thumb": "thumb/SB-MN-1716.webp",
+   "bytes": 49976,
+   "sha256": "8b7db24e5c028b59021bc29f6dad4a729a41ef691707f0be3911d210d6dc9b18"
+  },
+  {
+   "id": "SB-MN-1719",
+   "name": "Church window with a cross and rays",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "faith",
+    "symbols",
+    "church",
+    "window",
+    "cross",
+    "rays",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1719.svg",
+   "thumb": "thumb/SB-MN-1719.webp",
+   "bytes": 23869,
+   "sha256": "a38a4a1c6e8a53e7a81fda7265409b1cb86bdf7c07c12124986a86d7f2443be8"
+  },
+  {
+   "id": "SB-MN-1720",
+   "name": "Anchor with a cross and a rope",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "faith",
+    "symbols",
+    "anchor",
+    "cross",
+    "rope",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1720.svg",
+   "thumb": "thumb/SB-MN-1720.webp",
+   "bytes": 31026,
+   "sha256": "368ec6f55dd56b5bf81b04207aa4bdd47509227112e01e56a25db2fa0594b600"
+  },
+  {
+   "id": "SB-MN-1721",
+   "name": "Crown and cross with palm branches",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "faith",
+    "symbols",
+    "crown",
+    "cross",
+    "palm",
+    "branches",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1721.svg",
+   "thumb": "thumb/SB-MN-1721.webp",
+   "bytes": 47109,
+   "sha256": "1a8bba240c7e3c0786a5716e38a8942c33924583fe7500810f333be81fd1a568"
+  },
+  {
+   "id": "SB-MN-1723",
+   "name": "Fish symbol with a cross and waves",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "faith",
+    "symbols",
+    "fish",
+    "symbol",
+    "cross",
+    "waves",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-1723.svg",
+   "thumb": "thumb/SB-MN-1723.webp",
+   "bytes": 45539,
+   "sha256": "f7214ec22abefeaec893867f916d4953afebecec593241f98ac868a4a71c35aa"
+  },
+  {
+   "id": "SB-MN-1724",
+   "name": "Soldier's battle cross with boots, rifle and helmet",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "soldier",
+    "tribute",
+    "battle",
+    "cross",
+    "boots",
+    "rifle",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1724.svg",
+   "thumb": "thumb/SB-MN-1724.webp",
+   "bytes": 68561,
+   "sha256": "dcfe9633cec7bc9acbe70fd0fc821fb0b4501b0e69e16b7a249184112bbb2bc8"
+  },
+  {
+   "id": "SB-MN-1725",
+   "name": "Folded flag with a pair of dog tags and a wreath",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "soldier",
+    "tribute",
+    "folded",
+    "flag",
+    "pair",
+    "dog",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1725.svg",
+   "thumb": "thumb/SB-MN-1725.webp",
+   "bytes": 64359,
+   "sha256": "992ebb07a4ba4237dd11e2ff451b84913fdb6012458f00a4286170d7424002c5"
+  },
+  {
+   "id": "SB-MN-1726",
+   "name": "Soldier saluting in front of a waving flag",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "soldier",
+    "tribute",
+    "saluting",
+    "front",
+    "waving",
+    "flag",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1726.svg",
+   "thumb": "thumb/SB-MN-1726.webp",
+   "bytes": 70495,
+   "sha256": "ae04203c163f88c2b20d840b75f336c87497e580fe01622aa0588d857f24b7ea"
+  },
+  {
+   "id": "SB-MN-1727",
+   "name": "Pair of combat boots beside a helmet and a flag",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "soldier",
+    "tribute",
+    "pair",
+    "combat",
+    "boots",
+    "helmet",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1727.svg",
+   "thumb": "thumb/SB-MN-1727.webp",
+   "bytes": 80278,
+   "sha256": "be83b610699e9b71e6ac8b53551e82ab0095ec1d6c7108e55dc246f7b644c42c"
+  },
+  {
+   "id": "SB-MN-1729",
+   "name": "Soldier kneeling at a cross with a wreath",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "soldier",
+    "tribute",
+    "kneeling",
+    "cross",
+    "wreath",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1729.svg",
+   "thumb": "thumb/SB-MN-1729.webp",
+   "bytes": 71342,
+   "sha256": "2a6ff54157e59f3aa292e9eb631f9c9fc9e314db6472e875c42cb0c0ea4dfcc8"
+  },
+  {
+   "id": "SB-MN-1730",
+   "name": "Bugle with a poppy wreath",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "soldier",
+    "tribute",
+    "bugle",
+    "poppy",
+    "wreath",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1730.svg",
+   "thumb": "thumb/SB-MN-1730.webp",
+   "bytes": 88555,
+   "sha256": "fc7c2c38926aa5f7da1f5f0cdc8ba96af3ecb467057bc71981f686a689ce1a21"
+  },
+  {
+   "id": "SB-MN-1731",
+   "name": "Soldier silhouette at sunset with a flag",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "soldier",
+    "tribute",
+    "silhouette",
+    "sunset",
+    "flag",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1731.svg",
+   "thumb": "thumb/SB-MN-1731.webp",
+   "bytes": 72497,
+   "sha256": "34a55d001882cafaf7af747d499299b12385b85fed431cc130be76bb0df5e36c"
+  },
+  {
+   "id": "SB-MN-1732",
+   "name": "Cross made from rifle and helmet with a rose",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "soldier",
+    "tribute",
+    "cross",
+    "made",
+    "rifle",
+    "helmet",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1732.svg",
+   "thumb": "thumb/SB-MN-1732.webp",
+   "bytes": 48659,
+   "sha256": "612453d01692b5f29feedfea6ff3e85be3473bc21f41271da09e47b892bb24a4"
+  },
+  {
+   "id": "SB-MN-1733",
+   "name": "Military honor guard folding a flag",
+   "category": "military",
+   "folder": "Service",
+   "tags": [
+    "soldier",
+    "tribute",
+    "honor",
+    "guard",
+    "folding",
+    "flag",
+    "military"
+   ],
+   "svg": "svg/Service/SB-MN-1733.svg",
+   "thumb": "thumb/SB-MN-1733.webp",
+   "bytes": 164068,
+   "sha256": "4545dbd742533c074a9f91a3be8aa0eaba7dc6adbc85369cdd9b198030c92a64"
+  },
+  {
+   "id": "SB-MN-1746",
+   "name": "Seagull flying over ocean waves",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "seaside",
+    "seagull",
+    "flying",
+    "ocean",
+    "waves",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1746.svg",
+   "thumb": "thumb/SB-MN-1746.webp",
+   "bytes": 59256,
+   "sha256": "fd9f8916c56eec140f808c9544af64442fa386a286102ac3debe1a61bba20458"
+  },
+  {
+   "id": "SB-MN-1750",
+   "name": "Sea turtle swimming over a coral reef",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "seaside",
+    "sea",
+    "turtle",
+    "swimming",
+    "coral",
+    "reef",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1750.svg",
+   "thumb": "thumb/SB-MN-1750.webp",
+   "bytes": 99001,
+   "sha256": "92c7ed3d1e2081fb3b4627eadbeef1631d4887cfbedbc1480b62a0d55f872756"
+  },
+  {
+   "id": "SB-MN-1753",
+   "name": "Dolphin leaping from the waves",
+   "category": "scenic",
+   "folder": "Scenes",
+   "tags": [
+    "seaside",
+    "dolphin",
+    "leaping",
+    "waves",
+    "scenic"
+   ],
+   "svg": "svg/Scenes/SB-MN-1753.svg",
+   "thumb": "thumb/SB-MN-1753.webp",
+   "bytes": 27371,
+   "sha256": "a955f46b4a59f58dbccd6d536e8986289ddf3aa5fe203794d212a8881e48b552"
+  },
+  {
+   "id": "SB-MN-185",
+   "name": "Bull elk bugling in the mountains",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "bull",
+    "elk",
+    "bugling",
+    "mountains",
+    "emblems",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-185.svg",
+   "thumb": "thumb/SB-MN-185.webp",
+   "bytes": 294123,
+   "sha256": "fd9c9c88dcf56e76146537bee903d6ae6d7b9ee311311d9e844db47bcaf2d5e7"
+  },
+  {
+   "id": "SB-MN-195",
+   "name": "Texas lone star",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "texas",
+    "lone",
+    "star",
+    "emblems",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-195.svg",
+   "thumb": "thumb/SB-MN-195.webp",
+   "bytes": 130064,
+   "sha256": "9bca84ee228f109fdd098be64c5751ead8f58b10b8cd7bf126c9d0f9577ec07d"
+  },
+  {
+   "id": "SB-MN-197",
+   "name": "Shield with cross",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "shield",
+    "cross",
+    "emblems",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-197.svg",
+   "thumb": "thumb/SB-MN-197.webp",
+   "bytes": 88439,
+   "sha256": "213e035ce14b7a800f53a18f8a262a23e3982f18f00b72e867b4402cb1b4ca15"
+  },
+  {
+   "id": "SB-MN-201",
+   "name": "Winged emblem",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "winged",
+    "emblem",
+    "emblems",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-201.svg",
+   "thumb": "thumb/SB-MN-201.webp",
+   "bytes": 101736,
+   "sha256": "e6b6f88e212569c7557d1211b5e813a8841776d20e9fc3e3cb3ade4319f15e65"
+  },
+  {
+   "id": "SB-MN-258",
+   "name": "Horse head",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "horse",
+    "equine",
+    "mane",
+    "ranch",
+    "head",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-258.svg",
+   "thumb": "thumb/SB-MN-258.webp",
+   "bytes": 77743,
+   "sha256": "89f9c388b7e4f0d2e351ef6ee4a1b8ad12d4d567220b74ce2b3748f743e8d6af"
+  },
+  {
+   "id": "SB-MN-259",
+   "name": "Galloping horses",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "galloping",
+    "horses",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-259.svg",
+   "thumb": "thumb/SB-MN-259.webp",
+   "bytes": 217609,
+   "sha256": "bbdf712eb2dc02d9977365597084b91ff46cddfd2189eae04fddc26812a6a1a5"
+  },
+  {
+   "id": "SB-MN-260",
+   "name": "Mare and foal",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "mare",
+    "foal",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-260.svg",
+   "thumb": "thumb/SB-MN-260.webp",
+   "bytes": 260669,
+   "sha256": "cdc26a397a2b5301506d022f97ac838f9d793a40c031b8c5456c5270992cb9c9"
+  },
+  {
+   "id": "SB-MN-261",
+   "name": "Labrador retriever",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "labrador",
+    "retriever",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-261.svg",
+   "thumb": "thumb/SB-MN-261.webp",
+   "bytes": 185036,
+   "sha256": "38e919cf8540162f2af765e4420336985605f51938bc21d3c22ee919b0fe071f"
+  },
+  {
+   "id": "SB-MN-262",
+   "name": "German shepherd",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "german",
+    "shepherd",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-262.svg",
+   "thumb": "thumb/SB-MN-262.webp",
+   "bytes": 180594,
+   "sha256": "21963cef4500c11e6b30ad4106efea0f6f60d4156349730f5b053a4c76481289"
+  },
+  {
+   "id": "SB-MN-263",
+   "name": "Golden retriever",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "golden",
+    "retriever",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-263.svg",
+   "thumb": "thumb/SB-MN-263.webp",
+   "bytes": 187708,
+   "sha256": "b3959d44d6bdc385ee5f5640422c86b6c9751ac838b6c103eb4c1145d1a5db18"
+  },
+  {
+   "id": "SB-MN-264",
+   "name": "Beagle",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "beagle",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-264.svg",
+   "thumb": "thumb/SB-MN-264.webp",
+   "bytes": 190117,
+   "sha256": "a7e3c15016744d2857a416820a2f043f727dacc2937c0a30490b29fff615fe0c"
+  },
+  {
+   "id": "SB-MN-265",
+   "name": "Pit bull",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "pit",
+    "bull",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-265.svg",
+   "thumb": "thumb/SB-MN-265.webp",
+   "bytes": 130686,
+   "sha256": "2339ddcbe04e825b38bce91449e31ca30361e0c7a9d9dd484898e5d4cc53d217"
+  },
+  {
+   "id": "SB-MN-266",
+   "name": "Dachshund",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "dachshund",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-266.svg",
+   "thumb": "thumb/SB-MN-266.webp",
+   "bytes": 144934,
+   "sha256": "77ab3648835bdecc120bd77a62d2187b16716a66e4dedd49e9b3f81a1de53846"
+  },
+  {
+   "id": "SB-MN-267",
+   "name": "Chihuahua",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "chihuahua",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-267.svg",
+   "thumb": "thumb/SB-MN-267.webp",
+   "bytes": 139767,
+   "sha256": "0525c9fcb4c341af26bb4596b2bb771bdef57e3a9d5a2765439994be952c3788"
+  },
+  {
+   "id": "SB-MN-268",
+   "name": "Dog with paw prints",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "dog",
+    "paw",
+    "prints",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-268.svg",
+   "thumb": "thumb/SB-MN-268.webp",
+   "bytes": 175403,
+   "sha256": "d38d37ab648c9d53a64fb965b4b8a2799e9bd853d0e3414ec5f39d2fb69366ea"
+  },
+  {
+   "id": "SB-MN-269",
+   "name": "Dog and cat together",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "dog",
+    "cat",
+    "together",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-269.svg",
+   "thumb": "thumb/SB-MN-269.webp",
+   "bytes": 94596,
+   "sha256": "ceb6e479d7d591ea09444291fb89320b0e86f01a5d5d5f0dd657a1f7dab7aac6"
+  },
+  {
+   "id": "SB-MN-270",
+   "name": "Cat sitting",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "cat",
+    "sitting",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-270.svg",
+   "thumb": "thumb/SB-MN-270.webp",
+   "bytes": 130788,
+   "sha256": "b6130b471ab0f51d3d527ab226e0db3c9800d986692558992dc83636572c7cb1"
+  },
+  {
+   "id": "SB-MN-271",
+   "name": "Cat face",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "cat",
+    "face",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-271.svg",
+   "thumb": "thumb/SB-MN-271.webp",
+   "bytes": 96772,
+   "sha256": "cb81c36a7c3198acc05565131b17ece6355d2eee4a43ccb5940a861fc4cc3877"
+  },
+  {
+   "id": "SB-MN-272",
+   "name": "Kitten",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "kitten",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-272.svg",
+   "thumb": "thumb/SB-MN-272.webp",
+   "bytes": 145194,
+   "sha256": "79bf34a6fce275f301a371a74a51f4694dc614fccd136607f8416920e09e1b72"
+  },
+  {
+   "id": "SB-MN-273",
+   "name": "Longhorn steer",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "longhorn",
+    "steer",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-273.svg",
+   "thumb": "thumb/SB-MN-273.webp",
+   "bytes": 156912,
+   "sha256": "2b7c37b9b66d698eb001fb3b43fe9b9f9bad7fcfdf512dd474e7304c7024931a"
+  },
+  {
+   "id": "SB-MN-274",
+   "name": "Bull",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "bull",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-274.svg",
+   "thumb": "thumb/SB-MN-274.webp",
+   "bytes": 164389,
+   "sha256": "f9877223413c0dc1685243c5fe885d7b3d45888b9fc53d73dd6ae1e8cd685a27"
+  },
+  {
+   "id": "SB-MN-276",
+   "name": "Moose",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "moose",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-276.svg",
+   "thumb": "thumb/SB-MN-276.webp",
+   "bytes": 186048,
+   "sha256": "0fcf62bcd498706f54742d44c600c25612bec4c587e986812dd25fa6223000e5"
+  },
+  {
+   "id": "SB-MN-277",
+   "name": "Bear",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "bear",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-277.svg",
+   "thumb": "thumb/SB-MN-277.webp",
+   "bytes": 177875,
+   "sha256": "c42c6c928b528c9c3956f586b5b9286ade81561001370e2aed53e1e36298cff4"
+  },
+  {
+   "id": "SB-MN-278",
+   "name": "Wolf howling",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wolf",
+    "howling",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-278.svg",
+   "thumb": "thumb/SB-MN-278.webp",
+   "bytes": 110132,
+   "sha256": "320e83c7c962ea2ab8f22665df30d9d19a9bdb63dff1e7bcd09c87c84f4d3263"
+  },
+  {
+   "id": "SB-MN-279",
+   "name": "Owl",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "owl",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-279.svg",
+   "thumb": "thumb/SB-MN-279.webp",
+   "bytes": 143281,
+   "sha256": "48799784ba8722c941f0dc6a9275c14c16f3ab19c37b39c9fc5435f56e410e60"
+  },
+  {
+   "id": "SB-MN-280",
+   "name": "Cardinal on branch",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "cardinal",
+    "branch",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-280.svg",
+   "thumb": "thumb/SB-MN-280.webp",
+   "bytes": 137454,
+   "sha256": "f0ade49d9e059b56dc01971d126fe6e6b6a3f6de41e0dde97e45eb9cf3b120f8"
+  },
+  {
+   "id": "SB-MN-281",
+   "name": "Hummingbird at flower",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "hummingbird",
+    "flower",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-281.svg",
+   "thumb": "thumb/SB-MN-281.webp",
+   "bytes": 150479,
+   "sha256": "e277bec2914fb596b306431e81daa664cc308340f646bceca5c20fca59c67ebb"
+  },
+  {
+   "id": "SB-MN-284",
+   "name": "Pheasant",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "pheasant",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-284.svg",
+   "thumb": "thumb/SB-MN-284.webp",
+   "bytes": 172374,
+   "sha256": "e8efff71f7f7aabe0b44c1e6666c5a5f48500965e645ee45a4036adc2bb98827"
+  },
+  {
+   "id": "SB-MN-285",
+   "name": "Wild turkey",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "wild",
+    "turkey",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-285.svg",
+   "thumb": "thumb/SB-MN-285.webp",
+   "bytes": 260064,
+   "sha256": "21d60100c3b911c9c4a38de6417959f4d858aaf54fbe7ee2f323fdb4cadc1332"
+  },
+  {
+   "id": "SB-MN-286",
+   "name": "Rooster",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "rooster",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-286.svg",
+   "thumb": "thumb/SB-MN-286.webp",
+   "bytes": 131058,
+   "sha256": "d53b64a180d10998889c09eb34b2f48ff247ce58f160bc478ef7ab67c6e01e9c"
+  },
+  {
+   "id": "SB-MN-287",
+   "name": "Largemouth bass",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "largemouth",
+    "bass",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-287.svg",
+   "thumb": "thumb/SB-MN-287.webp",
+   "bytes": 196239,
+   "sha256": "37f87a0e10e54158fc4abd874b18bd425a8161e0d8e3175046987953e72fd304"
+  },
+  {
+   "id": "SB-MN-288",
+   "name": "Trout",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "trout",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-288.svg",
+   "thumb": "thumb/SB-MN-288.webp",
+   "bytes": 114435,
+   "sha256": "f435189bee1cc9c20638149b2147e03f290cbca12ad4063b71f7ee93aea14ea9"
+  },
+  {
+   "id": "SB-MN-289",
+   "name": "Lion",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "lion",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-289.svg",
+   "thumb": "thumb/SB-MN-289.webp",
+   "bytes": 129063,
+   "sha256": "e73fcee55a49f719440262acb29ddf2103f2fc9da39f91b261d72bc155c879b8"
+  },
+  {
+   "id": "SB-MN-292",
+   "name": "Rabbit",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "rabbit",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-292.svg",
+   "thumb": "thumb/SB-MN-292.webp",
+   "bytes": 139447,
+   "sha256": "5b553ee8f222b18098d6dfbee3d782a5d4b8d6ee25a8f2073af1336b67ed8fb0"
+  },
+  {
+   "id": "SB-MN-309",
+   "name": "Child with angel behind",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "child",
+    "angel",
+    "behind",
+    "babies",
+    "children",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-309.svg",
+   "thumb": "thumb/SB-MN-309.webp",
+   "bytes": 181064,
+   "sha256": "cde60759904bade621aa7845542eb80265ba22f6f1d89cb8393add461dbe30af"
+  },
+  {
+   "id": "SB-MN-315",
+   "name": "Jesus holding a lantern",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "holding",
+    "lantern",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-315.svg",
+   "thumb": "thumb/SB-MN-315.webp",
+   "bytes": 126016,
+   "sha256": "b9caaea60988be81fc281ab29187d3fe4658ac9e29a560f88c9192af7c300429"
+  },
+  {
+   "id": "SB-MN-321",
+   "name": "Cross with sunrays",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "cross",
+    "sunrays",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-321.svg",
+   "thumb": "thumb/SB-MN-321.webp",
+   "bytes": 65798,
+   "sha256": "608cdc0ffc6bf2cd53e4be990123983d3ddf52d31f50d40eb9a156b5156db830"
+  },
+  {
+   "id": "SB-MN-324",
+   "name": "Budded cross",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "budded",
+    "cross",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-324.svg",
+   "thumb": "thumb/SB-MN-324.webp",
+   "bytes": 74738,
+   "sha256": "df483a88359520d7040f0d7f4b2aecfc879254ed70e49cc28433b061e6ee4c41"
+  },
+  {
+   "id": "SB-MN-328",
+   "name": "Celtic cross with knotwork",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "celtic",
+    "cross",
+    "knotwork",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-328.svg",
+   "thumb": "thumb/SB-MN-328.webp",
+   "bytes": 112203,
+   "sha256": "13409fbc04a6e30f3c500e1cb3f99ab59b2d400a287d26ebeaf14878ff687bd3"
+  },
+  {
+   "id": "SB-MN-331",
+   "name": "Our Lady of Lourdes",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "lady",
+    "lourdes",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-331.svg",
+   "thumb": "thumb/SB-MN-331.webp",
+   "bytes": 168480,
+   "sha256": "59f7907da3316ef06fc07a008234f9aed5e3675fdab7158546379ef56379813a"
+  },
+  {
+   "id": "SB-MN-334",
+   "name": "Saint Joseph with lily",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "saint",
+    "joseph",
+    "lily",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-334.svg",
+   "thumb": "thumb/SB-MN-334.webp",
+   "bytes": 124919,
+   "sha256": "c6b1d00b31c205f8b5246d088ecc6ffc491a6c3ffd1e5cbf82a85890ec6f2b43"
+  },
+  {
+   "id": "SB-MN-337",
+   "name": "Saint Rita",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "saint",
+    "rita",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-337.svg",
+   "thumb": "thumb/SB-MN-337.webp",
+   "bytes": 162654,
+   "sha256": "457605633f2fdf9aa68fb7d64ad716ee724e6e37c820ac5621dfcc6c07df69c9"
+  },
+  {
+   "id": "SB-MN-340",
+   "name": "Saint Benedict medal",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "saint",
+    "benedict",
+    "medal",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-340.svg",
+   "thumb": "thumb/SB-MN-340.webp",
+   "bytes": 160596,
+   "sha256": "6379ecf678d2aa655d2ee0bbb49379ad66d7b28435d3fe45eb76e6f772a4855d"
+  },
+  {
+   "id": "SB-MN-343",
+   "name": "Angel with harp",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angel",
+    "harp",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-343.svg",
+   "thumb": "thumb/SB-MN-343.webp",
+   "bytes": 161619,
+   "sha256": "88e9e4248891e8de4a68abab4fff6274ba2dfd6a9748deb1d4da776bc5236689"
+  },
+  {
+   "id": "SB-MN-346",
+   "name": "Angel with flowers",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "angel",
+    "flowers",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-346.svg",
+   "thumb": "thumb/SB-MN-346.webp",
+   "bytes": 165132,
+   "sha256": "b96cf26386b4a6b13080544f53f6f9d365469778467f0e3b6b34027051a0676b"
+  },
+  {
+   "id": "SB-MN-365",
+   "name": "Buffalo head",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "buffalo",
+    "head",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-365.svg",
+   "thumb": "thumb/SB-MN-365.webp",
+   "bytes": 158736,
+   "sha256": "1ddf1099ec64d770d370c5507cc89c4bd863a40fd635ecf71eef27503d8ee51d"
+  },
+  {
+   "id": "SB-MN-366",
+   "name": "Bear cub",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "bear",
+    "cub",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-366.svg",
+   "thumb": "thumb/SB-MN-366.webp",
+   "bytes": 184335,
+   "sha256": "abd5f823b63b39e1968874b03eb275e906484583711325c4d1c3ac1d6808891e"
+  },
+  {
+   "id": "SB-MN-367",
+   "name": "Red fox sitting",
+   "category": "animals",
+   "folder": "Wildlife",
+   "tags": [
+    "red",
+    "fox",
+    "sitting",
+    "animals"
+   ],
+   "svg": "svg/Wildlife/SB-MN-367.svg",
+   "thumb": "thumb/SB-MN-367.webp",
+   "bytes": 135768,
+   "sha256": "a101a110df3dcfca4d2ebeaa9162a586ba979c1ccd48b1e303d73103149c7ebc"
+  },
+  {
+   "id": "SB-MN-404",
+   "name": "Baby Jesus with lamb",
+   "category": "family",
+   "folder": "Family",
+   "tags": [
+    "baby",
+    "jesus",
+    "lamb",
+    "babies",
+    "children",
+    "family"
+   ],
+   "svg": "svg/Family/SB-MN-404.svg",
+   "thumb": "thumb/SB-MN-404.webp",
+   "bytes": 110981,
+   "sha256": "238a3a88a75a9ae387281cb49ae1cc2bd5b73d7c6d126e4576098dfd4487fbd4"
+  },
+  {
+   "id": "SB-MN-429",
+   "name": "Heart with roses",
+   "category": "symbols",
+   "folder": "Family",
+   "tags": [
+    "heart",
+    "roses",
+    "memorial",
+    "symbols"
+   ],
+   "svg": "svg/Family/SB-MN-429.svg",
+   "thumb": "thumb/SB-MN-429.webp",
+   "bytes": 143590,
+   "sha256": "7b1262b3c7406b4d21eb6680509a37bf7ee154ade0ba8c4d0fafd0db9a1dd6ca"
+  },
+  {
+   "id": "SB-MN-441",
+   "name": "Jesus knocking at a door",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "jesus",
+    "knocking",
+    "door",
+    "faith",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-441.svg",
+   "thumb": "thumb/SB-MN-441.webp",
+   "bytes": 173599,
+   "sha256": "076dd5282f7a675450e0212a4cb6c6ca3ffe71bc6d0a5205eff75747cc93fcf5"
+  },
+  {
+   "id": "SB-MN-445",
+   "name": "Nativity stable with star and light",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "nativity",
+    "stable",
+    "star",
+    "light",
+    "faith",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-445.svg",
+   "thumb": "thumb/SB-MN-445.webp",
+   "bytes": 212799,
+   "sha256": "8daeb9ed41e61589495f932978759832cabc906ed578c1ac85c46ee540bd4303"
+  },
+  {
+   "id": "SB-MN-448",
+   "name": "Noah's rainbow over the ark",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "noah",
+    "rainbow",
+    "ark",
+    "faith",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-448.svg",
+   "thumb": "thumb/SB-MN-448.webp",
+   "bytes": 237580,
+   "sha256": "05b218e747d98b91cff6c7d02437a75ca84198d4c593e159c856166ab49f2a36"
+  },
+  {
+   "id": "SB-MN-451",
+   "name": "Man kneeling in prayer at a cross",
+   "category": "religious",
+   "folder": "Religious",
+   "tags": [
+    "man",
+    "kneeling",
+    "prayer",
+    "cross",
+    "faith",
+    "religious"
+   ],
+   "svg": "svg/Religious/SB-MN-451.svg",
+   "thumb": "thumb/SB-MN-451.webp",
+   "bytes": 135040,
+   "sha256": "19175d43b4cad9452ca5626061c37bf8f4f809baa4f2a72ff411e9da440e36e9"
+  }
+ ]
+}
