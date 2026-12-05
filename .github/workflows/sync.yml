@@ -1,0 +1,25 @@
+# Downloads any design in sources.csv that isn't here yet, checks it, and updates catalog.json.
+name: Sync art
+on:
+  push:
+    paths: ['sources.csv', 'scripts/sync.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Official CC0 license text
+        run: curl -fsSL https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt -o LICENSE || true
+      - run: python scripts/sync.py
+      - name: Commit new art
+        run: |
+          git config user.name "monuclip-art sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Sync art: $(python -c 'import json;print(json.load(open("catalog.json"))["count"])') designs"
+          git push
