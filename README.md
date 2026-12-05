@@ -12,6 +12,8 @@ Free sandblast stencil art for monuments: line art with closed shapes, ready to 
 | `thumb/` | small previews |
 | `catalog.json` | the list the programs read (only designs that pass the checks below) |
 | `held.json`, `HELD.md` | designs held back from the list, and why (their files stay in `svg/` and `thumb/`) |
+| `granites/<stone>/` | seamless 12 in granite fills for proofs: `polish.jpg`, `frost.jpg`, `rough.jpg` (2048 px), two rock-pitch strips `pitch-h.jpg` (2048 x 256, 24 x 3 in, for a pitched top edge) and `pitch-v.jpg` (256 x 2048, 3 x 24 in, for pitched sides), and `granite.json` (display name, tile size, and a `pitching` block giving each strip's true size). The strips sit outside `finishes` so older readers ignore them. Folder names are lowercase with dashes, e.g. `india-red`. |
+| `granites/index.json` | the list of granite fills (files, sizes, SHA-256); rebuild with `python3 scripts/build_granite_index.py` |
 | `scripts/` | `sync.py` (fills the repo and writes the list), `measure.py` (measures each design), `rules.py` (the size and check rules), `metrics.json` (what was measured), `hold.json` (designs held by hand), `despeckle.py` + `cleaned.json` (specks removed from repo copies) |
 | `sources.csv` | where each design comes from (the sync job fills `svg/` and `thumb/` from it) |
 
