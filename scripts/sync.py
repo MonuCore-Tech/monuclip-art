@@ -67,6 +67,19 @@ def main():
                 problems.append(problem)
             if n % 50 == 0:
                 print(f"{n}/{len(rows)} checked, {len(problems)} problem(s)", flush=True)
+    # Keep designs that live only in this repo ("source": "repo", e.g. svg/Ornaments/) and any extra
+    # fields (sizes etc.) already in catalog.json, so a sync never drops them.
+    try:
+        prev = json.load(open(os.path.join(ROOT, "catalog.json"), encoding="utf-8")).get("items", [])
+    except Exception:
+        prev = []
+    prev_by_id = {p["id"]: p for p in prev}
+    for it in items:
+        for k, v in prev_by_id.get(it["id"], {}).items():
+            it.setdefault(k, v)
+    ids = {it["id"] for it in items}
+    items += [p for p in prev if p.get("source") == "repo" and p["id"] not in ids
+              and os.path.exists(os.path.join(ROOT, p["svg"]))]
     catalog = {
         "name": "MonuClip stencil art", "license": "CC0-1.0",
         "updated": time.strftime("%Y-%m-%d"), "count": len(items),

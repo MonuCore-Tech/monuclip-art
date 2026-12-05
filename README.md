@@ -8,11 +8,14 @@ Free sandblast stencil art for monuments: line art with closed shapes, ready to 
 | Folder | What's in it |
 |---|---|
 | `svg/<subject>/` | the stencil art, one SVG per design |
+| `svg/Ornaments/` | corners (left/right mirror pairs), panel borders and frames, top-of-die flourishes; made in this repo, not synced |
 | `thumb/` | small previews |
 | `catalog.json` | the list the programs read |
 | `sources.csv` | where each design comes from (the sync job fills `svg/` and `thumb/` from it) |
 
 Check line widths and specks after scaling art to fit; MonuShop does this when the art comes in.
+
+Ornament entries also carry `intendedHeightIn` (the size the art is cut-ready at), `lineWidthIn` (thinnest line at that size) and `minHeightIn` (smallest height where the thinnest line is still 0.09 in). Corner entries name their mirror twin in `pair`.
 
 Organisation emblems (fraternal orders, service seals, scouting) are not published here.
 
