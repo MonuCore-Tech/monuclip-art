@@ -1,7 +1,7 @@
 {
  "name": "MonuClip granite fills",
  "license": "CC0-1.0",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "count": 38,
  "base": "https://cdn.jsdelivr.net/gh/MonuCore-Tech/monuclip-art@main/",
  "items": [
@@ -19,20 +19,20 @@
     },
     "frost": {
      "file": "granites/africa-impala/frost.jpg",
-     "bytes": 810292,
-     "sha256": "9b31e82f98719ef204711a506293a4213726c366c069cf919799300b08426d48"
+     "bytes": 1175383,
+     "sha256": "8bc64bbd6c821c498048a7bdcaf30ff1e2ff9b874ef352d06b85ed83e1849344"
     },
     "rough": {
      "file": "granites/africa-impala/rough.jpg",
-     "bytes": 1262124,
-     "sha256": "6cbbdf2e83b84096650c770f4def6b8cee975ac2b7523736ee845e04d9da7212"
+     "bytes": 1182891,
+     "sha256": "0ef306500e341174fdcbc41e73be3ec5cd8f72a69ba2dea50a4b6f04f08d4bf2"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/africa-impala/pitch-h.jpg",
-     "bytes": 223360,
-     "sha256": "5d30ef34b2836e443bd95ee83a36c19a86bfa975a59eb7a54b14e965408327a7",
+     "bytes": 201080,
+     "sha256": "224081273415be1c3e6e460b10307c2edf1c194c8b1175919a7c00a3cfecd06b",
      "inches": [
       24,
       3
@@ -40,8 +40,8 @@
     },
     "v": {
      "file": "granites/africa-impala/pitch-v.jpg",
-     "bytes": 232666,
-     "sha256": "7e44eb4c5218247a1e9a22f632845b59d1e5b2e4970b7857dc8794e82f7bcfdf",
+     "bytes": 209732,
+     "sha256": "06c80363b966731d92a659fc3c904497b897a5e4c4d88443256799d4d5f8f4a5",
      "inches": [
       3,
       24
@@ -63,20 +63,20 @@
     },
     "frost": {
      "file": "granites/american-black/frost.jpg",
-     "bytes": 719854,
-     "sha256": "28267280c8704dbbecb8286a40c26acf1b62a10d7b9ebd5a08e38fc89e819402"
+     "bytes": 1103030,
+     "sha256": "35a26b6d06f035ca69c46379f33f66c91a515899507fad60744b5677d81b1382"
     },
     "rough": {
      "file": "granites/american-black/rough.jpg",
-     "bytes": 1262737,
-     "sha256": "0a19cd546392334041449c073ba2511cbfe0c5b7f6aae9c9c9f1236252f9d89f"
+     "bytes": 1182114,
+     "sha256": "8a2dd14d98bc582ee3461e2569fec3db134096cb19594bb74658fbf01e4d4fdd"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/american-black/pitch-h.jpg",
-     "bytes": 215270,
-     "sha256": "efeee0f21a9fb4dcbe6f94e2a3b750fe7eee3f456e19b2d3620bcc992b027db6",
+     "bytes": 194766,
+     "sha256": "87520130cc293a976c60b49096b5558404dc125928f3ec78fd4619b172421fe4",
      "inches": [
       24,
       3
@@ -84,8 +84,8 @@
     },
     "v": {
      "file": "granites/american-black/pitch-v.jpg",
-     "bytes": 216794,
-     "sha256": "7c262db2a50d8981f8f4c30a916882ebf6efcaebd5560933f45adf398c2450c3",
+     "bytes": 195706,
+     "sha256": "a218111a2b82f2e2f46682b06f5d0584bbc68f4694b9935dbfd7c2e18c521442",
      "inches": [
       3,
       24
@@ -107,20 +107,20 @@
     },
     "frost": {
      "file": "granites/bahama-blue/frost.jpg",
-     "bytes": 1251920,
-     "sha256": "a90568aef145d2650c73f99ddfeb949ed97c12ffdd2a73fb5745f921a4191a31"
+     "bytes": 1548164,
+     "sha256": "66a576daa62cc60f07b70635c2d0c94a8258993423bbd22c1085c4d2733675b9"
     },
     "rough": {
      "file": "granites/bahama-blue/rough.jpg",
-     "bytes": 1507974,
-     "sha256": "a0bf255fdb2785195ffa3d423304788bdb05ab9505bae3e03f5284eaa11f041c"
+     "bytes": 1406574,
+     "sha256": "e12adbb7a3775103b51a2c1539aefb1f8aee78e527ffe5ba6a7c44f790100436"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/bahama-blue/pitch-h.jpg",
-     "bytes": 256702,
-     "sha256": "cb4013a1bf6afd7c59d1d10ef9d743e4b27679bbbb3662b0a96119f33855d3ed",
+     "bytes": 230376,
+     "sha256": "a4b3fc84f25f458330ed8e5e8d93a0ba6f68e2c74b6f8df781a4cd24d0856743",
      "inches": [
       24,
       3
@@ -128,8 +128,8 @@
     },
     "v": {
      "file": "granites/bahama-blue/pitch-v.jpg",
-     "bytes": 255463,
-     "sha256": "17c44bc8cd0763de4cbff9b46a5b270bf337297aeb0fa1d159d15b0e231a7ea5",
+     "bytes": 228174,
+     "sha256": "59594c48c099e802c640d81dd5849864f3b0828223c06e3f1fea2233d81fe69f",
      "inches": [
       3,
       24
@@ -151,20 +151,20 @@
     },
     "frost": {
      "file": "granites/barre-grey/frost.jpg",
-     "bytes": 1299050,
-     "sha256": "cbda1d4e88b70c0439ed9d2851ca5281534c59cc3b62ff42478a6e1ce620d05e"
+     "bytes": 1506136,
+     "sha256": "d5ac21537dfe3480e6048804c3910a1ea7e8205a7eb7db10197cf3bb7736c44e"
     },
     "rough": {
      "file": "granites/barre-grey/rough.jpg",
-     "bytes": 1538296,
-     "sha256": "6f621845e09ac2bc00dea2772a465975a2714d8cbdc33fde0773f375a8d11591"
+     "bytes": 1443949,
+     "sha256": "e6420e9b61d943f49547865951e2048af83005c91acebf0abc6aa15bfccc6d14"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/barre-grey/pitch-h.jpg",
-     "bytes": 277585,
-     "sha256": "48a396e60fe660005620ef6cb32ce3c2bd2616742ceba7987d1a6959966d3b20",
+     "bytes": 249501,
+     "sha256": "5d62a661a26d43d5b5c84cf48accd101f77a4231bed653fc772efe1bcc6c7845",
      "inches": [
       24,
       3
@@ -172,8 +172,8 @@
     },
     "v": {
      "file": "granites/barre-grey/pitch-v.jpg",
-     "bytes": 283639,
-     "sha256": "c8e7a5a3d8d96bd089af12ab4838b747dc9d1289df7fcd7a3f0f464ef398488c",
+     "bytes": 252850,
+     "sha256": "f2a3f412408453af562dcdb7d4df9de374a1877e3496d7f0e65d1eb1633b1aee",
      "inches": [
       3,
       24
@@ -195,20 +195,20 @@
     },
     "frost": {
      "file": "granites/bianco-carrara/frost.jpg",
-     "bytes": 223858,
-     "sha256": "6e03b8c228889f87ac59ec7f44d1c452ab23ea01771a53c465de3f0a4ff59ed6"
+     "bytes": 222642,
+     "sha256": "1ac872dbc9ce3d5ecb10656e7e795214ac036ee37a030098bcadc0fdcbd0eb04"
     },
     "rough": {
      "file": "granites/bianco-carrara/rough.jpg",
-     "bytes": 884139,
-     "sha256": "4924103eafa9b3285a71c465f5b97b548b025fc19e66855a5205d7c15ab78754"
+     "bytes": 763995,
+     "sha256": "71d1236bdeff8013e2d1b1cffbac524a717b4d032d5d25c282f8348e1ce2a610"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/bianco-carrara/pitch-h.jpg",
-     "bytes": 141925,
-     "sha256": "2e4cda6b0fa5c4e1af8a77314c8d900acc8a8f168350a4edef08770b8c13bf9f",
+     "bytes": 114848,
+     "sha256": "769dd5056a325743495bbd0023a47688ef69f9a5597bb47aa18778fd81f46f29",
      "inches": [
       24,
       3
@@ -216,8 +216,8 @@
     },
     "v": {
      "file": "granites/bianco-carrara/pitch-v.jpg",
-     "bytes": 145647,
-     "sha256": "a6692a9c024382127c767afd18dfa7bfcf6cad2dd011287c8cd2d47c5500289f",
+     "bytes": 120420,
+     "sha256": "94b8909ad4878d27fba8b1586f2e5844765c9f683de5b46fe53bfa46a08fde99",
      "inches": [
       3,
       24
@@ -239,20 +239,20 @@
     },
     "frost": {
      "file": "granites/black-galaxy/frost.jpg",
-     "bytes": 560087,
-     "sha256": "ac4d86fc632d148c77f3e51faab1140c126a4a2eb8c58dad2e820ba69b17b724"
+     "bytes": 908151,
+     "sha256": "adfd26d76cdef9be49bb2808562399f48690cdea92b976df5568ed61b7b9a71a"
     },
     "rough": {
      "file": "granites/black-galaxy/rough.jpg",
-     "bytes": 1391812,
-     "sha256": "fe787d69722c550e99e59bd07718afbf3fd9864e4d0bf27e340af115abf706cf"
+     "bytes": 1292633,
+     "sha256": "fda859afd54c8ea08ed4b0b650016160f83a621f97b1cc4e88ba4de594b770a2"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/black-galaxy/pitch-h.jpg",
-     "bytes": 260907,
-     "sha256": "d7ffd2e65806335a66be1936e0489c3aeb995462f21f2b5bb659b55e4f1dcd81",
+     "bytes": 235552,
+     "sha256": "4cc87c8636680168f9f6cae0baa61611cedfee50fcda200b3ce0bd5a0296bdf4",
      "inches": [
       24,
       3
@@ -260,8 +260,8 @@
     },
     "v": {
      "file": "granites/black-galaxy/pitch-v.jpg",
-     "bytes": 243960,
-     "sha256": "b9885fe7281a8d849a98bc932536ba7c5644fe350f89102c98311dfc37c0abdc",
+     "bytes": 220424,
+     "sha256": "c7a66c5f4702960aaf8c18587d415620468f8c8f5e151c6df6002c0ca2e136a4",
      "inches": [
       3,
       24
@@ -283,20 +283,20 @@
     },
     "frost": {
      "file": "granites/blue-pearl/frost.jpg",
-     "bytes": 1061766,
-     "sha256": "ab00b5c29b11a6d944fdd2e09cc6c19f524794e61f0f687a40238120f5452086"
+     "bytes": 1337081,
+     "sha256": "73f96b5a9b4749814ed8664781712e0170c6698cd9885591656be7b3c83334cd"
     },
     "rough": {
      "file": "granites/blue-pearl/rough.jpg",
-     "bytes": 1568247,
-     "sha256": "be2febc0d88bfe46ad0badced4e32a073d67d831c1f2130c6c45532513fb07e0"
+     "bytes": 1458147,
+     "sha256": "8469b64810ac3e90d07ba8f2d18b2f12a21cb3d4712fb5d0f154beac5ffa160a"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/blue-pearl/pitch-h.jpg",
-     "bytes": 264739,
-     "sha256": "6b1082a0ffbce0987c795aafbbfdbb859660f0217e18f5ed6ef25553a3ec239e",
+     "bytes": 238787,
+     "sha256": "a17183ef9e6373e72b9017486126973a4b14fe7cedc7b694000b1c760bc160d3",
      "inches": [
       24,
       3
@@ -304,8 +304,8 @@
     },
     "v": {
      "file": "granites/blue-pearl/pitch-v.jpg",
-     "bytes": 263482,
-     "sha256": "932bacebe75a4d2afb80ca4af14aa01b8965260e9f145b88febc8578dc91e839",
+     "bytes": 237129,
+     "sha256": "7f2b2cd56a0d7db2367e5fd5f36e00cb4ca5aee56105b5cc3be596f5d93b55bc",
      "inches": [
       3,
       24
@@ -327,20 +327,20 @@
     },
     "frost": {
      "file": "granites/butterfly-blue/frost.jpg",
-     "bytes": 766475,
-     "sha256": "e1b9960b03ff343a21a0ca4889ddc3a1c73adce1ce1e7bb99cf1f6fa65d38e7d"
+     "bytes": 1139235,
+     "sha256": "c35e9810c73cd077acaa7a83a1ee3604c70c171cc976dd8a04d5cd8a39e38c96"
     },
     "rough": {
      "file": "granites/butterfly-blue/rough.jpg",
-     "bytes": 1562082,
-     "sha256": "f502af33453cc0501dec98284382228cb50906cde505ba8e5a6f235fc0fd2fcd"
+     "bytes": 1447996,
+     "sha256": "75417f8fb0e6c19ffda3a1d537ae435c4535de740ad36906d10285910d5fd98f"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/butterfly-blue/pitch-h.jpg",
-     "bytes": 252967,
-     "sha256": "1933663131715f5b169592dda7ceef3da9200af004997c74d8424dd9b201f757",
+     "bytes": 227873,
+     "sha256": "10ac0918d0fc53349a226e727df78e32c9c8f0a4919f1b4dadc1c9166c33c497",
      "inches": [
       24,
       3
@@ -348,8 +348,8 @@
     },
     "v": {
      "file": "granites/butterfly-blue/pitch-v.jpg",
-     "bytes": 269094,
-     "sha256": "30fd3e094ce4ee3f3bc33fa76be3d5d30501f3cc80f15375393237826acb6790",
+     "bytes": 242163,
+     "sha256": "4ceaf11f1ba727d102f32bf870b3407841a173b09515caf3a68fd50516976a92",
      "inches": [
       3,
       24
@@ -371,20 +371,20 @@
     },
     "frost": {
      "file": "granites/cats-eye/frost.jpg",
-     "bytes": 1144723,
-     "sha256": "77b4cc29c4243252d8a228ebec73f64c7be79cd7f55a7695f2b39b0601f5deea"
+     "bytes": 1500562,
+     "sha256": "836623a1acedd1cec79761c27a507eb78cc7f38adb5ee507014088386ae9d99b"
     },
     "rough": {
      "file": "granites/cats-eye/rough.jpg",
-     "bytes": 1836432,
-     "sha256": "2539339dcddb05db93c4a58393548086c9b8bb9bb0925305f5d9d4b2cf9c3ad5"
+     "bytes": 1706204,
+     "sha256": "22a0f2ea1a25f1d59307ba4df7d0bda5cc0bea5c5e944457ea2c7da8a6afdb12"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/cats-eye/pitch-h.jpg",
-     "bytes": 324851,
-     "sha256": "f3429dcbc248596709ffa6a9c5c705eed2bc3e0dc600c6bde24584abef5258ec",
+     "bytes": 293879,
+     "sha256": "b3c9f98988f3104718ffa69f1f5ed091ae5423144cda537b38d7b78ba9e83c61",
      "inches": [
       24,
       3
@@ -392,8 +392,8 @@
     },
     "v": {
      "file": "granites/cats-eye/pitch-v.jpg",
-     "bytes": 326153,
-     "sha256": "daea63367a3a4842347ee8b59011706e14cb1e86f0e05af7945da195c5d0f491",
+     "bytes": 294144,
+     "sha256": "1594bb53f305ea978170d8417a85a172cc14de5c7d97868424c08d2aa0aafdf3",
      "inches": [
       3,
       24
@@ -415,20 +415,20 @@
     },
     "frost": {
      "file": "granites/china-bohus/frost.jpg",
-     "bytes": 868916,
-     "sha256": "11ec3052273dc86c41882508fc15bf97109c1f708bc8872b45c0e668c33ba5fa"
+     "bytes": 1298911,
+     "sha256": "e8acf23faf552dcbaa545fb2b287801e819d8ae54c48067c9df0cf5a433a9a26"
     },
     "rough": {
      "file": "granites/china-bohus/rough.jpg",
-     "bytes": 1555252,
-     "sha256": "24834a010b1b0ea15d9c14b5137389b3fc469e8adc93641130baf6f4a7df0065"
+     "bytes": 1434835,
+     "sha256": "613a32281b241c6d2f52f811079bec232fff4202c203de6603ac80f771de31b5"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/china-bohus/pitch-h.jpg",
-     "bytes": 284417,
-     "sha256": "97ef64b169b1d44bdbcbad8062897e6a5974415a7295200fecfa54ca12fcdb11",
+     "bytes": 256470,
+     "sha256": "5b3f97915357b207ec0112e29bdd56f5d3a73d41d523a9aa14fb324e94b42109",
      "inches": [
       24,
       3
@@ -436,8 +436,8 @@
     },
     "v": {
      "file": "granites/china-bohus/pitch-v.jpg",
-     "bytes": 295523,
-     "sha256": "5a6764e784f77e9d5cdb45f7fe1c939ab6dd6a0b49c7139140baf704be9f0e6f",
+     "bytes": 265602,
+     "sha256": "fd849564f3b67dd00c9c75863d72ca71cd046c5e29b3c3e0d6a148e51843537e",
      "inches": [
       3,
       24
@@ -459,20 +459,20 @@
     },
     "frost": {
      "file": "granites/china-impala/frost.jpg",
-     "bytes": 1170025,
-     "sha256": "f09df52ad3616e688adeb8e6c64760a52bedb95cc609ca28f2445ff113bb408a"
+     "bytes": 1462320,
+     "sha256": "b4b6ce010d2dae6d33a14c803a234d77df673827e97aae44e8ff4d72bda6fe8f"
     },
     "rough": {
      "file": "granites/china-impala/rough.jpg",
-     "bytes": 1436517,
-     "sha256": "ac4ff0261ee50ff04c05054d4c6d74af96c22e9933698f373ac6dc072441459c"
+     "bytes": 1351634,
+     "sha256": "9a5f1d89139d6cfd72076b9f2ab26f711a8496a52b282df4368f9fcb36f589cb"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/china-impala/pitch-h.jpg",
-     "bytes": 248790,
-     "sha256": "743444573471d445fa9b227ee90537b40c43e6c278681d4bfbbf8de7791562be",
+     "bytes": 223518,
+     "sha256": "0b449d61ac797e0f35bffbb250a4500311c24c406a7214305522aa8e8373910b",
      "inches": [
       24,
       3
@@ -480,8 +480,8 @@
     },
     "v": {
      "file": "granites/china-impala/pitch-v.jpg",
-     "bytes": 254515,
-     "sha256": "c9c1ef615255479fd39ceb9528a22d1acc87b60443b5fe094ff969d733568894",
+     "bytes": 228590,
+     "sha256": "2953f900861ba7f317384b7bf6930b96594758c5b6968e47ef589030914471ab",
      "inches": [
       3,
       24
@@ -503,20 +503,20 @@
     },
     "frost": {
      "file": "granites/coarse-grey/frost.jpg",
-     "bytes": 1126629,
-     "sha256": "198f0cb4763668cf0be12c9ec79a2851fbdfc5d98bec3a2a8fd1190fb1105028"
+     "bytes": 1382776,
+     "sha256": "677a438172fbf55bada78f8ea5a82f84e6fa87d6647e78a94030c19b3200db87"
     },
     "rough": {
      "file": "granites/coarse-grey/rough.jpg",
-     "bytes": 1605195,
-     "sha256": "0ad0efbf724554d306e7bde37864ccc3608643f59ce17c2490dedda4618a4c2e"
+     "bytes": 1514410,
+     "sha256": "f40c9be531a1a3f7338bcbbc99438d738e57405e9e77211f0437e1981f823b14"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/coarse-grey/pitch-h.jpg",
-     "bytes": 301583,
-     "sha256": "86a898b30af38e6b0a837c622607476375d1c53aa56ec587f30566cb925f391c",
+     "bytes": 272360,
+     "sha256": "c345c1ad3ed11ce4f4281604804ad581fb52836b3eab4707d257d3fa80f26b70",
      "inches": [
       24,
       3
@@ -524,8 +524,8 @@
     },
     "v": {
      "file": "granites/coarse-grey/pitch-v.jpg",
-     "bytes": 289292,
-     "sha256": "7b17b4102a2f26e5e70da4e0b083aad853acf5a5a7d82f9d191bf1500dddbe8b",
+     "bytes": 260496,
+     "sha256": "3c6594d667a44f682bb265e8c635cd65e246a233c0bb6b0c45ef82c8ae18050a",
      "inches": [
       3,
       24
@@ -547,20 +547,20 @@
     },
     "frost": {
      "file": "granites/crystal-white/frost.jpg",
-     "bytes": 424775,
-     "sha256": "99aa19756d1146a53b5e6ca1d7887385eabe75000bc3e369df65931b7ae8b49e"
+     "bytes": 678153,
+     "sha256": "911445f2d9525aaf6fb026111816d68bca86265bb5f907ae6bbcab6aa2674cd3"
     },
     "rough": {
      "file": "granites/crystal-white/rough.jpg",
-     "bytes": 1007282,
-     "sha256": "1a530157a2d259918a2e552585f2cc8d15ef58e2ec2069a6a3f762d3bb87db54"
+     "bytes": 939510,
+     "sha256": "c90c4cd0f944b905cc427aa4a6907b6f58e02a6ae85ca9d85fa8a535fb44007a"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/crystal-white/pitch-h.jpg",
-     "bytes": 166518,
-     "sha256": "79bb77417ddee62e5ce4f7e19b290d6d0a827adc9409505e6c9ce7ab15d87b30",
+     "bytes": 149973,
+     "sha256": "d92837ff92a32ecaed2cbf0ae866db4461e81f225cc94ecbc3ceb6e32e874e9d",
      "inches": [
       24,
       3
@@ -568,8 +568,8 @@
     },
     "v": {
      "file": "granites/crystal-white/pitch-v.jpg",
-     "bytes": 180296,
-     "sha256": "ad6c082185ef5dd3891b5e5bd662ad20d5c3dbff6847a4c35e87bea598e5bada",
+     "bytes": 162169,
+     "sha256": "0de29b157d12404ac10fe50ccbc35eb5a5967b84ad5634d33925afb0a6e352ea",
      "inches": [
       3,
       24
@@ -591,20 +591,20 @@
     },
     "frost": {
      "file": "granites/dakota-mahogany/frost.jpg",
-     "bytes": 798994,
-     "sha256": "2ea5805a2471ad94b58c65e7c80bf2bbdfdae079727c88f7c00be5945e963916"
+     "bytes": 1204060,
+     "sha256": "d04dc9365f16097796b46b916c0544aaa98961a99ef677336e29fa54aa88e3a7"
     },
     "rough": {
      "file": "granites/dakota-mahogany/rough.jpg",
-     "bytes": 1611873,
-     "sha256": "5711d2a5b8ba9ab67244124de70914dfdb1395350fbf3b9716c7c65b1adf829b"
+     "bytes": 1490816,
+     "sha256": "e70915e914065b7ae9bce52d61f0830a983fde27c9f4e2041d924fd6714e7beb"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/dakota-mahogany/pitch-h.jpg",
-     "bytes": 288389,
-     "sha256": "05f1dca302f865f5126ca20190e59befaf3bc5394624ae6a19beafa9b4704b55",
+     "bytes": 260810,
+     "sha256": "73457f4d5b43ac3c4630cb6ad33d11634b97cf77846ba4b1a521a840dbde2394",
      "inches": [
       24,
       3
@@ -612,8 +612,8 @@
     },
     "v": {
      "file": "granites/dakota-mahogany/pitch-v.jpg",
-     "bytes": 284859,
-     "sha256": "ad9e3cceeff75eefab403301d65454d95c91c4fe15993139d75179fa2ed5ab6f",
+     "bytes": 257009,
+     "sha256": "d5d0a73ba078e37238cf31ec521599076292cd7b8aa6e505c37d50cbe82a0ff5",
      "inches": [
       3,
       24
@@ -635,20 +635,20 @@
     },
     "frost": {
      "file": "granites/emerald-green/frost.jpg",
-     "bytes": 786256,
-     "sha256": "ead86d014296c994a8019c7c49594d476b69adfb27509ca12d8fe56689ec184f"
+     "bytes": 1148954,
+     "sha256": "a871806aaa1025027b5588be7c5322ca124d0c9589a56d5ec527031826dee354"
     },
     "rough": {
      "file": "granites/emerald-green/rough.jpg",
-     "bytes": 1391074,
-     "sha256": "9d901f53d99b088b4d522d3c662c0292e22d5f47d694496f0a05d91ef76f3850"
+     "bytes": 1300797,
+     "sha256": "b8195423be25d6b20d4bfdfc7d5dcdf9c545a0fe051faebca766303ed06b1b19"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/emerald-green/pitch-h.jpg",
-     "bytes": 226952,
-     "sha256": "b37b1549957e3432fda100598fb51b71da8636cf383493b0859a90d697954b21",
+     "bytes": 205058,
+     "sha256": "b964cc27b458919d3ad89badd785c0307c63691d1f879e418b6f38994419a509",
      "inches": [
       24,
       3
@@ -656,8 +656,8 @@
     },
     "v": {
      "file": "granites/emerald-green/pitch-v.jpg",
-     "bytes": 216567,
-     "sha256": "29f442c789b500e203bb5872750dc8b63fa9ef10ecc0a8171c3273a26e6a4d0b",
+     "bytes": 196026,
+     "sha256": "3e0739cb85957cad26d013fe35398003e7a0724f1beb50648235e4cfbbe5851d",
      "inches": [
       3,
       24
@@ -679,20 +679,20 @@
     },
     "frost": {
      "file": "granites/georgia-grey/frost.jpg",
-     "bytes": 1383306,
-     "sha256": "6abdb290325c55768ec8c42a218f4a9cb74b7bd4edbcf4d6991d4ad705baf9c2"
+     "bytes": 1686687,
+     "sha256": "5bfdf5a7e7b97d6f9540cfe4c71c7b222fbf24cac1fbc90d29eca86e1056abd7"
     },
     "rough": {
      "file": "granites/georgia-grey/rough.jpg",
-     "bytes": 1612956,
-     "sha256": "2a2b0cdaf5bca480a67bb43cd9d3b4a2bd4bceec9f08c634dd4c8425344b6a93"
+     "bytes": 1523523,
+     "sha256": "783b8923c18d3af8e88558e624a2692c8b9ed0eaa22d0bfc342ebbcf7c23d713"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/georgia-grey/pitch-h.jpg",
-     "bytes": 290504,
-     "sha256": "36cf3b6782cf4c55bf36b5e2e45c0191bfd91a3ebeba43428f4bfd65d203cc46",
+     "bytes": 261200,
+     "sha256": "9a76f37a196ec603213d3d2421c06f7cf783cdecb031258ce501fe6bed21aabe",
      "inches": [
       24,
       3
@@ -700,8 +700,8 @@
     },
     "v": {
      "file": "granites/georgia-grey/pitch-v.jpg",
-     "bytes": 281621,
-     "sha256": "7050140895e7823c02828b2f06429cb066c3181d0c137b45794fe668fce04b5e",
+     "bytes": 251692,
+     "sha256": "68cf08d8b722677730631fe47a6c46c5eae7153adb720c9bd313201640ef419a",
      "inches": [
       3,
       24
@@ -723,20 +723,20 @@
     },
     "frost": {
      "file": "granites/hassan-green/frost.jpg",
-     "bytes": 915746,
-     "sha256": "0e117b0b686c92a9e384df29e6e21d18312e08fa43c2ef3bc7b993684a7b81af"
+     "bytes": 1334413,
+     "sha256": "c994a341e8e9fdb7622a96d137e337f79cb6fa25d44520ba298819212bd2f7ff"
     },
     "rough": {
      "file": "granites/hassan-green/rough.jpg",
-     "bytes": 1525742,
-     "sha256": "d301c6914d063c1632caef2c76786bf2211e562504de305da52b8c7358b4c890"
+     "bytes": 1430496,
+     "sha256": "44e2c4701976f5b6b0d3fe68ba722cd5e3d151da9a8c1404df20795f2fa7ef25"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/hassan-green/pitch-h.jpg",
-     "bytes": 270674,
-     "sha256": "d3717f372bb3648246b568e43552a0356d30f4c11852fdd16b032403a7fe6fee",
+     "bytes": 245164,
+     "sha256": "acf88729b1c3bab717a223a317d7cb29cf373c0bcba47adb558f66d292144a9f",
      "inches": [
       24,
       3
@@ -744,8 +744,8 @@
     },
     "v": {
      "file": "granites/hassan-green/pitch-v.jpg",
-     "bytes": 287276,
-     "sha256": "459ad7e63c2a16d9ed44b67d71b14dbadafd8263569a425b74daf0a36f08aca5",
+     "bytes": 259226,
+     "sha256": "60d906d99dae39f2d26d6fa34e659f42340ab79f73e8d93f3f28486b29e8b8e5",
      "inches": [
       3,
       24
@@ -767,20 +767,20 @@
     },
     "frost": {
      "file": "granites/india-africa-dark/frost.jpg",
-     "bytes": 1226010,
-     "sha256": "80568eaa02c995f38408a9e4174ad94fb33374fc7cc5465e06b6fca87766643f"
+     "bytes": 1636227,
+     "sha256": "b27be6f596a5cc78dd3b7c7715956ddabc3889ae1abe33675f7de77768362ee2"
     },
     "rough": {
      "file": "granites/india-africa-dark/rough.jpg",
-     "bytes": 1575113,
-     "sha256": "4581aa5866cb9a7bb87e3862cc72e8b2d3ee0dcb7c429bedef76458452e88cc7"
+     "bytes": 1479969,
+     "sha256": "4ba0f3b53aef428585d0ae2ad525b2310115513ec44463fe1475ffc85c9f9600"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/india-africa-dark/pitch-h.jpg",
-     "bytes": 276173,
-     "sha256": "4178d81eda06d2c074b7b9a502cc7662ce1d8b5cdec48130880dc2fb30ce78c1",
+     "bytes": 248687,
+     "sha256": "d1232c91f5a0b4d678c10677832089be88ebfd7119c76d2f5bd770fee99ad827",
      "inches": [
       24,
       3
@@ -788,8 +788,8 @@
     },
     "v": {
      "file": "granites/india-africa-dark/pitch-v.jpg",
-     "bytes": 270313,
-     "sha256": "03754eb3798809a58092fc5ce21a8a29a584b732ff1c8b7805d4b96cf14e1854",
+     "bytes": 243007,
+     "sha256": "44c41d5b148701aa3b141729136cc339a594f05953acc723ea3f68c2b8e7e8bd",
      "inches": [
       3,
       24
@@ -811,20 +811,20 @@
     },
     "frost": {
      "file": "granites/india-mahogany/frost.jpg",
-     "bytes": 1006956,
-     "sha256": "bfc71e7c31ae90616adac144e7cfdc72ff4a65c9d20788acb0159936d11a022f"
+     "bytes": 1418131,
+     "sha256": "e8c77106908264e91f4812aa14a3e6735ba53e3b54cd33cbfc722a0f1bbadfad"
     },
     "rough": {
      "file": "granites/india-mahogany/rough.jpg",
-     "bytes": 1699415,
-     "sha256": "03534f926bf65007bcacfe0c966800784cc21dc3ef84ab9804b72d81f4f5d4a6"
+     "bytes": 1571969,
+     "sha256": "f8d66c1ffc2757708c7bf6319afd45c64a71c8fc75f3bec9b330bed51face50b"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/india-mahogany/pitch-h.jpg",
-     "bytes": 306946,
-     "sha256": "d15134d708f6610a037b90733edbbf51e079cd1d5f502db9e4dddc3e8e248e06",
+     "bytes": 276395,
+     "sha256": "ea5c60799939ad3d3c9f4d606a56a3e80f688c23e0c19e9fbb6637a02e54e24b",
      "inches": [
       24,
       3
@@ -832,8 +832,8 @@
     },
     "v": {
      "file": "granites/india-mahogany/pitch-v.jpg",
-     "bytes": 278184,
-     "sha256": "630a9faff324b90f3f74921e35151c64ab7129c6b15aa67b5e02839341517a52",
+     "bytes": 250070,
+     "sha256": "1e679c872e4352632014e2293608d9ab45948dc601eed222d9bed2fa415cf076",
      "inches": [
       3,
       24
@@ -855,20 +855,20 @@
     },
     "frost": {
      "file": "granites/india-red/frost.jpg",
-     "bytes": 967593,
-     "sha256": "8e3c4cf1dd91cb6e3157c5d557ae60ab47c17d61ea2758e20bff1904b1e8456e"
+     "bytes": 1208964,
+     "sha256": "f77b6ac8f2564999dbc96e4046075b3a1a3e7b3b86f14b359f344937762d874b"
     },
     "rough": {
      "file": "granites/india-red/rough.jpg",
-     "bytes": 1715614,
-     "sha256": "7d9373da43c910479c8cacaae5963402771a878cd4ff921f8ea11d0572a3407a"
+     "bytes": 1589470,
+     "sha256": "1bf95385e9a1032860b6502e2e6663aaeb6ef5731acccb439c4e081d0b68b7c3"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/india-red/pitch-h.jpg",
-     "bytes": 280935,
-     "sha256": "f6a9a77168012d1ffe16fd68c510189cef2cbef0ad9d38e645c16a0c0bf4aa58",
+     "bytes": 253132,
+     "sha256": "e8ba89fd472bd89c29748d707809e92b8a6f3406d241e776bb2226d1c5d21ccf",
      "inches": [
       24,
       3
@@ -876,8 +876,8 @@
     },
     "v": {
      "file": "granites/india-red/pitch-v.jpg",
-     "bytes": 295054,
-     "sha256": "a37f326fd48a53d335002ad857d368a18d73ca4a722d815dab15daaaee0de747",
+     "bytes": 265502,
+     "sha256": "a352c6f586843c79dcbd8a563cf38bdd8690f3a62a553b8ad9f30a09fb20034b",
      "inches": [
       3,
       24
@@ -899,20 +899,20 @@
     },
     "frost": {
      "file": "granites/india-woodland/frost.jpg",
-     "bytes": 1036484,
-     "sha256": "0dc41782dec20ba5e4af8b639cdf42653dbbf4ab805d121339334c4b04c91a55"
+     "bytes": 1303277,
+     "sha256": "2fede6efd8b7d46be2701a70217bec2194b623f99221ffeb7cfa630de57dab9b"
     },
     "rough": {
      "file": "granites/india-woodland/rough.jpg",
-     "bytes": 1688586,
-     "sha256": "383e6bc05f55271c7dbb02b24ee1236e743c4c0e8a6a2686174b05cac32c0da9"
+     "bytes": 1598664,
+     "sha256": "8df5b7427b9073cadb6b366fee051c12fb008feb5d941cfc19a2b7c63d7d269a"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/india-woodland/pitch-h.jpg",
-     "bytes": 260533,
-     "sha256": "bccbb14bde4de2659fbce2c226e8b47a964c03c648c0c9021de78a13d0574e25",
+     "bytes": 235372,
+     "sha256": "52900cbaf43e08bf83ddc6ac4f54daa888d4b2be3c3d5313fedb4e9b2d3abc1d",
      "inches": [
       24,
       3
@@ -920,8 +920,8 @@
     },
     "v": {
      "file": "granites/india-woodland/pitch-v.jpg",
-     "bytes": 267050,
-     "sha256": "c208c25ac9f133b26e0c4996f68211ce3f9a64c5ec6ff286fa2956d52108651b",
+     "bytes": 241785,
+     "sha256": "55d1fb9ee44e5f6084663d8f20d1c29a7570895b6cba48bb67cbe6e68c8f71e7",
      "inches": [
       3,
       24
@@ -943,20 +943,20 @@
     },
     "frost": {
      "file": "granites/indian-aurora/frost.jpg",
-     "bytes": 1264755,
-     "sha256": "9c095d4dde6d90f57ad688cd0089e4a969daaae6567a98b8caf853971d9af677"
+     "bytes": 1531775,
+     "sha256": "57904ed8073c8634acd1f33dc9efdb910ed8a2373f6cf1444e24b4bc4c782ce1"
     },
     "rough": {
      "file": "granites/indian-aurora/rough.jpg",
-     "bytes": 1770616,
-     "sha256": "0380e0d7a6f7eec1cd0c4296b3920f17c425723cfa0346081fca7af32bc133d4"
+     "bytes": 1645170,
+     "sha256": "c186bcfacc239eb8aa048a0ed0ee33c4af479483c1ab838f02b893a6b39b2fd7"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/indian-aurora/pitch-h.jpg",
-     "bytes": 310605,
-     "sha256": "58b056565c7ef5ff05df535220a342694cff1f60adff70a27c787eb73dcf6704",
+     "bytes": 280472,
+     "sha256": "3aed0d5e1ac86cf89f84fe0b345e3ca86134356693e7e55a8d745febc0c00988",
      "inches": [
       24,
       3
@@ -964,8 +964,8 @@
     },
     "v": {
      "file": "granites/indian-aurora/pitch-v.jpg",
-     "bytes": 312258,
-     "sha256": "a18aaed7a813b57ee9b03a9831edb8401ec6ab90317f504bcde85fa57cc2b4e5",
+     "bytes": 280952,
+     "sha256": "ac37cb993a0db5afca6f9830be5c399dfe009c486847c26bb6d805f245d188af",
      "inches": [
       3,
       24
@@ -988,19 +988,19 @@
     "frost": {
      "file": "granites/indian-black/frost.jpg",
      "bytes": 16544,
-     "sha256": "53821f4475082c9117062e0f1e9fda065a1379b4c588cb670b23ec078fd37229"
+     "sha256": "ce5dae2e392ed19a1a9debb04d96b8287882dd6ddd6c4fa265027fd615a25b9c"
     },
     "rough": {
      "file": "granites/indian-black/rough.jpg",
-     "bytes": 1392908,
-     "sha256": "b94a738dd78b7ab3d9716d3438bf3caec9eeb7d30f9e53905e751ed435b843be"
+     "bytes": 1301506,
+     "sha256": "621eeffe44ba054489e54b7d3763399afc5bf8a9ff83739d511d81283fa09358"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/indian-black/pitch-h.jpg",
-     "bytes": 228697,
-     "sha256": "4a896d0fcebd8846f74cad77e42abdfbd99ffb4b686fdba851827a130c3a1b74",
+     "bytes": 207144,
+     "sha256": "ce6a365982c4aeedcf46d8879c18c494a85bca06ed9df39a1be1266e386ee768",
      "inches": [
       24,
       3
@@ -1008,8 +1008,8 @@
     },
     "v": {
      "file": "granites/indian-black/pitch-v.jpg",
-     "bytes": 228667,
-     "sha256": "506faea03fc8cb4492c39b8b13a81516b57e75a6520e3abb2da9b4ac4fbf546e",
+     "bytes": 206776,
+     "sha256": "7092b97a4c4cf17dc7840eec04e1833c3ebc15325f5c6bd3cab4a908b6dcf830",
      "inches": [
       3,
       24
@@ -1031,20 +1031,20 @@
     },
     "frost": {
      "file": "granites/light-grey/frost.jpg",
-     "bytes": 1449694,
-     "sha256": "675c5b198e089304d7d1f2fffe12227ee8b05160f79f713262b82b388c4ca1e3"
+     "bytes": 1710226,
+     "sha256": "418b61b867906572490dfa4dae6ac245dd11999a198b1198d4cd59b0f7e033de"
     },
     "rough": {
      "file": "granites/light-grey/rough.jpg",
-     "bytes": 1737922,
-     "sha256": "c3adeae9b3c6c23a007e5377b6769ce9cd4b0499beb43087514491a4344c62ea"
+     "bytes": 1637878,
+     "sha256": "c4523048c73a4528565e8a64d848937eefbe448f45a469db8956bd2261571266"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/light-grey/pitch-h.jpg",
-     "bytes": 288587,
-     "sha256": "b2fedf5a9c2b83674470e26c567f908c51cbe73f14eb0afe2b20ca04d4b4021d",
+     "bytes": 259849,
+     "sha256": "f9a6a451020e340cd0ff88fa7757b0872b0e92485647ada32d011c537770d541",
      "inches": [
       24,
       3
@@ -1052,8 +1052,8 @@
     },
     "v": {
      "file": "granites/light-grey/pitch-v.jpg",
-     "bytes": 292521,
-     "sha256": "3e817fc4750f1574d1a2d44528ceef7e4b4eb697a14922b98a6dd5c1ebe16fbc",
+     "bytes": 263070,
+     "sha256": "769b30c6853f30472002e4a951a90ff6ce9cd10dd625e38d49b618cd0f32da91",
      "inches": [
       3,
       24
@@ -1075,20 +1075,20 @@
     },
     "frost": {
      "file": "granites/maple-red/frost.jpg",
-     "bytes": 1142711,
-     "sha256": "ea16030bd5bedac3eadef11a428f2ce74c4bf71bb4bee738522323ff78f0d3e0"
+     "bytes": 1503453,
+     "sha256": "8e5ed6b1d39a180d89c09563167daaf1ce4c50e087f42de31a6cf41dc9f326ad"
     },
     "rough": {
      "file": "granites/maple-red/rough.jpg",
-     "bytes": 2005378,
-     "sha256": "3cd028162bc68f06ea45f227ef54d6448bbae009fc1306dd0fc42f3bf2b8c08f"
+     "bytes": 1861581,
+     "sha256": "543ba5f58dc6bf629097701c49caa55bd2fd4b135d32bef916e726be653a6528"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/maple-red/pitch-h.jpg",
-     "bytes": 357014,
-     "sha256": "72b4467d62f917d6492272beba46e7e2b72d87534148447edaa6c034b0351487",
+     "bytes": 323344,
+     "sha256": "38cd382f87955829b36c3e92d769de55dd26fe4961f82486645230b4e162c011",
      "inches": [
       24,
       3
@@ -1096,8 +1096,8 @@
     },
     "v": {
      "file": "granites/maple-red/pitch-v.jpg",
-     "bytes": 341782,
-     "sha256": "56b7e2cfbaef3125239f412680377f2c04edff48de609dfab9fd3f83e7bf0b48",
+     "bytes": 308930,
+     "sha256": "5567eb1d50413c0398cf9dc99df858bc132ef530aa79615a84074323bf523705",
      "inches": [
       3,
       24
@@ -1119,20 +1119,20 @@
     },
     "frost": {
      "file": "granites/mocha/frost.jpg",
-     "bytes": 1283098,
-     "sha256": "02725f1712642d554f711fe035ba5262668e8321cabd8cbd542df2f32fef6af8"
+     "bytes": 1568254,
+     "sha256": "da6a4df0192a5b2a833728ff74cfea427c00e2955afa116d30622116898dc89a"
     },
     "rough": {
      "file": "granites/mocha/rough.jpg",
-     "bytes": 1778313,
-     "sha256": "5a3e784b53abab697da8e86a85cf18af6cbd7064873b12dba1397854d98979d0"
+     "bytes": 1666687,
+     "sha256": "0aa8f76d708e9fa52aa73a1f7ee994c2b101952d2da57b59c10e8824460de743"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/mocha/pitch-h.jpg",
-     "bytes": 300793,
-     "sha256": "2f009e675689b9c60cca0619cda1a333b266fd5fa0696b0969598d630fdd908f",
+     "bytes": 271031,
+     "sha256": "b116f3dcff13dc3cf68b74f5f920ba1931a3b4a96618565c4487c992ee7b96f5",
      "inches": [
       24,
       3
@@ -1140,8 +1140,8 @@
     },
     "v": {
      "file": "granites/mocha/pitch-v.jpg",
-     "bytes": 289828,
-     "sha256": "0f7dad3da958b73e69bc1625d80ef6713dd31a2a4d3445781f5ad8ded917080f",
+     "bytes": 260867,
+     "sha256": "71e55f73331288925b25e3b98953ad15c90977b03b0995599ae241d2cd4d3b15",
      "inches": [
       3,
       24
@@ -1163,20 +1163,20 @@
     },
     "frost": {
      "file": "granites/multicolor-red/frost.jpg",
-     "bytes": 1202011,
-     "sha256": "4fe88d0343a33c28ee1c6a64fff66a0198fc68c977b4b60c25e37046a0b3106f"
+     "bytes": 1508562,
+     "sha256": "1248a759ee631e6849b6032c3db3e9d3d82a4e4aa7c211493565b5c085880d4c"
     },
     "rough": {
      "file": "granites/multicolor-red/rough.jpg",
-     "bytes": 1795508,
-     "sha256": "9049c4c1dae6e4efe1f15deaf487e215da1e154467b1f91daac296c9e828a7f5"
+     "bytes": 1664510,
+     "sha256": "ba880fe45c873b081f4111dfac65c6cc4b047727aa756a6ebac866d716845414"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/multicolor-red/pitch-h.jpg",
-     "bytes": 350725,
-     "sha256": "c4e4c746f7df4852b56b5d040637602e77853027c6ac64a77c958678bcbfb72f",
+     "bytes": 316755,
+     "sha256": "77ed1f5edb3aa8ece6153ab993730ee6b563fbe6701851574c26e570fbdb34e0",
      "inches": [
       24,
       3
@@ -1184,8 +1184,8 @@
     },
     "v": {
      "file": "granites/multicolor-red/pitch-v.jpg",
-     "bytes": 349536,
-     "sha256": "ed02ceb44dfeb04792ac63ab2eaf812d2755a4c2997b66bdde826f3719238a33",
+     "bytes": 315034,
+     "sha256": "0528bf3a3c7cc8c87ad54a949317d825ea549e0bec8f01a116bd2743e3a45c72",
      "inches": [
       3,
       24
@@ -1207,20 +1207,20 @@
     },
     "frost": {
      "file": "granites/ocean-beige/frost.jpg",
-     "bytes": 315729,
-     "sha256": "8d74624bc19d2af7d2d2579932aa06f9d748a5a5b27b6b0cd01b2f710e4c956d"
+     "bytes": 359385,
+     "sha256": "8ac925d7b9b268a04408e76001bd30219f78e6862e697ffd56e410100ebd8a9f"
     },
     "rough": {
      "file": "granites/ocean-beige/rough.jpg",
-     "bytes": 1341320,
-     "sha256": "bf0be75bc13e0b576e11a9ae5febde6f104848bdaa57a8eee316b5b02ec8f642"
+     "bytes": 1399438,
+     "sha256": "a88b1c3a8e444ebb6cdeb437a09d41ba13331271555be8b07b94fa53c79f6c8e"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/ocean-beige/pitch-h.jpg",
-     "bytes": 233618,
-     "sha256": "2a0e4571dc27364a70f8d27541421345a923c92740e20918e8fd63b272039e99",
+     "bytes": 206040,
+     "sha256": "3615472b3c9a46b7a4330cc19379f0c1976c7a9fe04753e96ddc698a40bcbe09",
      "inches": [
       24,
       3
@@ -1228,8 +1228,8 @@
     },
     "v": {
      "file": "granites/ocean-beige/pitch-v.jpg",
-     "bytes": 222140,
-     "sha256": "d5b696ea6df27b9b059b898d825de9b11ba8dcb92b5341aa81d66ce4e329bc0d",
+     "bytes": 196286,
+     "sha256": "9b23337b1257a2a6744c96d026c57a787c74d1c9722225782371e2c8aa5e0df5",
      "inches": [
       3,
       24
@@ -1251,20 +1251,20 @@
     },
     "frost": {
      "file": "granites/olive-green/frost.jpg",
-     "bytes": 918560,
-     "sha256": "91218e2afe561d3e42bd16a342df3c4bfa858343bde2a3556f6fcb0ebca9a3e8"
+     "bytes": 1323386,
+     "sha256": "ac453f322d79b0720ab993e14715211d3bd71b76099805ca8e5ca8acf26c63dc"
     },
     "rough": {
      "file": "granites/olive-green/rough.jpg",
-     "bytes": 1422331,
-     "sha256": "1bb82f2e094eaaca813d256396dee91061499e943371a2540dfbdd15f02af195"
+     "bytes": 1329947,
+     "sha256": "30f2c14efeea918ad3e5af741e991893d3795d9b9d7d565c0652fd83b69ab6b4"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/olive-green/pitch-h.jpg",
-     "bytes": 250201,
-     "sha256": "27d534c43b534d5614611317db46b3a81e5a35d9a897fe69df7cd08964b2097d",
+     "bytes": 226331,
+     "sha256": "c2d36e32b57dad132b4ebb986af8040cbda0942986e3533e724e416220fdc3a3",
      "inches": [
       24,
       3
@@ -1272,8 +1272,8 @@
     },
     "v": {
      "file": "granites/olive-green/pitch-v.jpg",
-     "bytes": 255406,
-     "sha256": "eed0b1443ac6bb3b86b9bbe8872a0a444eb211948dd4903a09c9e95792182a50",
+     "bytes": 230492,
+     "sha256": "98cb3934579f58dd54fa212c69945d8d6a2e43effb050fb680a228618f07229c",
      "inches": [
       3,
       24
@@ -1295,20 +1295,20 @@
     },
     "frost": {
      "file": "granites/orlando/frost.jpg",
-     "bytes": 790970,
-     "sha256": "2196a772cf58cd426b7e58b2a84a24bd47819f0352b7820ef477a4e082b1e98e"
+     "bytes": 985723,
+     "sha256": "4abf928e5cd793d6b1f12caa2c4ace3662102bd3080f1e37f56925b6918634ec"
     },
     "rough": {
      "file": "granites/orlando/rough.jpg",
-     "bytes": 1549476,
-     "sha256": "5cc14ea6e826b3c4ee850f4f94802c2cf316f09805e83648adceed0ede7c0956"
+     "bytes": 1539219,
+     "sha256": "62bb097686b53d77c2f9c2536d1a5de2133ce62d784b810f232db8a626dab8e1"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/orlando/pitch-h.jpg",
-     "bytes": 273786,
-     "sha256": "822860c9ce8b357793aba49f76e147f187c0adec2d3c1ad4ed3ddefb854d2539",
+     "bytes": 248816,
+     "sha256": "77058d985b949f9d10f925c1cd7db123d32f189ecd94105510ce70cdf8064aab",
      "inches": [
       24,
       3
@@ -1316,8 +1316,8 @@
     },
     "v": {
      "file": "granites/orlando/pitch-v.jpg",
-     "bytes": 278326,
-     "sha256": "c6c234803f47cb51a838b824154b41cd30b6e9af46096d2cd72dfca46cc2c73c",
+     "bytes": 252175,
+     "sha256": "5a9f670e32e6dd0202905792e748438c87c63da7e5992a075cdcd3915471a36b",
      "inches": [
       3,
       24
@@ -1339,20 +1339,20 @@
     },
     "frost": {
      "file": "granites/paradiso/frost.jpg",
-     "bytes": 1098617,
-     "sha256": "6f640c72e72a15ae101b745e72cd0fa1c5da5fa27ff5306573757fcb5aa191a1"
+     "bytes": 1240036,
+     "sha256": "8721fa48c58738013c2fe15fafb9f7dc4f562968e36da987f14731b7ae2c6152"
     },
     "rough": {
      "file": "granites/paradiso/rough.jpg",
-     "bytes": 1403203,
-     "sha256": "94203bb4b0fd93439e10219d7df441dd31acda06fb7c065a3fce14eadc176f1b"
+     "bytes": 1312089,
+     "sha256": "c1af7fb473f862150bff5ca492b5de87c31b66374abbeca2bb2ef77ca489c2e8"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/paradiso/pitch-h.jpg",
-     "bytes": 228448,
-     "sha256": "14f63f8a536d63319ae12d761a8ca03e569205869934c46076ca5865a2264540",
+     "bytes": 206217,
+     "sha256": "58f8954bc41d3149c8cb4696d9d016bd37ff356a46fd3d802ab7d697f91b1189",
      "inches": [
       24,
       3
@@ -1360,8 +1360,8 @@
     },
     "v": {
      "file": "granites/paradiso/pitch-v.jpg",
-     "bytes": 237127,
-     "sha256": "e68fe25af13f08769abad77ba72a831d4a4197716c02cb45228b31fd18385cfb",
+     "bytes": 214080,
+     "sha256": "791ca3d1ffdca2c38f734bdea764e45040d1c391ef011c43c0c07dad5ae92644",
      "inches": [
       3,
       24
@@ -1383,20 +1383,20 @@
     },
     "frost": {
      "file": "granites/sea-shell-pink/frost.jpg",
-     "bytes": 1297693,
-     "sha256": "aa4351ddd9f8d16807e691dfb826075a1eca432fd4cac8df7efa8091954f15a2"
+     "bytes": 1511753,
+     "sha256": "5c84862290d4815db196bb6b821982ca634f7a85c26e88c0f48d4d4ecf7e6bf9"
     },
     "rough": {
      "file": "granites/sea-shell-pink/rough.jpg",
-     "bytes": 1741641,
-     "sha256": "a92e6f6941f95507b7782463c479f8c15e709a3af3723e4d1358715cd94b99a0"
+     "bytes": 1622480,
+     "sha256": "a3550544638c8c52eb76bbc7056437ffce7b1401858e6f50a39286d6ceec7286"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/sea-shell-pink/pitch-h.jpg",
-     "bytes": 300321,
-     "sha256": "999b529c02084c2566ebe643e93f71d82e1c7191f49d88cb89e1aa938739554b",
+     "bytes": 269671,
+     "sha256": "a3e8ce89ed873617958917f0497497ce2e8f5ea7cbe758f449b1d0c474478da8",
      "inches": [
       24,
       3
@@ -1404,8 +1404,8 @@
     },
     "v": {
      "file": "granites/sea-shell-pink/pitch-v.jpg",
-     "bytes": 303010,
-     "sha256": "6776bed96861ffb0e0093fd5835ca068012a26c544dffe7b51d6601a3075f290",
+     "bytes": 271195,
+     "sha256": "234b768f424dc83a10d7117c99958aa01a6b2a2776bbfba41f12f440167aee2a",
      "inches": [
       3,
       24
@@ -1427,20 +1427,20 @@
     },
     "frost": {
      "file": "granites/slate-grey/frost.jpg",
-     "bytes": 1705069,
-     "sha256": "aaf52f3dac37ef622d7f00b71c7af43d81b09a835c9d0c06b8c25110c2fc37c7"
+     "bytes": 1925966,
+     "sha256": "32cb3ebb0a2f05d2e5547af625b1243355dfdf2e2dde072b31d15feaa6b257f9"
     },
     "rough": {
      "file": "granites/slate-grey/rough.jpg",
-     "bytes": 1726178,
-     "sha256": "4a9b9982c85a0ad111a2f3a1f191b147e915fe5d0d1380d3bb09fb59331029ba"
+     "bytes": 1626241,
+     "sha256": "4cf98e6dc03615f0aacadedf520888504d4f86087da58ba8fad12030caaf7c0e"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/slate-grey/pitch-h.jpg",
-     "bytes": 282509,
-     "sha256": "9d0c690490ce7711cb8b7165d4199bc0cf2c447882e58c660784061b121076a0",
+     "bytes": 254621,
+     "sha256": "8367c26b2e9e11b254075c9706d8617e9da80aea3c20666c7011137adce26fb1",
      "inches": [
       24,
       3
@@ -1448,8 +1448,8 @@
     },
     "v": {
      "file": "granites/slate-grey/pitch-v.jpg",
-     "bytes": 282492,
-     "sha256": "74450e076a40b1612e9dbbc9d8017ba396f6fe1d61987d7c57d1632bc9167b45",
+     "bytes": 253164,
+     "sha256": "129ee260b1f86aa8b1952773089b82dee30957ab45a0ca7d1bfb8a938ed0fac7",
      "inches": [
       3,
       24
@@ -1471,20 +1471,20 @@
     },
     "frost": {
      "file": "granites/steel-grey/frost.jpg",
-     "bytes": 841246,
-     "sha256": "d81feb2142b99bbc6e7732aa4c835bd6c1185a9bdb4866b95a810eb463d49fdc"
+     "bytes": 1221159,
+     "sha256": "b1f49025d5aa111e9e9e15a3dc9d2f88b1154b33df6a3b380a0a00ffc7aeac39"
     },
     "rough": {
      "file": "granites/steel-grey/rough.jpg",
-     "bytes": 1258879,
-     "sha256": "8e5df8ac0f2405320c5349669ca42ff3b5cee95ce175561a27421069ee56c0cb"
+     "bytes": 1178792,
+     "sha256": "6e4c1633870eb31ff823c71459f6dfecdb216f6a81ff50dfa22269a067d99f09"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/steel-grey/pitch-h.jpg",
-     "bytes": 230299,
-     "sha256": "2e78dcab6a09b8ee79820fa87f203f4409e7e0b604bfc7e9561f5ad7562ba146",
+     "bytes": 208425,
+     "sha256": "67f12de8aaa0c1d6c5e6c11ad7a40a1ac1aff5d3a887d324868f18b0fc36dfee",
      "inches": [
       24,
       3
@@ -1492,8 +1492,8 @@
     },
     "v": {
      "file": "granites/steel-grey/pitch-v.jpg",
-     "bytes": 233533,
-     "sha256": "c85fdbaaaec1438cd8104ef580ee2fbd30e15180afa9e3e7c6e59ce384ea3b01",
+     "bytes": 210548,
+     "sha256": "9a83a0b666d59b3201f8417c2772d187f372023197324393f6b0f975c1cf4edb",
      "inches": [
       3,
       24
@@ -1515,20 +1515,20 @@
     },
     "frost": {
      "file": "granites/tan-brown/frost.jpg",
-     "bytes": 911074,
-     "sha256": "003d51eeaf5f44561124a8e812dfed16291974ba49fdcbe484fdae0638425282"
+     "bytes": 1248350,
+     "sha256": "2da8c3e6f5406ef1dc631c0422e52805159639f44d922d064ca949a310d61229"
     },
     "rough": {
      "file": "granites/tan-brown/rough.jpg",
-     "bytes": 1579188,
-     "sha256": "c4b8b12341a0117306b8fdd807cb57cc9e14e78e0dfc88fe1b4797e0c8ffa9b2"
+     "bytes": 1461729,
+     "sha256": "99ccbc62c41a57f0552c631f7ee97722a1742bc04f2cd1fcc7cb5a5fc5da7d08"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/tan-brown/pitch-h.jpg",
-     "bytes": 285743,
-     "sha256": "4fa54d83bb4c7b0f95f92de106e86e5ef4f3f77e3b62b5a5a156a0a34c55a3ba",
+     "bytes": 258076,
+     "sha256": "88be2901589e37ec8fa27026b92ab1d95d6258cfdedcf1f307bf11dcd9d3bfe4",
      "inches": [
       24,
       3
@@ -1536,8 +1536,8 @@
     },
     "v": {
      "file": "granites/tan-brown/pitch-v.jpg",
-     "bytes": 282776,
-     "sha256": "a0b0a3059271f787d7aedcea07fc522d2c776290146eeb500c8b9c127f312bac",
+     "bytes": 255033,
+     "sha256": "bc6d62b46efd1e5bd143f88298d7b07479eba6821e81138a4cdf2b05e6dd600f",
      "inches": [
       3,
       24
@@ -1560,19 +1560,19 @@
     "frost": {
      "file": "granites/top-black/frost.jpg",
      "bytes": 16544,
-     "sha256": "53821f4475082c9117062e0f1e9fda065a1379b4c588cb670b23ec078fd37229"
+     "sha256": "ce5dae2e392ed19a1a9debb04d96b8287882dd6ddd6c4fa265027fd615a25b9c"
     },
     "rough": {
      "file": "granites/top-black/rough.jpg",
-     "bytes": 1355664,
-     "sha256": "f678b2589c6e0950445429ba84541653351299fc894aab8a32e1c9012ffe4a78"
+     "bytes": 1266947,
+     "sha256": "8aa4ceb31092667e0c70a1bd5822e5720d03431d43d239f8ade736b64a262ec3"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/top-black/pitch-h.jpg",
-     "bytes": 254117,
-     "sha256": "f87de38636d43631d7ef73f38dab184efeceebc35ecfb93374e1a3a1fc032de3",
+     "bytes": 228300,
+     "sha256": "b6c372ff2cfb01c978d46de48270993283107893092e270e76b97a55313a1364",
      "inches": [
       24,
       3
@@ -1580,8 +1580,8 @@
     },
     "v": {
      "file": "granites/top-black/pitch-v.jpg",
-     "bytes": 252337,
-     "sha256": "ca4892f1e58cd08f3b87836ca28298bf88f10bf1d9b98a9cf32a3913fce08efd",
+     "bytes": 227809,
+     "sha256": "2b4a06ba9e86068b4260342f022f9d384f9ea6021181fe1e9d509b939eeb0039",
      "inches": [
       3,
       24
@@ -1603,20 +1603,20 @@
     },
     "frost": {
      "file": "granites/verde-tropical/frost.jpg",
-     "bytes": 739054,
-     "sha256": "ef73423e853c47127308629dc16d49f9a85a56323000b751c3d400503095f041"
+     "bytes": 1000664,
+     "sha256": "15f6280e1ac36bff128c0c46477dd850e0f357c0be21a3b4fd709b7fa63528fa"
     },
     "rough": {
      "file": "granites/verde-tropical/rough.jpg",
-     "bytes": 1114087,
-     "sha256": "879f035e98642bc189be2da3f9032ffc2b41072469af00e16a5f82cdd9c57a88"
+     "bytes": 1043123,
+     "sha256": "ce3c9ff4c8d299addf0cf3bea6fa93ba5d7e60175bef59d79a5837b2d154d84e"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/verde-tropical/pitch-h.jpg",
-     "bytes": 193315,
-     "sha256": "097e673f7a52ce5a3ae7a13f187664177295f73c8c443f6a116553891fb4e2ce",
+     "bytes": 174827,
+     "sha256": "27ab13b12f4ec39f6a3e87cfcff5d4d24c60b324669c80a4972bef29940a712d",
      "inches": [
       24,
       3
@@ -1624,8 +1624,8 @@
     },
     "v": {
      "file": "granites/verde-tropical/pitch-v.jpg",
-     "bytes": 197139,
-     "sha256": "ce53e391d77f5ed916673a057fab59ee3e228911810f78c5f67ae04831707ea0",
+     "bytes": 178826,
+     "sha256": "1aa403724b1bd3d95e342fc5c443d43303bdb25a6062118b67b006c2548b5b81",
      "inches": [
       3,
       24
@@ -1647,20 +1647,20 @@
     },
     "frost": {
      "file": "granites/viscount-white/frost.jpg",
-     "bytes": 1297988,
-     "sha256": "f4a2c3acc65edf5e669912f6c18d2d53535d1d3a3eb67b04b45fa7be57ccf448"
+     "bytes": 1533197,
+     "sha256": "ff363171f090f579b317ad9581fe36684dbae8c2e8d297941088d9604c6bb2d6"
     },
     "rough": {
      "file": "granites/viscount-white/rough.jpg",
-     "bytes": 1565079,
-     "sha256": "def77c239a22820fef26bbc285de2b57530f0299cf5903c9060c42183548a409"
+     "bytes": 1472164,
+     "sha256": "a8bdc688f2b60eff4f8bd717dc31911121b68f31c8c079dae0aeb7019087698e"
     }
    },
    "pitching": {
     "h": {
      "file": "granites/viscount-white/pitch-h.jpg",
-     "bytes": 279783,
-     "sha256": "472dccecf399f671731723945761b4531f2a4cfabb40029f3dc534c641739edb",
+     "bytes": 251862,
+     "sha256": "2355a4466a9a5ab44218b7b245d1cdf5213ac15e197ff2051f5260e644f31478",
      "inches": [
       24,
       3
@@ -1668,8 +1668,8 @@
     },
     "v": {
      "file": "granites/viscount-white/pitch-v.jpg",
-     "bytes": 270625,
-     "sha256": "2d714d8f0861c99d31c86298666be8f60e8ab341280082e3adfd85f3a2779dbc",
+     "bytes": 242632,
+     "sha256": "ae562692abeeb7880d2d1c48f26b46a7bf66379f7a2f82856915a8e86221d492",
      "inches": [
       3,
       24
